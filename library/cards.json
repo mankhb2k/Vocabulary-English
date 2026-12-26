@@ -2189,7 +2189,9 @@
     "meaning": "thức dậy; đánh thức",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/wake-up/75c6a432c4a8.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2228,7 +2230,10 @@
     "synonyms": [],
     "antonyms": [
       "fall asleep"
-    ]
+    ],
+    "captions": {
+      "vocabulary/wake-up/75c6a432c4a8.webp": "waking up to the alarm clock"
+    }
   },
   {
     "id": "417ab368-a220-414a-8db6-185cddc498f0",
@@ -2237,7 +2242,9 @@
     "meaning": "ra khỏi giường; đứng dậy",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/get-up/1d3ed80bc537.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2277,7 +2284,10 @@
     "synonyms": [
       "stand up"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/get-up/1d3ed80bc537.webp": "getting up out of bed"
+    }
   },
   {
     "id": "5496f63c-f84a-4441-b70b-a428e0d0698d",
@@ -2286,7 +2296,9 @@
     "meaning": "ăn",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/eat/16a3c3714aeb.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2316,7 +2328,10 @@
       "eat out"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/eat/16a3c3714aeb.webp": "eating a banh mi for breakfast"
+    }
   },
   {
     "id": "a8376ce9-0e3c-417b-b046-ad6f212ca650",
@@ -2325,7 +2340,9 @@
     "meaning": "uống; đồ uống",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/drink/8eb0c645ff59.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2373,7 +2390,10 @@
     "synonyms": [
       "beverage"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/drink/8eb0c645ff59.webp": "drinking fresh coconut water"
+    }
   },
   {
     "id": "d2cdd0ba-90ae-419b-b454-428d70e3946c",
@@ -2382,7 +2402,9 @@
     "meaning": "ngủ; giấc ngủ",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/sleep/9c6fc741f365.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2421,7 +2443,10 @@
     "synonyms": [],
     "antonyms": [
       "wake up"
-    ]
+    ],
+    "captions": {
+      "vocabulary/sleep/9c6fc741f365.webp": "sleeping peacefully at night"
+    }
   },
   {
     "id": "eae64f3a-9a33-4652-942c-8fdde7b7fade",
@@ -2430,7 +2455,9 @@
     "meaning": "mua",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/buy/519014ad3007.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2463,7 +2490,10 @@
     ],
     "antonyms": [
       "sell"
-    ]
+    ],
+    "captions": {
+      "vocabulary/buy/519014ad3007.webp": "buying oranges at the market"
+    }
   },
   {
     "id": "1a952037-eedf-4bed-89ea-4a88894ecee4",
@@ -2472,7 +2502,9 @@
     "meaning": "trả tiền; tiền lương",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pay/fc042736db97.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2508,7 +2540,10 @@
       "pay attention to"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/pay/fc042736db97.webp": "paying the bill in cash"
+    }
   },
   {
     "id": "0afe8307-5d06-4a33-8b45-9d722f826d7d",
@@ -2517,7 +2552,9 @@
     "meaning": "bán",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/sell/70ba1f3bd64c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2556,7 +2593,10 @@
     "synonyms": [],
     "antonyms": [
       "buy"
-    ]
+    ],
+    "captions": {
+      "vocabulary/sell/70ba1f3bd64c.webp": "selling fruit from her bicycle"
+    }
   },
   {
     "id": "692e7d65-cf31-4a04-8984-7f806e9c1166",
@@ -2565,7 +2605,9 @@
     "meaning": "mở; đang mở",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/open/c4191dc36f7c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2611,7 +2653,10 @@
     "synonyms": [],
     "antonyms": [
       "close"
-    ]
+    ],
+    "captions": {
+      "vocabulary/open/c4191dc36f7c.webp": "opening the window in the morning"
+    }
   },
   {
     "id": "ac03a6e8-85d5-4e37-86be-758309866f1e",
@@ -2620,7 +2665,9 @@
     "meaning": "đóng; gần",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/close/7b517af79b9c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2669,7 +2716,10 @@
     ],
     "antonyms": [
       "open"
-    ]
+    ],
+    "captions": {
+      "vocabulary/close/7b517af79b9c.webp": "closing the shop for the night"
+    }
   },
   {
     "id": "b10b865e-9f61-4301-8b16-8ec67e96cf9f",
@@ -2798,7 +2848,9 @@
     "meaning": "đợi, chờ",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/wait/4e5812a02d7d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2837,7 +2889,10 @@
       "can't wait"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/wait/4e5812a02d7d.webp": "waiting for the bus"
+    }
   },
   {
     "id": "9c36f884-a734-43fa-9700-79abef2ae644",
@@ -2846,7 +2901,9 @@
     "meaning": "gặp, gặp gỡ; đáp ứng",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/meet/4ab25262d76c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2889,7 +2946,10 @@
       "meeting"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/meet/4ab25262d76c.webp": "nice to meet you"
+    }
   },
   {
     "id": "5d1491bd-59ce-4074-bec5-accc6d2af3d0",
@@ -2898,7 +2958,9 @@
     "meaning": "nói chuyện, trò chuyện",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/talk/12e0dd144def.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -2941,7 +3003,10 @@
     "synonyms": [
       "chat"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/talk/12e0dd144def.webp": "neighbours talking over the gate"
+    }
   },
   {
     "id": "b187a8eb-6ffc-4173-b15c-93d45062401b",
@@ -2950,7 +3015,9 @@
     "meaning": "nói; biết nói (một thứ tiếng)",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/speak/e47eef233479.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3002,7 +3069,10 @@
       "speak up"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/speak/e47eef233479.webp": "speaking to a large audience"
+    }
   },
   {
     "id": "f110e3d9-c7af-4d16-ab65-df84a01f1126",
@@ -3011,7 +3081,9 @@
     "meaning": "hỏi; yêu cầu, nhờ",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/ask/2307a27f2dca.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3052,7 +3124,10 @@
     ],
     "antonyms": [
       "answer"
-    ]
+    ],
+    "captions": {
+      "vocabulary/ask/2307a27f2dca.webp": "asking a local for directions"
+    }
   },
   {
     "id": "9d92d518-b0b4-4a8c-aeb8-80d8f4924130",
@@ -3061,7 +3136,9 @@
     "meaning": "trả lời; nghe (điện thoại); câu trả lời",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/answer/bf33b701f7c9.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3111,7 +3188,10 @@
     ],
     "antonyms": [
       "ask"
-    ]
+    ],
+    "captions": {
+      "vocabulary/answer/bf33b701f7c9.webp": "answering the teacher's question"
+    }
   },
   {
     "id": "3722591a-d61b-40fa-a9a4-1c0e3f3e48d0",
@@ -3120,7 +3200,9 @@
     "meaning": "lắng nghe",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/listen/14f03a3a425b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3149,7 +3231,10 @@
       "hear"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/listen/14f03a3a425b.webp": "listening to the sea in a shell"
+    }
   },
   {
     "id": "6e399478-625a-408e-98c0-a5c70c1668c3",
@@ -3158,7 +3243,9 @@
     "meaning": "xem, theo dõi; canh chừng; đồng hồ đeo tay",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/watch/8bac12dd3587.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3205,7 +3292,10 @@
       "watch out"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/watch/8bac12dd3587.webp": "watching a match on television"
+    }
   },
   {
     "id": "b8d1401d-53d2-4794-b4f2-412b153ca7f1",
@@ -3214,7 +3304,9 @@
     "meaning": "đọc",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/read/6c793f1aee2e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3247,7 +3339,10 @@
     "note": "read about — đọc về\nread aloud — đọc to\nread over — đọc lại cho kỹ\nread someone's mind — đoán được ý ai\nQuá khứ và phân từ viết là read nhưng đọc là /red/.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/read/6c793f1aee2e.webp": "reading a book on the sofa"
+    }
   },
   {
     "id": "c31c578f-4cb4-4886-85ab-e7214519a2e9",
@@ -3256,7 +3351,9 @@
     "meaning": "viết",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/write/7b604da13f20.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3291,7 +3388,10 @@
     "note": "write down — ghi lại\nwrite to — viết thư cho\nwrite back — viết hồi âm\nwrite about — viết về\nin writing — bằng văn bản\nChữ w trong write không phát âm.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/write/7b604da13f20.webp": "writing a letter by hand"
+    }
   },
   {
     "id": "4ddcf95d-6094-4316-8ca7-d728c3db11b7",
@@ -3300,7 +3400,9 @@
     "meaning": "gọi điện; gọi tên",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/call/303c93f73d3b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3357,7 +3459,10 @@
     "synonyms": [
       "phone"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/call/303c93f73d3b.webp": "calling mum on the phone"
+    }
   },
   {
     "id": "675f4058-eac9-4153-80f9-dee141668088",
@@ -3366,7 +3471,9 @@
     "meaning": "gửi",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/send/546c0896e197.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3397,7 +3504,10 @@
     "synonyms": [],
     "antonyms": [
       "receive"
-    ]
+    ],
+    "captions": {
+      "vocabulary/send/546c0896e197.webp": "sending a parcel to her son"
+    }
   },
   {
     "id": "f6a86948-d21e-46ca-b4f0-2d4d11fbac97",
@@ -3406,7 +3516,9 @@
     "meaning": "nhận được",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/receive/3ea4bbe4d9f2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3447,7 +3559,10 @@
     ],
     "antonyms": [
       "send"
-    ]
+    ],
+    "captions": {
+      "vocabulary/receive/3ea4bbe4d9f2.webp": "receiving a parcel at the door"
+    }
   },
   {
     "id": "0af0b9f9-0de6-4125-9c33-14fc2b012624",
@@ -3456,7 +3571,9 @@
     "meaning": "giúp đỡ; sự giúp đỡ",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/help/484a564d6dc0.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3499,7 +3616,10 @@
     "synonyms": [
       "assist"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/help/484a564d6dc0.webp": "helping a child tie her shoes"
+    }
   },
   {
     "id": "64c685f8-543c-4ff0-8c81-0a9f5cfd9c79",
@@ -3620,7 +3740,9 @@
     "meaning": "tìm kiếm",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/look-for/7caf8bed86ec.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3652,7 +3774,10 @@
     "synonyms": [
       "search for"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/look-for/7caf8bed86ec.webp": "looking for the lost keys"
+    }
   },
   {
     "id": "b240d390-674c-4ccb-b99a-9b9b92ba6f65",
@@ -3661,7 +3786,9 @@
     "meaning": "đặt, để",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/put/8c30e95ab01a.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3694,7 +3821,10 @@
     "synonyms": [
       "place"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/put/8c30e95ab01a.webp": "putting a vase on the shelf"
+    }
   },
   {
     "id": "cba79739-6dd8-4ba3-a39d-a407705ba0da",
@@ -3703,7 +3833,9 @@
     "meaning": "mang đến",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/bring/9cae3a4f18a2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3734,7 +3866,10 @@
       "bring about"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/bring/9cae3a4f18a2.webp": "bringing tea to the guests"
+    }
   },
   {
     "id": "9e7e48f3-442e-4783-a743-be2dd057726a",
@@ -3743,7 +3878,9 @@
     "meaning": "rời đi; để lại; nghỉ phép",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/leave/7678b0f13c1f.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3791,7 +3928,10 @@
     "antonyms": [
       "arrive",
       "stay"
-    ]
+    ],
+    "captions": {
+      "vocabulary/leave/7678b0f13c1f.webp": "leaving home for a long trip"
+    }
   },
   {
     "id": "050098ef-a826-48b0-81f2-fdac426bc9ac",
@@ -3800,7 +3940,9 @@
     "meaning": "đến nơi",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/arrive/90ed1cbcf0e0.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -3840,7 +3982,10 @@
     ],
     "antonyms": [
       "leave"
-    ]
+    ],
+    "captions": {
+      "vocabulary/arrive/90ed1cbcf0e0.webp": "arriving home for the holiday"
+    }
   },
   {
     "id": "1d25ac96-b4e5-43c4-9ffe-0d2c3dd2837b",
@@ -3984,7 +4129,9 @@
     "meaning": "làm việc; hoạt động; công việc",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/work/662d7ed3bbe4.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4038,7 +4185,10 @@
     ],
     "antonyms": [
       "rest"
-    ]
+    ],
+    "captions": {
+      "vocabulary/work/662d7ed3bbe4.webp": "working late at the office"
+    }
   },
   {
     "id": "eebb2cf7-8ca5-4c06-abfe-2be71fdea81e",
@@ -4047,7 +4197,9 @@
     "meaning": "chơi; chơi nhạc cụ; vở kịch",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/play/1c69eff3415e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4104,7 +4256,10 @@
     "note": "play + môn thể thao — chơi (play tennis, không có the)\nplay the + nhạc cụ — chơi (play the guitar)\nplay with — chơi với\nplay a role — đóng một vai trò\nplay by ear — tùy cơ ứng biến (play it by ear)\nNgười lớn đi chơi thì dùng hang out hoặc go out, không dùng play.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/play/1c69eff3415e.webp": "playing football in the alley"
+    }
   },
   {
     "id": "7fda4c85-d808-42ba-9a99-80cd29307b2d",
@@ -4113,7 +4268,9 @@
     "meaning": "học; biết được",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/learn/84d11a595364.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4154,7 +4311,10 @@
     ],
     "antonyms": [
       "teach"
-    ]
+    ],
+    "captions": {
+      "vocabulary/learn/84d11a595364.webp": "learning to play the guitar"
+    }
   },
   {
     "id": "6db85b80-1fc1-497f-97d4-0bb8101824cc",
@@ -4163,7 +4323,9 @@
     "meaning": "dạy",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/teach/ad08866291e3.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4203,7 +4365,10 @@
     ],
     "antonyms": [
       "learn"
-    ]
+    ],
+    "captions": {
+      "vocabulary/teach/ad08866291e3.webp": "teaching the class about the planets"
+    }
   },
   {
     "id": "36145ad6-382a-4855-bc76-4fa3c398b181",
@@ -4649,7 +4814,9 @@
     "meaning": "nghe thấy; được tin",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/hear/6d5772b85ae5.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4686,7 +4853,10 @@
       "hear from"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/hear/6d5772b85ae5.webp": "did you hear that noise"
+    }
   },
   {
     "id": "e876feac-8f33-45b9-aaab-302c10725862",
@@ -4695,7 +4865,9 @@
     "meaning": "di chuyển; chuyển nhà; làm xúc động",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/move/f5b044e639cb.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4754,7 +4926,10 @@
       "move on"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/move/f5b044e639cb.webp": "moving to a new apartment"
+    }
   },
   {
     "id": "ecb745d3-6a25-496a-a754-a883ef6eea44",
@@ -4857,7 +5032,9 @@
     "meaning": "lớn lên; trồng; dần trở nên",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/grow/ae5963e10335.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4909,7 +5086,10 @@
     "synonyms": [],
     "antonyms": [
       "shrink"
-    ]
+    ],
+    "captions": {
+      "vocabulary/grow/ae5963e10335.webp": "growing vegetables on the roof"
+    }
   },
   {
     "id": "ee9f7abc-1d97-451b-9bbd-c40a8f1eb21c",
@@ -4918,7 +5098,9 @@
     "meaning": "thắng; giành được",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/win/247dce72876d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -4970,7 +5152,10 @@
     "synonyms": [],
     "antonyms": [
       "lose"
-    ]
+    ],
+    "captions": {
+      "vocabulary/win/247dce72876d.webp": "winning the running race"
+    }
   },
   {
     "id": "5b0746c3-3c64-4117-b605-df58f0b2f48d",
@@ -5045,7 +5230,9 @@
     "meaning": "ngồi",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/sit/a33709c5e7e9.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5083,7 +5270,10 @@
     "synonyms": [],
     "antonyms": [
       "stand"
-    ]
+    ],
+    "captions": {
+      "vocabulary/sit/a33709c5e7e9.webp": "sitting on a low stool"
+    }
   },
   {
     "id": "d0ad382a-4abb-4ed3-9a95-46fbb7a2e0a0",
@@ -5092,7 +5282,9 @@
     "meaning": "đứng; chịu đựng",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/stand/b7ad21e75bdb.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5132,7 +5324,10 @@
     "synonyms": [],
     "antonyms": [
       "sit"
-    ]
+    ],
+    "captions": {
+      "vocabulary/stand/b7ad21e75bdb.webp": "standing in the middle of the crowd"
+    }
   },
   {
     "id": "5d2124f1-e091-4bf9-9c47-6da3fda64efb",
@@ -5141,7 +5336,9 @@
     "meaning": "mang, xách, bế",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/carry/56cc3d795dd4.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5173,7 +5370,10 @@
       "carry out"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/carry/56cc3d795dd4.webp": "carrying a sack of rice"
+    }
   },
   {
     "id": "151e5f02-6032-453d-9ee2-5e63f5d119b8",
@@ -5182,7 +5382,9 @@
     "meaning": "cầm, giữ; tổ chức; chứa được",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/hold/1a70de4d712e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5226,7 +5428,10 @@
       "hold on"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/hold/1a70de4d712e.webp": "holding a newborn baby"
+    }
   },
   {
     "id": "03b7ef91-2665-4dca-9743-12e0b7905020",
@@ -5235,7 +5440,9 @@
     "meaning": "đẩy; bấm (nút); thúc ép",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/push/06dbd31a1203.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5279,7 +5486,10 @@
     "synonyms": [],
     "antonyms": [
       "pull"
-    ]
+    ],
+    "captions": {
+      "vocabulary/push/06dbd31a1203.webp": "pushing a broken motorbike"
+    }
   },
   {
     "id": "f7a2cb43-54d3-45b5-9d24-3fc15ff38632",
@@ -5288,7 +5498,9 @@
     "meaning": "kéo",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pull/13676a7a3d70.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5320,7 +5532,10 @@
     "synonyms": [],
     "antonyms": [
       "push"
-    ]
+    ],
+    "captions": {
+      "vocabulary/pull/13676a7a3d70.webp": "pulling a heavy cart"
+    }
   },
   {
     "id": "7412cd40-8de2-4de4-993c-7cdd33b60dcb",
@@ -5329,7 +5544,9 @@
     "meaning": "ném, quăng",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/throw/eb025cc38fda.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5365,7 +5582,10 @@
     ],
     "antonyms": [
       "catch"
-    ]
+    ],
+    "captions": {
+      "vocabulary/throw/eb025cc38fda.webp": "throwing a ball to his dog"
+    }
   },
   {
     "id": "4f80123f-9e1e-4901-b1a5-327ba13d2614",
@@ -5374,7 +5594,9 @@
     "meaning": "ngã, rơi; giảm; mùa thu",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/fall/bee47b99604c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5428,7 +5650,10 @@
     ],
     "antonyms": [
       "rise"
-    ]
+    ],
+    "captions": {
+      "vocabulary/fall/bee47b99604c.webp": "falling on the wet floor"
+    }
   },
   {
     "id": "082be2bd-f436-4808-8c40-dd3b022036f3",
@@ -5437,7 +5662,9 @@
     "meaning": "nhảy; cú nhảy",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/jump/15304c824ffd.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5478,7 +5705,10 @@
     "synonyms": [
       "leap"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/jump/15304c824ffd.webp": "jumping over a puddle"
+    }
   },
   {
     "id": "1844ed52-7d7f-4fdc-acb1-5283ce3a5b52",
@@ -5487,7 +5717,9 @@
     "meaning": "chạm vào; làm xúc động",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/touch/f48ecd91b2fc.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5537,7 +5769,10 @@
     "note": "keep in touch — giữ liên lạc\nget in touch with — liên lạc với\nlose touch — mất liên lạc\ntouch on — đề cập sơ qua\n\"Keep in touch!\" là lời chào khi chia tay lâu ngày.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/touch/f48ecd91b2fc.webp": "touching the wet paint"
+    }
   },
   {
     "id": "db766ad7-a184-4bc9-8015-596addd9ae58",
@@ -5546,7 +5781,9 @@
     "meaning": "chỉ tay; ý, mục đích",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/point/0effea96876d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5583,7 +5820,10 @@
     "note": "point at — chỉ vào\npoint to — chỉ về phía; cho thấy\npoint out — chỉ ra\nWhat's the point? — làm thế để làm gì\nThat's not the point — vấn đề không phải ở đó (point)\non the point of + V-ing — sắp sửa làm gì\n\"I see your point\" là tôi hiểu ý bạn.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/point/0effea96876d.webp": "pointing at the full moon"
+    }
   },
   {
     "id": "86590807-69f4-4386-bf6f-f624e3d49d4c",
@@ -5592,7 +5832,9 @@
     "meaning": "đưa cho; đi ngang qua; đậu (kỳ thi)",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pass/3e8f2b2ad5fc.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5648,7 +5890,10 @@
     "synonyms": [],
     "antonyms": [
       "fail"
-    ]
+    ],
+    "captions": {
+      "vocabulary/pass/3e8f2b2ad5fc.webp": "pass me the fish sauce, please"
+    }
   },
   {
     "id": "cf8e7ccd-96fc-446a-9f03-05b153974ddf",
@@ -5657,7 +5902,9 @@
     "meaning": "quay lại; trả lại",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/return/a5a255bce7f3.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5705,7 +5952,10 @@
       "come back",
       "give back"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/return/a5a255bce7f3.webp": "returning a book to the library"
+    }
   },
   {
     "id": "1c83a69d-b461-4145-b177-dfcfad4e55a8",
@@ -5714,7 +5964,9 @@
     "meaning": "đến được; với tay lấy; liên lạc",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/reach/d530c246e8af.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5756,7 +6008,10 @@
       "arrive"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/reach/d530c246e8af.webp": "reaching for the top shelf"
+    }
   },
   {
     "id": "746ec9e6-7387-46c0-8fd1-b63a9be59407",
@@ -5765,7 +6020,9 @@
     "meaning": "cắt; cắt giảm; vết cắt",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/cut/dfee15f4595d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5809,7 +6066,10 @@
       "cut down on"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/cut/dfee15f4595d.webp": "cutting a watermelon in half"
+    }
   },
   {
     "id": "000705d3-2f95-4b44-b8b3-a05e2249dedb",
@@ -5818,7 +6078,9 @@
     "meaning": "đổ đầy; điền",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/fill/d0f5dc6d364b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5857,7 +6119,10 @@
     "synonyms": [],
     "antonyms": [
       "empty"
-    ]
+    ],
+    "captions": {
+      "vocabulary/fill/d0f5dc6d364b.webp": "filling a bottle with water"
+    }
   },
   {
     "id": "aebb8e7a-465b-4790-9985-86fb8e2afd08",
@@ -5866,7 +6131,9 @@
     "meaning": "dọn dẹp, làm sạch; sạch sẽ",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/clean/5cd2f8c9d6f4.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5905,7 +6172,10 @@
     "synonyms": [],
     "antonyms": [
       "dirty"
-    ]
+    ],
+    "captions": {
+      "vocabulary/clean/5cd2f8c9d6f4.webp": "cleaning the floor with a mop"
+    }
   },
   {
     "id": "6324cfc3-081f-4060-a100-9ad423e3849b",
@@ -5914,7 +6184,9 @@
     "meaning": "nấu ăn; đầu bếp",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/cook/8355f18225e4.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -5951,7 +6223,10 @@
     "note": "cook for — nấu cho ai\ndo the cooking — lo việc nấu nướng\nhome cooking — món nhà nấu\ncook là người nấu; cooker là cái bếp, nồi (không phải người).",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/cook/8355f18225e4.webp": "cooking vegetables in a pan"
+    }
   },
   {
     "id": "5add4192-1398-4559-8cdd-72390a6e6637",
@@ -5960,7 +6235,9 @@
     "meaning": "vẽ; thu hút; trận hòa",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/draw/ee78969627ff.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6011,7 +6288,10 @@
     "note": "draw a picture — vẽ tranh\ndraw attention to — thu hút chú ý đến\ndraw a conclusion — rút ra kết luận\ndraw the curtains — kéo rèm\ndraw là vẽ nét bằng bút; paint là vẽ bằng màu, sơn.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/draw/ee78969627ff.webp": "drawing a house with crayons"
+    }
   },
   {
     "id": "787fb458-12f9-4521-9dc3-f94b47aa6d70",
@@ -6020,7 +6300,9 @@
     "meaning": "thích thú, tận hưởng",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/enjoy/fc77056b0bba.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6061,7 +6343,10 @@
     ],
     "antonyms": [
       "dislike"
-    ]
+    ],
+    "captions": {
+      "vocabulary/enjoy/fc77056b0bba.webp": "enjoying a hot bowl of pho"
+    }
   },
   {
     "id": "52761d8e-517f-4002-aa35-c774250d3e09",
@@ -6070,7 +6355,9 @@
     "meaning": "cười thành tiếng; tiếng cười",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/laugh/0df63d37d47c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6111,7 +6398,10 @@
     "synonyms": [],
     "antonyms": [
       "cry"
-    ]
+    ],
+    "captions": {
+      "vocabulary/laugh/0df63d37d47c.webp": "laughing out loud together"
+    }
   },
   {
     "id": "b96e030c-a7cd-47de-9f15-935d37064355",
@@ -6120,7 +6410,9 @@
     "meaning": "mỉm cười; nụ cười",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/smile/5b2cdb9bc35e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6160,7 +6452,10 @@
     "synonyms": [],
     "antonyms": [
       "frown"
-    ]
+    ],
+    "captions": {
+      "vocabulary/smile/5b2cdb9bc35e.webp": "she smiles at the camera"
+    }
   },
   {
     "id": "0ada4e95-84a2-46de-953c-adbad53bfad3",
@@ -6169,7 +6464,9 @@
     "meaning": "lo lắng; mối lo",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/worry/79e7228ef136.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6216,7 +6513,10 @@
     ],
     "antonyms": [
       "relax"
-    ]
+    ],
+    "captions": {
+      "vocabulary/worry/79e7228ef136.webp": "worried because her son is late"
+    }
   },
   {
     "id": "aeaf50c4-311a-4afc-adc8-6abbbdafd921",
@@ -6225,7 +6525,9 @@
     "meaning": "ước; chúc",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/wish/bf62a4d5ad0f.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6272,7 +6574,10 @@
     "synonyms": [
       "hope"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/wish/bf62a4d5ad0f.webp": "making a birthday wish"
+    }
   },
   {
     "id": "d3d0024a-b3ee-4a74-9b3c-086d8013c700",
@@ -6281,7 +6586,9 @@
     "meaning": "mời",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/invite/4723d722f2cf.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6315,7 +6622,10 @@
     "note": "invite someone to + nơi, sự kiện — mời ai đến\ninvite someone to + V — mời ai làm gì\ninvite someone over — mời ai qua nhà\nThanks for inviting me — cảm ơn vì đã mời (inviting)\nLời mời là invitation; khi nói thân mật có người gọi là invite.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/invite/4723d722f2cf.webp": "inviting her to the wedding"
+    }
   },
   {
     "id": "17d3781f-f8eb-4312-a066-d36ae1730edf",
@@ -6563,7 +6873,9 @@
     "meaning": "nhìn; trông có vẻ",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/look/6a496601ebe5.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6615,7 +6927,10 @@
       "look out"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/look/6a496601ebe5.webp": "looking out of the window"
+    }
   },
   {
     "id": "4d3ae3ac-6a68-4dff-87a5-b05fe82dc7cf",
@@ -6624,7 +6939,9 @@
     "meaning": "kiểm tra; hóa đơn",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/check/df96ea31f4fa.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6667,7 +6984,10 @@
     "synonyms": [
       "examine"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/check/df96ea31f4fa.webp": "checking the tyre pressure"
+    }
   },
   {
     "id": "b1a9dac0-00f1-480f-b5b3-36f5f2f9d8e3",
@@ -6676,7 +6996,9 @@
     "meaning": "sửa chữa; ấn định",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/fix/66606c095d0b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6723,7 +7045,10 @@
     ],
     "antonyms": [
       "break"
-    ]
+    ],
+    "captions": {
+      "vocabulary/fix/66606c095d0b.webp": "fixing the leaking tap"
+    }
   },
   {
     "id": "2dbb32a2-a44d-48a0-9eac-e77b1926c4c2",
@@ -6732,7 +7057,9 @@
     "meaning": "thay đổi; thay (đồ); tiền thối",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/change/d768ab9476f7.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6779,7 +7106,10 @@
       "update"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/change/d768ab9476f7.webp": "changing the light bulb"
+    }
   },
   {
     "id": "8a19982d-ce32-410d-be29-5d801299c0f6",
@@ -6931,7 +7261,9 @@
     "meaning": "thêm vào; cộng",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/add/2aa20b9ed6cf.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -6988,7 +7320,10 @@
     "synonyms": [],
     "antonyms": [
       "remove"
-    ]
+    ],
+    "captions": {
+      "vocabulary/add/2aa20b9ed6cf.webp": "adding sugar to the coffee"
+    }
   },
   {
     "id": "b61d7c06-cb5d-4161-95a8-dc3898904325",
@@ -6997,7 +7332,9 @@
     "meaning": "gỡ bỏ, loại bỏ",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/remove/449601ff81e0.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7038,7 +7375,10 @@
     ],
     "antonyms": [
       "add"
-    ]
+    ],
+    "captions": {
+      "vocabulary/remove/449601ff81e0.webp": "removing a nail from the tyre"
+    }
   },
   {
     "id": "a274087b-f0e8-4c1d-b450-ea91f2757543",
@@ -7047,7 +7387,9 @@
     "meaning": "xây dựng; bản dựng",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/build/5ffdbd276a0b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7095,7 +7437,10 @@
     ],
     "antonyms": [
       "destroy"
-    ]
+    ],
+    "captions": {
+      "vocabulary/build/5ffdbd276a0b.webp": "building a brick wall"
+    }
   },
   {
     "id": "2ab6ba7d-5947-4682-af80-f195d9ef4aa8",
@@ -7204,7 +7549,9 @@
     "meaning": "phát hành; thả ra",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/release/a7a703471a93.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7252,7 +7599,10 @@
       "publish",
       "free"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/release/a7a703471a93.webp": "releasing a bird into the sky"
+    }
   },
   {
     "id": "44988918-5650-474f-920f-e5d74b6bf86b",
@@ -7312,7 +7662,9 @@
     "meaning": "chia sẻ; phần chia",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/share/39af78ebc77c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7356,7 +7708,10 @@
     "note": "share something with — chia sẻ cái gì với ai\nshare a link — gửi đường dẫn\nshare your screen — chia sẻ màn hình\nfair share — phần công bằng\nshare the cost — chia tiền",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/share/39af78ebc77c.webp": "sharing an umbrella in the rain"
+    }
   },
   {
     "id": "03d33304-6ed0-4659-9a29-06ff6024beee",
@@ -7365,7 +7720,9 @@
     "meaning": "thảo luận",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/discuss/affd10feabf2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7403,7 +7760,10 @@
     "synonyms": [
       "talk about"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/discuss/affd10feabf2.webp": "discussing the plan as a team"
+    }
   },
   {
     "id": "f1cfbca3-1f1c-4696-b59c-a2364d95753a",
@@ -7460,7 +7820,9 @@
     "meaning": "lên kế hoạch; kế hoạch",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/plan/a7d3e5f4620c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7501,7 +7863,10 @@
       "prepare"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/plan/a7d3e5f4620c.webp": "planning our summer trip"
+    }
   },
   {
     "id": "2fadd0d2-2d84-461c-a5bf-d501f565c79b",
@@ -7510,7 +7875,9 @@
     "meaning": "chuẩn bị",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/prepare/c6ccdd03658d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7549,7 +7916,10 @@
     "synonyms": [
       "get ready"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/prepare/c6ccdd03658d.webp": "preparing dinner before the guests"
+    }
   },
   {
     "id": "8f34b1de-12bb-43ae-a7dc-de7d74c29eb0",
@@ -7558,7 +7928,9 @@
     "meaning": "báo cáo, tường thuật; bản báo cáo",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/report/58ad980da1dc.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7594,7 +7966,10 @@
     "note": "report to — báo cáo cho ai; làm việc dưới quyền ai\nreport on — đưa tin, báo cáo về\nwrite a report — viết báo cáo\nbug report — báo lỗi\n\"I report to Mai\" là Mai là sếp trực tiếp của tôi.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/report/58ad980da1dc.webp": "reporting live from the flood"
+    }
   },
   {
     "id": "eca4eb74-6f11-4c06-bb02-78a305d877f9",
@@ -7603,7 +7978,9 @@
     "meaning": "giải thích",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/explain/ff034a53f484.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7642,7 +8019,10 @@
     "synonyms": [
       "clarify"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/explain/ff034a53f484.webp": "explaining the diagram on the board"
+    }
   },
   {
     "id": "0389348d-8447-4f99-aa15-e4305ddbd19c",
@@ -7651,7 +8031,9 @@
     "meaning": "cho xem, chỉ cho; chương trình",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/show/4d0c8a7d010b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7695,7 +8077,10 @@
     "synonyms": [],
     "antonyms": [
       "hide"
-    ]
+    ],
+    "captions": {
+      "vocabulary/show/4d0c8a7d010b.webp": "showing photos to grandma"
+    }
   },
   {
     "id": "eb4ce59b-1a99-427a-9dc5-44d30b45795b",
@@ -7753,7 +8138,9 @@
     "meaning": "hỗ trợ, ủng hộ",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/support/bc459a7d8984.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7807,7 +8194,10 @@
     ],
     "antonyms": [
       "oppose"
-    ]
+    ],
+    "captions": {
+      "vocabulary/support/bc459a7d8984.webp": "holding the ladder to support him"
+    }
   },
   {
     "id": "73776bb5-af25-4a5b-9ef5-6fa9401aad60",
@@ -7935,7 +8325,9 @@
     "meaning": "giải quyết",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/solve/91392554d03f.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -7972,7 +8364,10 @@
       "figure out"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/solve/91392554d03f.webp": "solving a jigsaw puzzle"
+    }
   },
   {
     "id": "fc1eae43-b259-4105-9123-d07995375a5a",
@@ -7981,7 +8376,9 @@
     "meaning": "thiết lập, cài đặt; thành lập",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/set-up/7b6e69b2978e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8017,7 +8414,10 @@
     "synonyms": [
       "install"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/set-up/7b6e69b2978e.webp": "setting up a tent"
+    }
   },
   {
     "id": "89684ef9-a9c2-4269-b018-1765b95d3b95",
@@ -8210,7 +8610,9 @@
     "meaning": "lưu; tiết kiệm; cứu",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/save/2c12bb788dee.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8265,7 +8667,10 @@
     "antonyms": [
       "waste",
       "delete"
-    ]
+    ],
+    "captions": {
+      "vocabulary/save/2c12bb788dee.webp": "saving coins in a piggy bank"
+    }
   },
   {
     "id": "72412eb1-c0f0-41bc-916f-bfad3fecc6e6",
@@ -8274,7 +8679,9 @@
     "meaning": "tải (trang, dữ liệu); chất hàng; khối lượng",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/load/f79163deb56d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8319,7 +8726,10 @@
     "synonyms": [],
     "antonyms": [
       "unload"
-    ]
+    ],
+    "captions": {
+      "vocabulary/load/f79163deb56d.webp": "loading boxes onto the truck"
+    }
   },
   {
     "id": "4771bbd3-9e05-4d5d-999c-0e732e90f052",
@@ -8328,7 +8738,9 @@
     "meaning": "chạy; vận hành; điều hành",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/run/5bb7041427b6.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8383,7 +8795,10 @@
       "run into"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/run/5bb7041427b6.webp": "running in the park"
+    }
   },
   {
     "id": "b02c5b17-adbd-49f8-99e7-9c446278f937",
@@ -8392,7 +8807,9 @@
     "meaning": "dừng lại; trạm dừng",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/stop/6b89b5463175.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8435,7 +8852,10 @@
     "antonyms": [
       "start",
       "continue"
-    ]
+    ],
+    "captions": {
+      "vocabulary/stop/6b89b5463175.webp": "stopping at the red light"
+    }
   },
   {
     "id": "4c0e115f-5a24-4765-a8bf-2719c8e693a8",
@@ -8505,7 +8925,9 @@
     "meaning": "làm vỡ, làm hỏng; giờ nghỉ",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/break/4e80e3eaafde.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8557,7 +8979,10 @@
     ],
     "antonyms": [
       "fix"
-    ]
+    ],
+    "captions": {
+      "vocabulary/break/4e80e3eaafde.webp": "I did not mean to break it"
+    }
   },
   {
     "id": "f668eaef-e18c-4892-aa1c-fc9032398aee",
@@ -8566,7 +8991,9 @@
     "meaning": "đề nghị, mời; ưu đãi",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/offer/d699daf15344.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8609,7 +9036,10 @@
     ],
     "antonyms": [
       "refuse"
-    ]
+    ],
+    "captions": {
+      "vocabulary/offer/d699daf15344.webp": "offering his seat on the bus"
+    }
   },
   {
     "id": "66efefc5-bafd-426d-8310-19cb1e534a75",
@@ -8775,7 +9205,9 @@
     "meaning": "dẫn dắt; dẫn đến",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/lead/84350d6c693e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8835,7 +9267,10 @@
     "synonyms": [],
     "antonyms": [
       "follow"
-    ]
+    ],
+    "captions": {
+      "vocabulary/lead/84350d6c693e.webp": "leading the tour group"
+    }
   },
   {
     "id": "724e536c-29b8-4758-a769-2f041156aa5e",
@@ -8844,7 +9279,9 @@
     "meaning": "đồng ý",
     "topic": "work",
     "group": "Work and IT",
-    "images": [],
+    "images": [
+      "vocabulary/agree/7f77f2799df2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -8894,7 +9331,10 @@
     ],
     "antonyms": [
       "disagree"
-    ]
+    ],
+    "captions": {
+      "vocabulary/agree/7f77f2799df2.webp": "we all agree with the idea"
+    }
   },
   {
     "id": "247ddfe5-06e8-46cd-b6b2-57bfa523b7fe",
@@ -9060,7 +9500,9 @@
     "meaning": "đi du lịch, đi lại; việc đi lại",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/travel/d5784e302b34.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9101,7 +9543,10 @@
     "note": "travel to — đi đến đâu\ntravel by — đi bằng phương tiện gì\ntravel around — đi vòng quanh\nAnh-Anh viết travelled, travelling (hai chữ l).\n\"travel\" không đếm được; một chuyến đi là \"a trip\".",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/travel/d5784e302b34.webp": "traveling around the country by train"
+    }
   },
   {
     "id": "1de4793b-6ad6-4e59-85dc-4ad330b2f281",
@@ -9110,7 +9555,9 @@
     "meaning": "thăm, ghé thăm; chuyến thăm",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/visit/812668c41390.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9153,7 +9600,10 @@
     "note": "visit a website — vào một trang web\npay a visit to — ghé thăm\non a visit — đang đi thăm\nKhông nói \"visit to someone\" khi là động từ: \"visit my friend\".",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/visit/812668c41390.webp": "visiting grandma at the weekend"
+    }
   },
   {
     "id": "b28669b0-3cc6-4c23-a255-49d621a1c858",
@@ -9266,7 +9716,9 @@
     "meaning": "làm thủ tục nhận phòng, lên máy bay",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/check-in/93ced26b3049.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9297,7 +9749,10 @@
     "synonyms": [],
     "antonyms": [
       "check out"
-    ]
+    ],
+    "captions": {
+      "vocabulary/check-in/93ced26b3049.webp": "checking in at the airport"
+    }
   },
   {
     "id": "de3016f0-9ff0-4d7d-84e5-1865194d0dcf",
@@ -9352,7 +9807,9 @@
     "meaning": "gọi món, đặt hàng; ra lệnh; trật tự",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/order/56184d35942e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9399,7 +9856,10 @@
       "out of order"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/order/56184d35942e.webp": "ordering food at the counter"
+    }
   },
   {
     "id": "f3bb4642-e719-4266-94d6-3d0ab54f12a9",
@@ -9408,7 +9868,9 @@
     "meaning": "chọn",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/choose/f3b2b25da016.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9448,7 +9910,10 @@
       "select",
       "pick"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/choose/f3b2b25da016.webp": "choosing an ice cream flavor"
+    }
   },
   {
     "id": "794e06ca-7d93-413a-9c3b-faa361bb5a22",
@@ -9519,7 +9984,9 @@
     "meaning": "lỡ (xe); nhớ ai; trượt",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/miss/dd2e221cfbae.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9564,7 +10031,10 @@
     "synonyms": [],
     "antonyms": [
       "catch"
-    ]
+    ],
+    "captions": {
+      "vocabulary/miss/dd2e221cfbae.webp": "oh no, I will miss the bus"
+    }
   },
   {
     "id": "8ddb8ed8-84d4-4dfd-aa1f-4d3469a7b707",
@@ -9573,7 +10043,9 @@
     "meaning": "bắt lấy; kịp (xe); mắc (bệnh)",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/catch/38f65ee365e2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9628,7 +10100,10 @@
     "synonyms": [],
     "antonyms": [
       "miss"
-    ]
+    ],
+    "captions": {
+      "vocabulary/catch/38f65ee365e2.webp": "catching a ball with both hands"
+    }
   },
   {
     "id": "7d4264f6-f12f-4dd8-b9ca-5de0588931d6",
@@ -9637,7 +10112,9 @@
     "meaning": "lái xe; chuyến đi ô tô",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/drive/9ce17b79c0ac.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9682,7 +10159,10 @@
     "note": "drive someone home — chở ai về\ngo for a drive — lái xe đi dạo\ndrive someone crazy — làm ai phát điên\nĐi xe máy, xe đạp dùng ride, không dùng drive.",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/drive/9ce17b79c0ac.webp": "driving a car to work"
+    }
   },
   {
     "id": "25deeb5a-82dd-4bc5-9ef7-9f61cc49e834",
@@ -9691,7 +10171,9 @@
     "meaning": "đi bộ; cuộc dạo bộ",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/walk/10c0e7b46c27.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9730,7 +10212,10 @@
       "run"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/walk/10c0e7b46c27.webp": "walking to school together"
+    }
   },
   {
     "id": "4dacbff0-02a6-4065-9b81-c391c987878f",
@@ -9739,7 +10224,9 @@
     "meaning": "rẽ, quay; trở nên; lượt",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/turn/68ae764a8ff3.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9787,7 +10274,10 @@
       "turn out"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/turn/68ae764a8ff3.webp": "turning at the corner"
+    }
   },
   {
     "id": "d8f4e120-364b-47a2-b68f-b10695bb532b",
@@ -9796,7 +10286,9 @@
     "meaning": "băng qua; dấu gạch chéo",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/cross/db6295d7f785.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9840,7 +10332,10 @@
     "note": "cross the road — qua đường\ncross out — gạch bỏ\ncross your mind — thoáng nghĩ đến\ncross your fingers — cầu may\nQua đường là \"cross the street\"; across là giới từ: \"walk across the street\".",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/cross/db6295d7f785.webp": "crossing the street carefully"
+    }
   },
   {
     "id": "16932fc1-e94a-44c6-86e1-800cc01359b6",
@@ -9849,7 +10344,9 @@
     "meaning": "đi theo; tuân theo; theo kịp ý",
     "topic": "travel",
     "group": "Travel",
-    "images": [],
+    "images": [
+      "vocabulary/follow/ab7168369079.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -9903,7 +10400,10 @@
     ],
     "antonyms": [
       "lead"
-    ]
+    ],
+    "captions": {
+      "vocabulary/follow/ab7168369079.webp": "the ducklings follow their mother"
+    }
   },
   {
     "id": "ea375dad-4736-423c-b77f-ccab89a669a9",
@@ -10012,7 +10512,9 @@
     "meaning": "giới thiệu",
     "topic": "greetings",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/introduce/9b2d06d6885b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10052,7 +10554,10 @@
     "note": "introduce yourself — tự giới thiệu\nintroduce someone to — giới thiệu ai với ai\nGiới thiệu thân mật, người ta hay nói \"This is my friend Lan\".\nNói \"introduce her to him\", không nói \"introduce him her\".",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/introduce/9b2d06d6885b.webp": "let me introduce my friend"
+    }
   },
   {
     "id": "9a1569d9-bb8c-4ab4-8a9a-90ede681b13d",
@@ -10061,7 +10566,9 @@
     "meaning": "so sánh",
     "topic": "greetings",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/compare/50b4d4a65c6b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10095,7 +10602,10 @@
     "note": "compare with — so sánh với\ncompare to — so với; ví như\ncompared to — nếu so với\nbeyond compare — không gì sánh được\nĐầu câu hay dùng: \"Compared to last year, …\".",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/compare/50b4d4a65c6b.webp": "comparing two mangoes"
+    }
   },
   {
     "id": "8ea2ae0b-bdbe-4768-b3a5-a5424b10e82a",
@@ -10300,7 +10810,9 @@
     "meaning": "đoán; sự phỏng đoán",
     "topic": "greetings",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/guess/4421c68e9f89.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10337,7 +10849,10 @@
     "note": "I guess — tôi đoán vậy, chắc là (Mỹ)\nI guess so — chắc vậy\nGuess what! — đoán xem chuyện gì nào\ntake a guess — thử đoán",
     "seeAlso": [],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/guess/4421c68e9f89.webp": "guessing what is inside the box"
+    }
   },
   {
     "id": "f99cc41e-8982-4209-9aa5-92ee31343b72",
@@ -10641,7 +11156,9 @@
     "meaning": "hết, cạn",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/run-out-of/19534788f83b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10670,7 +11187,10 @@
       "run"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/run-out-of/19534788f83b.webp": "we have run out of rice"
+    }
   },
   {
     "id": "ed5db0d5-28a9-4aea-abc2-ea5f9816e4eb",
@@ -10679,7 +11199,9 @@
     "meaning": "chăm sóc; lo liệu",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/take-care-of/9975a450a98e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10720,7 +11242,10 @@
     ],
     "antonyms": [
       "neglect"
-    ]
+    ],
+    "captions": {
+      "vocabulary/take-care-of/9975a450a98e.webp": "the nurse takes care of him"
+    }
   },
   {
     "id": "e3ab6cf3-f037-4ae0-9791-cbeefa4a665a",
@@ -10771,7 +11296,9 @@
     "meaning": "nhặt lên; đón; học lóm",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pick-up/e46de3b09ff0.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10815,7 +11342,10 @@
     "synonyms": [],
     "antonyms": [
       "drop off"
-    ]
+    ],
+    "captions": {
+      "vocabulary/pick-up/e46de3b09ff0.webp": "picking up a coin"
+    }
   },
   {
     "id": "cc6867df-be13-47c7-a1ad-9705b80f18fd",
@@ -10824,7 +11354,9 @@
     "meaning": "đưa đến, giao; ngủ gật",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/drop-off/4dcc10a700ef.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10862,7 +11394,10 @@
     "synonyms": [],
     "antonyms": [
       "pick up"
-    ]
+    ],
+    "captions": {
+      "vocabulary/drop-off/4dcc10a700ef.webp": "dropping off his daughter at school"
+    }
   },
   {
     "id": "ac5f60ff-b033-44da-a7e3-7f743474c0db",
@@ -10871,7 +11406,9 @@
     "meaning": "bật",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/turn-on/5d5c3fcc33a8.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10904,7 +11441,10 @@
     ],
     "antonyms": [
       "turn off"
-    ]
+    ],
+    "captions": {
+      "vocabulary/turn-on/5d5c3fcc33a8.webp": "turning on the light"
+    }
   },
   {
     "id": "5bbfa57a-ecf9-428f-bb90-b0ba151ad950",
@@ -10913,7 +11453,9 @@
     "meaning": "tắt",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/turn-off/e741980c4797.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10946,7 +11488,10 @@
     ],
     "antonyms": [
       "turn on"
-    ]
+    ],
+    "captions": {
+      "vocabulary/turn-off/e741980c4797.webp": "turning off the electric fan"
+    }
   },
   {
     "id": "c5adf2ab-8453-47ec-a89e-5afada3a2afc",
@@ -10955,7 +11500,9 @@
     "meaning": "mặc vào; tăng cân",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/put-on/a1c21df031f8.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -10993,7 +11540,10 @@
     "synonyms": [],
     "antonyms": [
       "take off"
-    ]
+    ],
+    "captions": {
+      "vocabulary/put-on/a1c21df031f8.webp": "putting on a warm jacket"
+    }
   },
   {
     "id": "5925df2d-da06-47a3-ba65-d6081b8a9dab",
@@ -11002,7 +11552,9 @@
     "meaning": "cởi ra; cất cánh; nghỉ",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/take-off/f1ac678f73a2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11049,7 +11601,10 @@
     "antonyms": [
       "put on",
       "land"
-    ]
+    ],
+    "captions": {
+      "vocabulary/take-off/f1ac678f73a2.webp": "taking off shoes at the door"
+    }
   },
   {
     "id": "3f793964-021e-4ddb-84be-f906d568d3c8",
@@ -11246,7 +11801,9 @@
     "meaning": "chăm sóc, trông nom",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/look-after/4bd208e86162.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11280,7 +11837,10 @@
     ],
     "antonyms": [
       "neglect"
-    ]
+    ],
+    "captions": {
+      "vocabulary/look-after/4bd208e86162.webp": "looking after the little boy"
+    }
   },
   {
     "id": "ee4584fa-1d09-48a6-9431-50555ab13fbc",
@@ -11289,7 +11849,9 @@
     "meaning": "tra cứu",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/look-up/a74ea5298953.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11321,7 +11883,10 @@
     "synonyms": [
       "search"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/look-up/a74ea5298953.webp": "looking up a word in the dictionary"
+    }
   },
   {
     "id": "8775a10d-789a-491d-bdba-01853add8c04",
@@ -11372,7 +11937,9 @@
     "meaning": "coi chừng",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/look-out/5b5984174a8d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11404,7 +11971,10 @@
     "synonyms": [
       "watch out"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/look-out/5b5984174a8d.webp": "look out, the ball is coming"
+    }
   },
   {
     "id": "88e7e483-b6b5-42b7-ac38-768546a2a2ad",
@@ -11457,7 +12027,9 @@
     "meaning": "tham gia",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/take-part-in/7e80e8c0d2da.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11491,7 +12063,10 @@
       "join",
       "participate in"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/take-part-in/7e80e8c0d2da.webp": "taking part in a tug of war"
+    }
   },
   {
     "id": "03557581-21b4-4280-82de-160b3ab7b90a",
@@ -11500,7 +12075,9 @@
     "meaning": "thay phiên nhau",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/take-turns/1f571fa6aa26.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11531,7 +12108,10 @@
       "turn"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/take-turns/1f571fa6aa26.webp": "children taking turns on the swing"
+    }
   },
   {
     "id": "1bceb0ca-c87f-41e5-b1e1-a613432ca5d4",
@@ -11540,7 +12120,9 @@
     "meaning": "lên (xe buýt, tàu, máy bay)",
     "topic": "travel",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/get-on/fea7d3445396.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11574,7 +12156,10 @@
     ],
     "antonyms": [
       "get off"
-    ]
+    ],
+    "captions": {
+      "vocabulary/get-on/fea7d3445396.webp": "getting on the plane"
+    }
   },
   {
     "id": "5b92c9ab-c586-4af3-9dc0-10a05bbee60c",
@@ -11583,7 +12168,9 @@
     "meaning": "xuống (xe buýt, tàu, máy bay)",
     "topic": "travel",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/get-off/0ade781060ea.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11615,7 +12202,10 @@
     "synonyms": [],
     "antonyms": [
       "get on"
-    ]
+    ],
+    "captions": {
+      "vocabulary/get-off/0ade781060ea.webp": "getting off the bus"
+    }
   },
   {
     "id": "d589c112-98b7-4c58-b841-05c363e7b0dc",
@@ -11665,7 +12255,9 @@
     "meaning": "bị lạc đường",
     "topic": "travel",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/get-lost/4bcc357c4065.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11698,7 +12290,10 @@
     "synonyms": [
       "lose your way"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/get-lost/4bcc357c4065.webp": "we got lost in the alleys"
+    }
   },
   {
     "id": "384a44c0-fac4-49b6-8d1b-ae5649152ca3",
@@ -11940,7 +12535,9 @@
     "meaning": "ghé qua nhà chơi",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/come-over/1a7b7923521c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -11973,7 +12570,10 @@
     "synonyms": [
       "visit"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/come-over/1a7b7923521c.webp": "come over to my house tonight"
+    }
   },
   {
     "id": "d1d22e1f-211a-48f4-8c74-8f12dfccbb8c",
@@ -12116,7 +12716,9 @@
     "meaning": "giữ liên lạc",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/keep-in-touch/ad218a47b7fb.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12150,7 +12752,10 @@
     ],
     "antonyms": [
       "lose touch"
-    ]
+    ],
+    "captions": {
+      "vocabulary/keep-in-touch/ad218a47b7fb.webp": "we keep in touch by video call"
+    }
   },
   {
     "id": "82585af9-cf30-4c22-ad91-c5e0879046d4",
@@ -12159,7 +12764,9 @@
     "meaning": "đi ăn ngoài",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/eat-out/1ae49909f253.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12189,7 +12796,10 @@
       "eat"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/eat-out/1ae49909f253.webp": "eating out with the family"
+    }
   },
   {
     "id": "bb34ca46-250c-4a05-bf3a-2490766d290f",
@@ -12198,7 +12808,9 @@
     "meaning": "ngủ nướng",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/sleep-in/8ad15c819347.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12227,7 +12839,10 @@
       "sleep"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/sleep-in/8ad15c819347.webp": "sleeping in on Sunday morning"
+    }
   },
   {
     "id": "59ce4a20-7716-4275-87e4-20cba8092e98",
@@ -12236,7 +12851,9 @@
     "meaning": "chú ý đến",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pay-attention-to/eb6f9dab0ed7.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12269,7 +12886,10 @@
     ],
     "antonyms": [
       "ignore"
-    ]
+    ],
+    "captions": {
+      "vocabulary/pay-attention-to/eb6f9dab0ed7.webp": "pay attention to how I fold"
+    }
   },
   {
     "id": "72d63937-2a41-457a-a0b0-d4e8f7c8b55c",
@@ -12278,7 +12898,9 @@
     "meaning": "bán hết",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/sell-out/d7e4d950df6e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12307,7 +12929,10 @@
       "sell"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/sell-out/d7e4d950df6e.webp": "the bread has sold out"
+    }
   },
   {
     "id": "00843ea5-a17a-48d1-a231-66aa519c21de",
@@ -12356,7 +12981,9 @@
     "meaning": "nói to lên; lên tiếng",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/speak-up/84d60ac4467b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12392,7 +13019,10 @@
       "speak"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/speak-up/84d60ac4467b.webp": "please speak up, I cannot hear"
+    }
   },
   {
     "id": "5b8ce37f-3efc-4547-8518-a88de13005fa",
@@ -12401,7 +13031,9 @@
     "meaning": "rủ đi chơi, hẹn hò",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/ask-out/a2614da7080b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12431,7 +13063,10 @@
       "invite"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/ask-out/a2614da7080b.webp": "asking her out to the movies"
+    }
   },
   {
     "id": "8896007b-55a3-43dd-b28e-1ca7f228972a",
@@ -12440,7 +13075,9 @@
     "meaning": "coi chừng, cẩn thận",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/watch-out/591f1993fea3.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12473,7 +13110,10 @@
       "look out",
       "be careful"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/watch-out/591f1993fea3.webp": "watch out for the motorbike"
+    }
   },
   {
     "id": "5e2a28ba-8ce7-4fb6-8259-42150f1b7339",
@@ -12610,7 +13250,9 @@
     "meaning": "mặc thử, đi thử",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/try-on/71f3b3ae47e8.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12640,7 +13282,10 @@
       "put on"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/try-on/71f3b3ae47e8.webp": "trying on a new dress"
+    }
   },
   {
     "id": "38679da4-ce57-4f33-9d3e-0086945be23f",
@@ -12691,7 +13336,9 @@
     "meaning": "cất đi, dọn vào chỗ",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/put-away/0cb6a318a7b2.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12722,7 +13369,10 @@
     "synonyms": [],
     "antonyms": [
       "take out"
-    ]
+    ],
+    "captions": {
+      "vocabulary/put-away/0cb6a318a7b2.webp": "putting away the clean clothes"
+    }
   },
   {
     "id": "e838af51-87d8-4596-9392-db40d390234a",
@@ -12904,7 +13554,9 @@
     "meaning": "thức khuya",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/stay-up/21ec010b206e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12936,7 +13588,10 @@
     "synonyms": [],
     "antonyms": [
       "go to bed"
-    ]
+    ],
+    "captions": {
+      "vocabulary/stay-up/21ec010b206e.webp": "staying up late to study"
+    }
   },
   {
     "id": "6a20b92c-146e-49dc-a38d-a9dd9595620a",
@@ -12945,7 +13600,9 @@
     "meaning": "tập thể dục; ổn thỏa; tính ra",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/work-out/e565696d364a.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -12990,7 +13647,10 @@
       "exercise",
       "figure out"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/work-out/e565696d364a.webp": "working out at the gym"
+    }
   },
   {
     "id": "e744189b-40e8-4127-b515-67de6f46f589",
@@ -13082,7 +13742,9 @@
     "meaning": "khoe khoang",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/show-off/6ca68eb66c9a.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13114,7 +13776,10 @@
     "synonyms": [
       "brag"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/show-off/6ca68eb66c9a.webp": "showing off his new motorbike"
+    }
   },
   {
     "id": "e04a5f0f-7363-44a2-9119-03a23ebf709c",
@@ -13167,7 +13832,9 @@
     "meaning": "lớn lên, trưởng thành",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/grow-up/c822ee571544.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13198,7 +13865,10 @@
       "bring up"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/grow-up/c822ee571544.webp": "she is growing up so fast"
+    }
   },
   {
     "id": "76ade86b-8e98-4ace-8eb5-dba60f9c0f0e",
@@ -13207,7 +13877,9 @@
     "meaning": "ngủ thiếp đi",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/fall-asleep/78853c5ccbd4.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13242,7 +13914,10 @@
     ],
     "antonyms": [
       "wake up"
-    ]
+    ],
+    "captions": {
+      "vocabulary/fall-asleep/78853c5ccbd4.webp": "falling asleep over a book"
+    }
   },
   {
     "id": "d0a7b37d-e257-49ca-bfc6-243288f3cb52",
@@ -13251,7 +13926,9 @@
     "meaning": "phải lòng, yêu",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/fall-in-love/c1cbbf0e2596.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13282,7 +13959,10 @@
       "love"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/fall-in-love/c1cbbf0e2596.webp": "they are falling in love"
+    }
   },
   {
     "id": "89002533-3bd1-4dd1-860d-65a256d66267",
@@ -13364,7 +14044,9 @@
     "meaning": "nổi bật",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/stand-out/fb37efc1362e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13395,7 +14077,10 @@
     "synonyms": [],
     "antonyms": [
       "blend in"
-    ]
+    ],
+    "captions": {
+      "vocabulary/stand-out/fb37efc1362e.webp": "the red umbrella stands out"
+    }
   },
   {
     "id": "6f719044-f15a-44e3-8472-2fd49ce955b7",
@@ -13490,7 +14175,9 @@
     "meaning": "chờ chút; giữ chặt",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/hold-on/4054342c1a6c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13530,7 +14217,10 @@
     ],
     "antonyms": [
       "let go"
-    ]
+    ],
+    "captions": {
+      "vocabulary/hold-on/4054342c1a6c.webp": "hold on tight to the handrail"
+    }
   },
   {
     "id": "4d5c67a5-4f0e-4ffa-bd08-54daa4cf7ac0",
@@ -13539,7 +14229,9 @@
     "meaning": "tấp xe vào lề",
     "topic": "travel",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pull-over/d459ec0452dc.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13568,7 +14260,10 @@
       "pull"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/pull-over/d459ec0452dc.webp": "pulling over to answer the phone"
+    }
   },
   {
     "id": "5b77860c-e361-45fd-aa28-f2ed12f1fcf6",
@@ -13577,7 +14272,9 @@
     "meaning": "vứt đi; bỏ phí",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/throw-away/f7ab27ba4d61.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13611,7 +14308,10 @@
     ],
     "antonyms": [
       "keep"
-    ]
+    ],
+    "captions": {
+      "vocabulary/throw-away/f7ab27ba4d61.webp": "throwing away old newspapers"
+    }
   },
   {
     "id": "47d8ba95-805e-4cea-8abd-f1101eb9cf37",
@@ -13620,7 +14320,9 @@
     "meaning": "nôn, ói",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/throw-up/c4d64124cdeb.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13652,7 +14354,10 @@
     "synonyms": [
       "vomit"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/throw-up/c4d64124cdeb.webp": "he feels sick and throws up"
+    }
   },
   {
     "id": "5f74a68b-d2fb-4ae1-ac2b-f8ab57619845",
@@ -13701,7 +14406,9 @@
     "meaning": "ngất xỉu",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/pass-out/8e8d2a828c9d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13732,7 +14439,10 @@
     "synonyms": [
       "faint"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/pass-out/8e8d2a828c9d.webp": "passing out in the heat"
+    }
   },
   {
     "id": "30523c3d-dac0-47fa-b6a1-92811dba2c9b",
@@ -13781,7 +14491,9 @@
     "meaning": "điền (đơn, chỗ trống)",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/fill-in/185cd0191d1d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13813,7 +14525,10 @@
       "fill out",
       "complete"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/fill-in/185cd0191d1d.webp": "filling in the application form"
+    }
   },
   {
     "id": "03d0f971-2264-4c9b-8b27-a1d2ea2f9b4a",
@@ -13822,7 +14537,9 @@
     "meaning": "từ chối; vặn nhỏ",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/turn-down/228fe36f7953.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13864,7 +14581,10 @@
     "antonyms": [
       "accept",
       "turn up"
-    ]
+    ],
+    "captions": {
+      "vocabulary/turn-down/228fe36f7953.webp": "turning down the music"
+    }
   },
   {
     "id": "8c2e2243-7825-4b02-8543-27a8d00fdcc3",
@@ -13950,7 +14670,9 @@
     "meaning": "đuổi kịp; gặp nhau hàn huyên",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/catch-up/796f441007de.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -13988,7 +14710,10 @@
     "synonyms": [],
     "antonyms": [
       "fall behind"
-    ]
+    ],
+    "captions": {
+      "vocabulary/catch-up/796f441007de.webp": "catching up over a cup of coffee"
+    }
   },
   {
     "id": "adb60427-d702-4ccb-8d95-3ffc1c9ccce6",
@@ -14086,7 +14811,9 @@
     "meaning": "bị hỏng; suy sụp",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/break-down/e057c8596689.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -14124,7 +14851,10 @@
     "synonyms": [
       "stop working"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/break-down/e057c8596689.webp": "the car has broken down"
+    }
   },
   {
     "id": "aa8a8351-53e1-4f53-b158-a86b9390829c",
@@ -14133,7 +14863,9 @@
     "meaning": "chia tay",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/break-up/785ad460a336.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -14167,7 +14899,10 @@
     ],
     "antonyms": [
       "get together"
-    ]
+    ],
+    "captions": {
+      "vocabulary/break-up/785ad460a336.webp": "they decided to break up"
+    }
   },
   {
     "id": "6243c48d-aa1b-4624-824f-b2467639cd82",
@@ -14176,7 +14911,9 @@
     "meaning": "đột nhập",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/break-into/45926a57c586.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -14208,7 +14945,10 @@
     "synonyms": [
       "burgle"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/break-into/45926a57c586.webp": "someone is breaking into the house"
+    }
   },
   {
     "id": "743cf461-fc5c-4305-9abf-9e327d29dc98",
@@ -14255,7 +14995,9 @@
     "meaning": "để dành tiền",
     "topic": "daily",
     "group": "Phrasal verbs",
-    "images": [],
+    "images": [
+      "vocabulary/save-up/691586999b2d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -14285,7 +15027,10 @@
       "spend"
     ],
     "synonyms": [],
-    "antonyms": []
+    "antonyms": [],
+    "captions": {
+      "vocabulary/save-up/691586999b2d.webp": "saving up for a bicycle"
+    }
   },
   {
     "id": "e19dade7-5295-4853-8028-7b9b7f8012a7",
@@ -23207,7 +23952,9 @@
     "meaning": "giấc mơ; ước mơ",
     "topic": "daily",
     "group": "Life, work and study",
-    "images": [],
+    "images": [
+      "vocabulary/dream/c92f04189181.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -23249,6 +23996,9 @@
     "verbParts": {
       "past": "dreamed",
       "participle": "dreamed"
+    },
+    "captions": {
+      "vocabulary/dream/c92f04189181.webp": "dreaming about flying at night"
     }
   },
   {
@@ -25360,7 +26110,9 @@
     "meaning": "điểm số; lớp, cấp",
     "topic": "work",
     "group": "Life, work and study",
-    "images": [],
+    "images": [
+      "vocabulary/grade/44a9c6cef416.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -25400,6 +26152,9 @@
     "verbParts": {
       "past": "graded",
       "participle": "graded"
+    },
+    "captions": {
+      "vocabulary/grade/44a9c6cef416.webp": "the teacher grades the tests"
     }
   },
   {
@@ -25443,7 +26198,9 @@
     "meaning": "buổi phỏng vấn",
     "topic": "work",
     "group": "Life, work and study",
-    "images": [],
+    "images": [
+      "vocabulary/interview/c134fc1a60a0.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -25480,6 +26237,9 @@
     "verbParts": {
       "past": "interviewed",
       "participle": "interviewed"
+    },
+    "captions": {
+      "vocabulary/interview/c134fc1a60a0.webp": "interviewing her for the job"
     }
   },
   {
@@ -26376,7 +27136,9 @@
     "meaning": "khuyến khích, động viên",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/encourage/98089234fc67.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -26407,6 +27169,9 @@
     "verbParts": {
       "past": "encouraged",
       "participle": "encouraged"
+    },
+    "captions": {
+      "vocabulary/encourage/98089234fc67.webp": "encouraging the runner not to stop"
     }
   },
   {
@@ -26905,7 +27670,9 @@
     "meaning": "cảnh báo",
     "topic": "daily",
     "group": "Everyday verbs",
-    "images": [],
+    "images": [
+      "vocabulary/warn/ad70fb6145b4.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -26934,6 +27701,9 @@
     "verbParts": {
       "past": "warned",
       "participle": "warned"
+    },
+    "captions": {
+      "vocabulary/warn/ad70fb6145b4.webp": "warning her about the hot pot"
     }
   },
   {
@@ -27222,7 +27992,9 @@
     "meaning": "tránh",
     "topic": "daily",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/avoid/f916e3a001a8.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -27253,6 +28025,9 @@
     "verbParts": {
       "past": "avoided",
       "participle": "avoided"
+    },
+    "captions": {
+      "vocabulary/avoid/f916e3a001a8.webp": "stepping aside to avoid the puddle"
     }
   },
   {
@@ -27304,7 +28079,9 @@
     "meaning": "phàn nàn",
     "topic": "daily",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/complain/fd8f87f7502e.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -27335,6 +28112,9 @@
     "verbParts": {
       "past": "complained",
       "participle": "complained"
+    },
+    "captions": {
+      "vocabulary/complain/fd8f87f7502e.webp": "complaining about the cold soup"
     }
   },
   {
@@ -27344,7 +28124,9 @@
     "meaning": "tập trung vào",
     "topic": "daily",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/focus-on/2397f1dcd766.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -27377,6 +28159,9 @@
     "verbParts": {
       "past": "focused on",
       "participle": "focused on"
+    },
+    "captions": {
+      "vocabulary/focus-on/2397f1dcd766.webp": "focusing on threading the needle"
     }
   },
   {
@@ -27386,7 +28171,9 @@
     "meaning": "hứa",
     "topic": "daily",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/promise/dc260ae57291.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -27425,6 +28212,9 @@
     "verbParts": {
       "past": "promised",
       "participle": "promised"
+    },
+    "captions": {
+      "vocabulary/promise/dc260ae57291.webp": "I promise to be home early"
     }
   },
   {
@@ -27434,7 +28224,9 @@
     "meaning": "từ chối",
     "topic": "daily",
     "group": "Communication",
-    "images": [],
+    "images": [
+      "vocabulary/refuse/b7e4d0e21023.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -27466,6 +28258,9 @@
     "verbParts": {
       "past": "refused",
       "participle": "refused"
+    },
+    "captions": {
+      "vocabulary/refuse/b7e4d0e21023.webp": "refusing a second bowl of rice"
     }
   },
   {

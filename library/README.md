@@ -28,7 +28,7 @@
 
 - Mỗi từ là một thư mục trên R2: `vocabulary/<từ>/`, ví dụ `vocabulary/empty/`. Cụm từ thì thay dấu cách bằng gạch nối.
 - Mỗi thẻ có tối đa 5 ảnh. Thêm ảnh khi một ảnh không diễn tả hết các nghĩa.
-- Ảnh tạo mới bằng AI theo [generate-image-rule.md](generate-image-rule.md): người Việt và bối cảnh gần gũi, không có chữ trong ảnh, 1200×800.
+- Ảnh tạo mới bằng AI: xem [generate-image-rule.md](generate-image-rule.md) (phong cách, nhân vật, địa điểm là gợi ý; bắt buộc không vẽ chú thích vào ảnh, 1200×800).
 - Tên file là mã tính từ nội dung ảnh. Không ghi đè một khóa bằng ảnh khác, vì trình duyệt cache ảnh 1 năm.
 - Thêm ảnh bằng script (tải lên R2 và ghi vào `cards.json`), rồi đồng bộ như bình thường:
 

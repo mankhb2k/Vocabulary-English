@@ -6,3 +6,6 @@ dist/
 backups/
 library/REVIEW.md
 library/drafts/
+library/word-images/*.webp
+library/word-images/*.jpg
+library/word-images/cost.log
