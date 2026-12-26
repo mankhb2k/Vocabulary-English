@@ -4,7 +4,7 @@ import styles from './LibraryView.module.css';
 import { Badge, Button, Card, IconButton } from '../ui/index.js';
 import { definitionLines, PLACEHOLDER_IMAGE } from '../../lib/vocabulary.js';
 
-const formLabels = { verb: 'Verb forms', noun: 'Plural', adjective: 'Comparative and superlative', adverb: 'Comparative and superlative (adverb)' };
+const formLabels = { verb: 'Verb', noun: 'Plural', adjective: 'Comparative and superlative', adverb: 'Comparative and superlative (adverb)' };
 
 function Section({ title, children }) {
   return <section className={styles.section}><span className="section-label">{title}</span>{children}</section>;
@@ -12,6 +12,14 @@ function Section({ title, children }) {
 
 function Examples({ items }) {
   return <ul className={styles.examples}>{items.map((example, index) => <li key={index}>{example}</li>)}</ul>;
+}
+
+// One phrase per line, written as "phrase — meaning". Other lines are plain remarks.
+function Note({ text }) {
+  return <ul className={styles.notes}>{text.split('\n').filter(Boolean).map((line, index) => {
+    const [phrase, ...meaning] = line.split(' — ');
+    return <li key={index}>{meaning.length ? <><strong>{phrase}</strong> — {meaning.join(' — ')}</> : line}</li>;
+  })}</ul>;
 }
 
 // Cards saved from Add word have no senses, only a plain definition and a list of examples.
@@ -76,7 +84,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
             <p className={styles.derivedExample}>{item.example}</p>
           </li>)}</ul>
         </Section>}
-        {card.notes && <Section title="USAGE NOTE"><p className={styles.notes}>{card.notes}</p></Section>}
+        {card.notes && <Section title="NOTE"><Note text={card.notes}/></Section>}
         {seeAlso.length > 0 && <Section title="SEE ALSO">
           <div className={styles.links}>{seeAlso.map((item) => <Button key={item.id} variant="secondary" size="small" onClick={() => onOpen(item)}>{item.english}</Button>)}</div>
         </Section>}

@@ -44,6 +44,11 @@ test('a form group needs a sense with that part of speech', () => {
   hasError([card({ forms: ['emptied'] })], 'chia nhóm');
 });
 
+test('a note phrase must use the word of the card', () => {
+  assert.deepEqual(validateLibrary([card({ note: 'on an empty stomach — khi bụng đói\nMột lưu ý chung.' })]), []);
+  hasError([card({ note: 'on a full stomach — khi no' })], 'note: cụm từ');
+});
+
 test('a definition cannot start with a part-of-speech label', () => {
   const senses = [{ ...card().senses[0], definition: 'Adjective: having nothing inside.' }];
   hasError([card({ senses })], 'nhãn loại từ');

@@ -91,6 +91,12 @@ export function validateLibrary(cards) {
     });
     if (exampleCount < 3) fail(`cần ít nhất 3 ví dụ, đang có ${exampleCount}`);
 
+    // Mỗi dòng note dạng "cụm từ — nghĩa" phải là cụm đi với chính từ đó.
+    text(card.note).split('\n').filter((line) => line.includes(' — ')).forEach((line) => {
+      const phrase = line.split(' — ')[0];
+      if (!containsAny(phrase, [word, ...forms])) fail(`note: cụm từ không chứa từ hoặc dạng của từ: "${phrase}"`);
+    });
+
     list(card.related).forEach((related) => {
       const other = text(related.word);
       const where = `từ phái sinh "${other}"`;
@@ -126,7 +132,7 @@ export function renderReview(cards, imageBase) {
       lines.push('', '**Từ phái sinh:**');
       card.related.forEach((related) => lines.push(`- **${related.word}** (_${related.pos}_): ${related.definition} Ví dụ: ${related.example}`));
     }
-    if (card.note) lines.push('', `**Lưu ý:** ${card.note}`);
+    if (card.note) lines.push('', '**Note:**', ...card.note.split('\n').map((line) => `- ${line}`));
     if (card.seeAlso?.length) lines.push('', `**Xem thêm:** ${card.seeAlso.join(', ')}`);
     return lines.join('\n');
   });

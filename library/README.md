@@ -14,7 +14,7 @@
 | `senses` | Các nghĩa: `pos`, `definition`, `examples`. |
 | `forms` | Dạng biến đổi ngữ pháp, chia nhóm theo loại từ (xem bên dưới). Chỉ liệt kê. |
 | `related` | Từ phái sinh: `word`, `pos`, `definition`, `example`. |
-| `note` | Lưu ý cách dùng, viết bằng tiếng Việt. Có thể để trống. |
+| `note` | Cụm từ đi kèm và cách dùng trong câu (xem bên dưới). Có thể để trống. |
 | `seeAlso` | Các thẻ khác dễ nhầm hoặc liên quan. |
 
 `pos` chỉ nhận: `noun`, `verb`, `adjective`, `adverb`, `preposition`, `conjunction`, `pronoun`, `interjection`, `determiner`.
@@ -41,6 +41,17 @@
 | `adjective`, `adverb` | So sánh hơn, so sánh nhất | `emptier`, `emptiest` |
 
 Chỉ có nhóm khi thẻ có nghĩa thuộc loại từ đó. Một cách viết được xuất hiện ở hai nhóm. Từ không có biến đổi thì để `{}`.
+
+## Note
+
+Ghi từ này thường đi với gì trong câu: giới từ đi sau, động từ đi cùng, cụm từ cố định. Mỗi dòng một mục:
+
+```
+capable of + V-ing — có khả năng làm gì
+```
+
+- Bên trái dấu ` — ` là cụm tiếng Anh, phải chứa từ gốc hoặc một dạng trong `forms`. Bên phải là nghĩa tiếng Việt.
+- Lưu ý chung không phải cụm từ thì viết thành một dòng riêng, không có dấu ` — `.
 
 ## Khi nào chung thẻ, khi nào tách thẻ
 

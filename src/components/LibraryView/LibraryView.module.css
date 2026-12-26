@@ -187,11 +187,17 @@
   white-space: pre-line;
 }
 .notes {
+  display: grid;
+  gap: var(--space-3);
   margin: 0;
+  padding: 0;
   color: var(--muted);
   font-size: var(--font-size-md);
   line-height: 1.6;
-  white-space: pre-line;
+  list-style: none;
+}
+.notes strong {
+  color: var(--navy);
 }
 .examples {
   display: grid;
@@ -232,12 +238,18 @@
   gap: var(--space-4);
   margin: 0;
 }
+.forms dt,
+.forms dd {
+  display: inline;
+}
 .forms dt {
   color: var(--muted);
-  font-size: var(--font-size-sm);
+}
+.forms dt::after {
+  content: ': ';
 }
 .forms dd {
-  margin: var(--space-1) 0 0;
+  margin: 0;
   font-weight: var(--font-weight-bold);
 }
 .derived {
@@ -276,9 +288,6 @@
   }
   .content {
     padding: 0 var(--space-14) var(--space-12);
-  }
-  .forms {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 599px) {
