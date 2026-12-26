@@ -11,6 +11,7 @@
 | `pronunciation` | IPA giọng Mỹ, đặt giữa hai dấu `/`. |
 | `topic` | `daily`, `greetings` (hiện là Conversation), `work`, `travel` hoặc `other`. |
 | `images` | Tối đa 5 khóa ảnh trên R2. Ảnh đầu tiên là ảnh bìa. Chưa có ảnh thì để `[]`, web hiện ảnh tạm. |
+| `captions` | Câu mô tả cho từng ảnh, gắn theo khóa ảnh: `{ "<khóa ảnh>": "waiting for the bus" }`. Web vẽ chữ lên ảnh. |
 | `senses` | Các nghĩa: `pos`, `definition`, `examples`. |
 | `forms` | Dạng biến đổi ngữ pháp, chia nhóm theo loại từ (xem bên dưới). Chỉ liệt kê. |
 | `verbParts` | Quá khứ và quá khứ phân từ, bắt buộc khi có `forms.verb` (xem bên dưới). |
@@ -24,7 +25,7 @@
 
 - Mỗi từ là một thư mục trên R2: `vocabulary/<từ>/`, ví dụ `vocabulary/empty/`. Cụm từ thì thay dấu cách bằng gạch nối.
 - Mỗi thẻ có tối đa 5 ảnh. Thêm ảnh khi một ảnh không diễn tả hết các nghĩa.
-- Ảnh tạo mới bằng AI: kích thước 1200×800 (tỉ lệ 3:2) để giảm chi phí. Đã thử `gpt-image-2.6-flare` chất lượng `low`: khoảng $0.017 một ảnh (12/2026). Ảnh lỗi thì tạo lại ở chất lượng cao hơn.
+- Ảnh tạo mới bằng AI theo [generate-image-rule.md](generate-image-rule.md): người Việt và bối cảnh gần gũi, không có chữ trong ảnh, 1200×800.
 - Tên file là mã tính từ nội dung ảnh. Không ghi đè một khóa bằng ảnh khác, vì trình duyệt cache ảnh 1 năm.
 - Thêm ảnh bằng script (tải lên R2 và ghi vào `cards.json`), rồi đồng bộ như bình thường:
 

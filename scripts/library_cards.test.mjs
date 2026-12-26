@@ -40,6 +40,15 @@ test('every image reaches the app, cover first', () => {
   });
 });
 
+test('a caption stays with its image when the images are reordered', async () => {
+  const sample = { ...source[0], images: ['vocabulary/x/a.webp', 'vocabulary/x/b.webp'], captions: { 'vocabulary/x/b.webp': 'the second picture only' } };
+  const [swapped] = await load([toRow({ ...sample, images: [...sample.images].reverse() })]);
+  const [kept] = await load([toRow(sample)]);
+  assert.deepEqual(kept.captions, ['', 'the second picture only']);
+  assert.deepEqual(swapped.captions, ['the second picture only', '']);
+  assert.ok(matchesQuery(kept, 'second picture'));
+});
+
 test('search finds a card by a word form or a derived word', () => {
   assert.ok(found('appeared').includes('appear'));
   assert.ok(found('capability').includes('capable'));

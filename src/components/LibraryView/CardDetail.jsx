@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, Star, Volume2 } from 'lucide-react';
 import styles from './LibraryView.module.css';
+import { CaptionedImage } from './CaptionedImage.jsx';
 import { Badge, Button, Card, IconButton } from '../ui/index.js';
 import { definitionLines, PLACEHOLDER_IMAGE, verbRows } from '../../lib/vocabulary.js';
 
@@ -33,13 +34,13 @@ function PlainContent({ card }) {
 }
 
 // The first image is the cover; the thumbnails switch between up to five illustrations.
-function Gallery({ images, word }) {
+function Gallery({ images, captions, word }) {
   const [index, setIndex] = useState(0);
   const [failed, setFailed] = useState([]);
   const source = (position) => failed.includes(position) ? '/placeholder-1.png' : images[position];
   const fail = (position) => setFailed((current) => current.includes(position) ? current : [...current, position]);
   return <div className={styles.gallery}>
-    <img className={styles.heroImage} src={source(index)} onError={() => fail(index)} alt={`Illustration ${index + 1} of ${images.length} for ${word}`}/>
+    <CaptionedImage className={styles.heroImage} src={source(index)} onError={() => fail(index)} caption={captions[index]} alt={`Illustration ${index + 1} of ${images.length} for ${word}`}/>
     {images.length > 1 && <div className={styles.thumbs}>
       {images.map((url, position) => <Button key={url} className={styles.thumb} aria-pressed={position === index} aria-label={`Show illustration ${position + 1}`} onClick={() => setIndex(position)}>
         <img src={source(position)} onError={() => fail(position)} alt="" loading="lazy"/>
@@ -59,7 +60,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
     <Button variant="ghost" size="small" icon={<ArrowLeft size={16} aria-hidden="true" />} onClick={onBack}>Back</Button>
     <Card as="article" className={styles.detailCard}>
       <div className={styles.hero}>
-        <Gallery images={card.imageUrls.length ? card.imageUrls : [PLACEHOLDER_IMAGE]} word={card.english}/>
+        <Gallery images={card.imageUrls.length ? card.imageUrls : [PLACEHOLDER_IMAGE]} captions={card.captions} word={card.english}/>
         <div className={styles.heading}>
           <div className={styles.headingTop}>
             <span className={styles.badges}>{card.partsOfSpeech.map((name) => <Badge key={name}>{name}</Badge>)}</span>

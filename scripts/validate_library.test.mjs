@@ -89,6 +89,14 @@ test('a card holds at most five images, all in the folder of its word', () => {
   hasError([card({ images: ['vocabulary/bridge/a.webp'] })], 'ảnh phải nằm trong');
 });
 
+test('a caption belongs to an image of the card and uses the word', () => {
+  const [key] = card().images;
+  assert.deepEqual(validateLibrary([card({ captions: { [key]: 'an empty glass bottle' } })]), []);
+  hasError([card({ captions: { 'vocabulary/empty/other.webp': 'an empty glass bottle' } })], 'không có ảnh');
+  hasError([card({ captions: { [key]: 'an empty bottle.' } })], '3 đến 7 từ');
+  hasError([card({ captions: { [key]: 'a full glass bottle' } })], 'câu mô tả không chứa');
+});
+
 test('the real library file passes', () => {
   const cards = JSON.parse(readFileSync(new URL('../library/cards.json', import.meta.url), 'utf8'));
   assert.deepEqual(validateLibrary(cards), []);

@@ -21,6 +21,7 @@ export function toRow(card) {
     topic: card.topic,
     image_key: card.images[0] ?? '',
     images: JSON.stringify(card.images),
+    captions: card.captions ? JSON.stringify(card.captions) : '',
     usage_note: [relatedLine, card.note].filter(Boolean).join(' '),
     senses: JSON.stringify(card.senses),
     forms: JSON.stringify(card.forms ?? {}),

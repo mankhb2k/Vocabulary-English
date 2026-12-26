@@ -20,6 +20,7 @@ export function cardFromDatabase(item) {
     partsOfSpeech: senses.length ? sensePartsOfSpeech(senses) : partsOfSpeech(item.definition),
     imageUrl: item.imageUrl,
     imageUrls: item.imageUrls || (item.imageUrl ? [item.imageUrl] : []),
+    captions: item.captions || [],
   };
 }
 
@@ -51,7 +52,7 @@ export function verbRows(forms, parts) {
 export function matchesQuery(card, query) {
   const needle = query.trim().toLowerCase();
   if (!needle) return true;
-  return [card.english, card.definition, ...otherWords(card)].some((value) => value.toLowerCase().includes(needle));
+  return [card.english, card.definition, ...otherWords(card), ...(card.captions || [])].some((value) => value.toLowerCase().includes(needle));
 }
 
 // The card that already covers a word: by its headword, a word form or a derived word.

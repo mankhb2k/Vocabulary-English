@@ -1,5 +1,5 @@
 // Tải ảnh lên thư mục của từ trên R2 và ghi vào library/cards.json.
-// Dùng: node scripts/add_images.mjs <từ> <ảnh> [ảnh...]
+// Dùng: node scripts/add_images.mjs <từ> <ảnh> ["câu mô tả"] [ảnh ["câu mô tả"]...]
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -28,8 +28,16 @@ function fail(message) {
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
-  const [word, ...files] = process.argv.slice(2);
-  if (!word || !files.length) fail('Dùng: node scripts/add_images.mjs <từ> <ảnh> [ảnh...]');
+  const [word, ...rest] = process.argv.slice(2);
+  // Tham số không phải tên file ảnh là câu mô tả của ảnh đứng ngay trước nó.
+  const files = [];
+  const captions = new Map();
+  rest.forEach((value) => {
+    if (TYPES[extname(value).toLowerCase()]) files.push(value);
+    else if (files.length) captions.set(files.at(-1), value);
+    else fail(`${value}: chỉ nhận webp, jpg, png.`);
+  });
+  if (!word || !files.length) fail('Dùng: node scripts/add_images.mjs <từ> <ảnh> ["câu mô tả"] ...');
   const target = new URL('../library/cards.json', import.meta.url);
   const cards = JSON.parse(readFileSync(target, 'utf8'));
   const card = cards.find((item) => item.word.toLowerCase() === word.toLowerCase());
@@ -44,9 +52,12 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     if (bytes.length > MAX_BYTES) fail(`${file}: ảnh phải nhỏ hơn 5MB.`);
     const key = imageKey(card.word, bytes, extension);
     if (!card.images.includes(key)) uploads.set(key, file);
+    if (captions.has(file)) card.captions = { ...card.captions, [key]: captions.get(file) };
   });
   if (card.images.length + uploads.size > MAX_IMAGES) fail(`"${card.word}" đang có ${card.images.length} ảnh, thêm ${uploads.size} thì vượt ${MAX_IMAGES}.`);
 
+  // Ảnh đã có sẵn chỉ đổi câu mô tả.
+  if (!uploads.size) writeFileSync(target, `${JSON.stringify(cards, null, 2)}\n`);
   uploads.forEach((file, key) => {
     uploadImage(key, file);
     card.images.push(key);

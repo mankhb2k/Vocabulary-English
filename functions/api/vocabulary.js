@@ -29,6 +29,7 @@ const imageUrl = (key) => `/api/vocabulary-image?key=${encodeURIComponent(key)}`
 function toClientItem(row) {
   const extraImages = parseJson(row.images, []);
   const imageKeys = extraImages.length ? extraImages : [row.image_key || 'placeholder-1.png'];
+  const captions = parseJson(row.captions, {});
   return {
     id: row.id,
     word: row.word,
@@ -48,6 +49,7 @@ function toClientItem(row) {
     source: row.source || 'user',
     imageUrl: imageUrl(imageKeys[0]),
     imageUrls: imageKeys.map(imageUrl),
+    captions: imageKeys.map((key) => captions[key] || ''),
     createdAt: row.created_at,
     familyRoot: row.family_root || '',
     isFamilyRoot: Boolean(row.is_family_root),
@@ -60,7 +62,7 @@ export async function onRequestGet({ env, request }) {
   const sourceFilter = scope === 'all' ? "entry.source IN ('user', 'system')" : "entry.source = 'user'";
   const result = await env.DB.prepare(`
     SELECT entry.id, entry.word, entry.definition, entry.pronunciation, entry.example, entry.topic, entry.image_key, entry.created_at, entry.usage_note, entry.source,
-      entry.senses, entry.forms, entry.related, entry.note, entry.see_also, entry.images, entry.verb_parts,
+      entry.senses, entry.forms, entry.related, entry.note, entry.see_also, entry.images, entry.verb_parts, entry.captions,
       CASE WHEN entry.is_family_root = 1 OR EXISTS (
         SELECT 1 FROM word_relations AS root_relation
         WHERE root_relation.source_word_id = entry.id

@@ -714,7 +714,9 @@
     "word": "be",
     "pronunciation": "/biː/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/be/90936dac9eeb.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -766,14 +768,19 @@
     },
     "related": [],
     "note": "I am → I'm — nói tắt hằng ngày; tương tự you're, he's, she's, it's, we're, they're\nthere is / there are — có (một / nhiều) thứ gì ở đâu\nbe going to + V — sắp, định làm gì\nbe about to + V — sắp làm gì ngay bây giờ\nhave been to + nơi chốn — đã từng đến đâu\nbe good at + V-ing — giỏi làm gì\nbe interested in + V-ing — thích, quan tâm làm gì\nbe used to + V-ing — đã quen làm gì\nbe late for — trễ (giờ học, cuộc họp)\nHiện tại: am đi với I; is đi với he, she, it; are đi với you, we, they.\nQuá khứ: was đi với I, he, she, it; were đi với you, we, they. \"If I were you\" dùng were cho mọi ngôi.\nCâu hỏi và phủ định đảo hoặc thêm not ngay sau be, không dùng do: \"Are you ready?\", \"He isn't here.\"",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/be/90936dac9eeb.webp": "they are very good friends"
+    }
   },
   {
     "id": "e1eb813a-793b-41b5-ae04-08a1a544896e",
     "word": "have",
     "pronunciation": "/hæv/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/have/feb26da2625b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -821,14 +828,19 @@
     },
     "related": [],
     "note": "have to + V — phải làm gì\nhave got — có (rất hay gặp khi nói: \"I've got a question.\")\nI have → I've — nói tắt; tương tự he has → he's, I had → I'd\nhave breakfast / have lunch / have dinner — ăn sáng / trưa / tối\nhave a shower — tắm\nhave a look — xem thử\nhave a good time — vui vẻ\nhave something done — nhờ hoặc thuê người làm gì cho mình\nhad better + V — nên làm gì, nếu không sẽ có chuyện\nNghĩa \"sở hữu\" không dùng dạng đang diễn ra: nói \"I have a car\", không nói \"I am having a car\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/have/feb26da2625b.webp": "having lunch with the family"
+    }
   },
   {
     "id": "58e4fed8-f1ce-4093-8c6f-80c8924c19dc",
     "word": "do",
     "pronunciation": "/duː/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/do/78a4b997320d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -879,14 +891,19 @@
     "note": "What do you do? — bạn làm nghề gì\nWhat are you doing? — bạn đang làm gì\nHow are you doing? — dạo này bạn thế nào\ndo not → don't — nói tắt; tương tự does not → doesn't, did not → didn't\ndo homework — làm bài tập\ndo the dishes — rửa bát\ndo exercise — tập thể dục\ndo your best — cố hết sức\ndo someone a favor — giúp ai một việc\nSau do, does, did trong câu hỏi và phủ định, động từ giữ nguyên: \"Did you go?\", không nói \"Did you went?\".\ndo thường là làm một việc (do homework); make là tạo ra một thứ (make a cake).",
     "seeAlso": [
       "make"
-    ]
+    ],
+    "captions": {
+      "vocabulary/do/78a4b997320d.webp": "doing the dishes after dinner"
+    }
   },
   {
     "id": "89fd43f9-78e2-4278-af7a-568cbd57afe5",
     "word": "get",
     "pronunciation": "/ɡet/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/get/448dfd2d8f64.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -946,14 +963,19 @@
     "seeAlso": [
       "get used to",
       "get ready"
-    ]
+    ],
+    "captions": {
+      "vocabulary/get/448dfd2d8f64.webp": "getting on the bus"
+    }
   },
   {
     "id": "7b7e4aef-a120-4067-8403-21cf01311c38",
     "word": "make",
     "pronunciation": "/meɪk/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/make/984a8e529cfa.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1002,14 +1024,19 @@
     "note": "make someone + V — bắt, khiến ai làm gì (\"Mom made me clean my room.\")\nmake someone + tính từ — làm ai thấy thế nào\nbe made of — làm bằng (vẫn nhận ra chất liệu)\nbe made from — làm từ (chất liệu đã biến đổi)\nmake a mistake — mắc lỗi\nmake a decision — đưa ra quyết định\nmake a phone call — gọi điện\nmake money — kiếm tiền\nmake friends — kết bạn\nmake sure — kiểm tra cho chắc, đảm bảo\nmake sense — hợp lý, dễ hiểu\nChủ động không có to (\"made me go\"), bị động thì có to (\"I was made to go\").\nmake là tạo ra một thứ (make a cake); do thường là làm một việc (do homework).",
     "seeAlso": [
       "do"
-    ]
+    ],
+    "captions": {
+      "vocabulary/make/984a8e529cfa.webp": "making a birthday cake"
+    }
   },
   {
     "id": "15b3d773-5645-42a5-95ff-535dc259c38c",
     "word": "take",
     "pronunciation": "/teɪk/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/take/63ea3f515354.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1060,14 +1087,19 @@
     "note": "It takes (me) + thời gian + to V — mất bao lâu để làm gì\ntake a photo — chụp ảnh\ntake a shower — tắm\ntake a break — nghỉ giải lao\ntake a seat — mời ngồi\ntake notes — ghi chép\ntake an exam — dự thi\ntake off — cởi ra; máy bay cất cánh\ntake care — bảo trọng (lời chào tạm biệt)\ntake care of — chăm sóc, lo liệu\ntake part in — tham gia\ntake là mang đi khỏi chỗ người nói; bring là mang đến chỗ người nói.",
     "seeAlso": [
       "give"
-    ]
+    ],
+    "captions": {
+      "vocabulary/take/63ea3f515354.webp": "taking a photo together"
+    }
   },
   {
     "id": "6d495298-b262-41d2-a7d2-c2a7682da8d2",
     "word": "go",
     "pronunciation": "/ɡoʊ/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/go/e0842441aaa6.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1118,14 +1150,19 @@
     "note": "go + V-ing — đi làm một hoạt động (go shopping, go swimming)\nbe going to + V — sắp, định làm gì\ngoing to → gonna — cách nói thân mật, chỉ dùng khi nói hoặc nhắn tin\ngo and + V — đi làm gì đó (\"Go and see.\")\ngo to bed — đi ngủ\ngo home — về nhà (không có to)\ngo on — tiếp tục; \"What's going on?\" là chuyện gì thế\ngo out — ra ngoài, đi chơi\ngo back — quay về\nto go — mang đi, khi gọi đồ ăn (\"One coffee to go.\")\nhave a go — thử một lần\n\"She has gone to Paris\" là đã đi và chưa về; \"She has been to Paris\" là đã từng đến.",
     "seeAlso": [
       "come"
-    ]
+    ],
+    "captions": {
+      "vocabulary/go/e0842441aaa6.webp": "going to work by motorbike"
+    }
   },
   {
     "id": "2ef655a6-c93c-4883-8576-88958bc60737",
     "word": "come",
     "pronunciation": "/kʌm/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/come/54152a3c1832.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1167,14 +1204,19 @@
     "note": "I'm coming — tôi đến ngay đây\ncome from — đến từ (quê quán, nguồn gốc)\ncome back — quay lại\ncome in — mời vào\ncome on — nhanh lên; thôi nào\ncome over — ghé qua nhà\ncome true — thành sự thật\ncome up with — nghĩ ra\nhow come — sao lại thế (thân mật, giống \"why\")\ncome là đến chỗ người nói hoặc người nghe; go là đi ra xa: \"Can I come to your party?\"\nQuá khứ phân từ giống từ gốc: nói \"I have come\", không nói \"I have came\".",
     "seeAlso": [
       "go"
-    ]
+    ],
+    "captions": {
+      "vocabulary/come/54152a3c1832.webp": "come in, the door is open"
+    }
   },
   {
     "id": "55489521-a513-4a8c-b1aa-b4945be92adf",
     "word": "see",
     "pronunciation": "/siː/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/see/c8f8be322e1c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1223,14 +1265,19 @@
     },
     "related": [],
     "note": "I see — à, tôi hiểu rồi\nsee you later — hẹn gặp lại\nyou see — bạn biết đấy (khi giải thích)\nlet me see — để tôi xem, để tôi nghĩ\nwe'll see — để rồi xem\nsee someone + V — thấy ai làm gì (trọn hành động)\nsee someone + V-ing — thấy ai đang làm gì\nsee someone off — tiễn ai\nsee là tình cờ nhìn thấy; look at là chủ động nhìn; watch là theo dõi thứ đang chuyển động.",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/see/c8f8be322e1c.webp": "I can see the mountains"
+    }
   },
   {
     "id": "9e532a34-b810-43cf-adf6-b9f8237a9f5d",
     "word": "know",
     "pronunciation": "/noʊ/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/know/fa7391413519.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1284,14 +1331,19 @@
       }
     ],
     "note": "you know — bạn biết đấy (từ đệm khi nói)\nI don't know → I dunno — không biết (rất thân mật)\nknow how to + V — biết cách làm gì\nknow about — biết về điều gì\nas far as I know — theo tôi được biết\nlet me know — báo cho tôi nhé\nbe known for — nổi tiếng về\nget to know — làm quen, tìm hiểu dần\nKhông dùng dạng đang diễn ra: nói \"I know\", không nói \"I am knowing\".\nNói \"I know how to swim\", không nói \"I know to swim\".\nknow là đã biết; find out là tìm ra; learn là học.",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/know/fa7391413519.webp": "grandma knows how to cook"
+    }
   },
   {
     "id": "a0b236a6-73e1-415b-88a7-ff45f157c7be",
     "word": "think",
     "pronunciation": "/θɪŋk/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/think/70246b6de8db.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1338,14 +1390,19 @@
       }
     ],
     "note": "I think so — tôi nghĩ vậy\nI don't think so — tôi không nghĩ vậy\nthink about — nghĩ về, cân nhắc\nthink of — nghĩ ra; \"What do you think of it?\" là bạn thấy nó thế nào\nthink of + V-ing — tính làm gì\nthink over — suy nghĩ kỹ\nI thought so — biết ngay mà\nI thought … — tôi cứ tưởng là …\nKhi phủ định thường phủ định think: \"I don't think it's true\", ít khi nói \"I think it's not true\".\nNghĩa \"cho rằng\" không dùng -ing: \"I think you're right\". \"I'm thinking\" là đang suy nghĩ.",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/think/70246b6de8db.webp": "thinking about a hard question"
+    }
   },
   {
     "id": "fd5a2adc-f186-4009-883e-d09349e10c49",
     "word": "want",
     "pronunciation": "/wɑːnt/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/want/c5b8d7858467.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1387,14 +1444,19 @@
     "seeAlso": [
       "need",
       "like"
-    ]
+    ],
+    "captions": {
+      "vocabulary/want/c5b8d7858467.webp": "the child wants a balloon"
+    }
   },
   {
     "id": "37042a18-d42a-4b0e-ab4f-ddd871deb25e",
     "word": "need",
     "pronunciation": "/niːd/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/need/1e0ee554cae6.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1439,14 +1501,19 @@
     "note": "need to + V — cần làm gì\nneed + V-ing — cần được làm (\"The car needs washing.\")\ndon't need to + V — không cần làm gì\nthere is no need to + V — không cần phải làm gì\nin need of — đang cần\nNghĩa \"cần\" thường không dùng dạng đang diễn ra: nói \"I need help\", không nói \"I am needing help\".\n\"don't need to\" là không bắt buộc, khác \"must not\" là cấm.",
     "seeAlso": [
       "want"
-    ]
+    ],
+    "captions": {
+      "vocabulary/need/1e0ee554cae6.webp": "the plants need some water"
+    }
   },
   {
     "id": "b14cd616-2148-47b6-a4f0-580d273d27e7",
     "word": "like",
     "pronunciation": "/laɪk/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/like/f623d111353c.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1495,14 +1562,19 @@
     "note": "like + V-ing — thích làm gì (sở thích chung)\nlike to + V — thích làm gì (thói quen, lựa chọn)\nwould like to + V — muốn làm gì (lịch sự); nói tắt là \"I'd like\"\nWould you like …? — bạn có muốn … không (mời lịch sự)\nWhat is it like? — nó như thế nào\nlook like — trông giống\nfeel like + V-ing — có hứng làm gì\nlike this / like that — như thế này / như thế kia\n\"Do you like …?\" hỏi sở thích; \"Would you like …?\" là lời mời.\nKhi nói chuyện thân mật, like còn là từ đệm: \"It was, like, amazing.\"",
     "seeAlso": [
       "want"
-    ]
+    ],
+    "captions": {
+      "vocabulary/like/f623d111353c.webp": "I really like this song"
+    }
   },
   {
     "id": "fbd38823-57a2-46c5-af1c-9bb9be0c6076",
     "word": "feel",
     "pronunciation": "/fiːl/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/feel/51e4271cad6d.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1557,14 +1629,19 @@
       }
     ],
     "note": "How do you feel? — bạn thấy trong người thế nào\nfeel like + V-ing — có hứng làm gì\nfeel like + danh từ — thèm; cảm giác như (\"I feel like pizza.\")\nfeel free to + V — cứ tự nhiên làm gì\nfeel better — thấy đỡ hơn\nfeel sorry for — thấy thương ai\nSau feel dùng tính từ, không dùng trạng từ: \"I feel bad\", không nói \"I feel badly\".\nKhông cần \"myself\": nói \"I feel tired\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/feel/51e4271cad6d.webp": "feeling tired after work"
+    }
   },
   {
     "id": "091609b3-8c4c-43c2-841e-7f314711ec08",
     "word": "say",
     "pronunciation": "/seɪ/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/say/7cc99e60b2c3.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1613,14 +1690,19 @@
     "note": "say something to someone — nói gì với ai\nsay hello / say goodbye — chào / tạm biệt\nsay sorry — xin lỗi\nsay yes / say no — đồng ý / từ chối\nthat is to say — tức là\nthey say — người ta bảo\nHow do you say … in English? — … tiếng Anh nói thế nào\nhave a say — có quyền góp ý\nPhát âm: says đọc /sez/, said đọc /sed/.\nsay nhấn vào lời nói (\"He said to me\"); tell luôn đi với người nghe (\"He told me\").",
     "seeAlso": [
       "tell"
-    ]
+    ],
+    "captions": {
+      "vocabulary/say/7cc99e60b2c3.webp": "saying goodbye at the station"
+    }
   },
   {
     "id": "cb722970-3625-4083-9390-a9876dff3056",
     "word": "tell",
     "pronunciation": "/tel/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/tell/d0245bc43e15.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1662,14 +1744,19 @@
     "note": "tell someone about — kể cho ai về điều gì\ntell someone to + V — bảo ai làm gì\ntell someone not to + V — bảo ai đừng làm gì\ntell a story — kể chuyện\ntell the truth — nói thật\ntell a lie — nói dối\ntell the time — xem giờ\nI told you so — tôi đã bảo mà\ntell them apart — phân biệt hai người, hai thứ\nSau tell là người nghe: nói \"tell me\", không nói \"tell to me\".\nSo sánh: \"She said that …\" và \"She told me that …\".",
     "seeAlso": [
       "say"
-    ]
+    ],
+    "captions": {
+      "vocabulary/tell/d0245bc43e15.webp": "telling a story at bedtime"
+    }
   },
   {
     "id": "e8953c36-df5d-4890-b4dd-e70d103d1736",
     "word": "give",
     "pronunciation": "/ɡɪv/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/give/ba3984d8d9dd.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1712,14 +1799,19 @@
     "note": "give someone something — cho ai cái gì\ngive something to someone — đưa cái gì cho ai\ngive me a minute — đợi tôi một chút\ngive someone a call — gọi cho ai\ngive someone a hand — giúp ai một tay\ngive someone a ride — cho ai đi nhờ xe\ngive up — bỏ cuộc, từ bỏ\ngive back — trả lại\ngive in — nhượng bộ\ngiven that — xét rằng, vì\nKhi vật là it hoặc them, nói \"give it to me\".",
     "seeAlso": [
       "take"
-    ]
+    ],
+    "captions": {
+      "vocabulary/give/ba3984d8d9dd.webp": "giving flowers to her mother"
+    }
   },
   {
     "id": "60ff8ff6-192e-410b-9189-099c874538ec",
     "word": "find",
     "pronunciation": "/faɪnd/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/find/48e0d3ee3fe7.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1766,14 +1858,19 @@
       }
     ],
     "note": "find something + tính từ — thấy cái gì thế nào\nfind it hard to + V — thấy khó làm gì\nfind out — tìm ra, biết được thông tin\nfind a job — tìm được việc\nfind time to + V — thu xếp được thời gian làm gì\nfind your way — tìm được đường\nlost and found — quầy đồ thất lạc\nfind là kết quả \"tìm thấy\"; look for là đang tìm: \"I'm looking for my keys\", sau đó \"I found them\".\nĐừng nhầm với found nghĩa \"thành lập\", quá khứ là founded.",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/find/48e0d3ee3fe7.webp": "found a wallet on the street"
+    }
   },
   {
     "id": "8bd16c47-4ba5-450e-8ce6-43b621059429",
     "word": "keep",
     "pronunciation": "/kiːp/",
     "topic": "daily",
-    "images": [],
+    "images": [
+      "vocabulary/keep/9c06829d1c7b.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -1821,7 +1918,10 @@
     },
     "related": [],
     "note": "keep + V-ing — cứ, liên tục làm gì\nkeep on + V-ing — tiếp tục làm gì\nkeep someone + tính từ — giữ cho ai thế nào\nkeep in mind — ghi nhớ, lưu ý\nkeep in touch — giữ liên lạc\nkeep a promise — giữ lời\nkeep a secret — giữ bí mật\nkeep calm — giữ bình tĩnh\nkeep up with — theo kịp\nkeep away from — tránh xa\nSau keep dùng V-ing, không dùng to V: nói \"keep trying\", không nói \"keep to try\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "captions": {
+      "vocabulary/keep/9c06829d1c7b.webp": "keep quiet in the library"
+    }
   },
   {
     "id": "8898dc36-3d1c-434e-9f11-a818f622e349",

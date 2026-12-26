@@ -92,6 +92,15 @@ export function validateLibrary(cards) {
       });
     }
 
+    // Câu mô tả gắn theo khóa ảnh, nên đổi thứ tự ảnh không làm lệch câu.
+    Object.entries(card.captions ?? {}).forEach(([key, caption]) => {
+      const phrase = text(caption);
+      if (!images.includes(key)) fail(`captions: không có ảnh ${key}`);
+      const size = phrase.split(/\s+/).length;
+      if (size < 3 || size > 7 || phrase.endsWith('.')) fail(`captions: cần 3 đến 7 từ, không có dấu chấm: "${phrase}"`);
+      else if (!containsAny(phrase, [word, ...forms])) fail(`captions: câu mô tả không chứa từ hoặc dạng của từ: "${phrase}"`);
+    });
+
     if (!senses.length) fail('phải có ít nhất 1 nghĩa');
     let exampleCount = 0;
     senses.forEach((sense, senseIndex) => {
@@ -136,7 +145,7 @@ export function validateLibrary(cards) {
 
 export function renderReview(cards, imageBase) {
   const sections = cards.map((card) => {
-    const images = card.images.map((key) => `![${card.word}](${imageBase}${encodeURIComponent(key)})`).join('\n') || '_Chưa có ảnh._';
+    const images = card.images.map((key) => `![${card.word}](${imageBase}${encodeURIComponent(key)})${card.captions?.[key] ? `\n_${card.captions[key]}_` : ''}`).join('\n') || '_Chưa có ảnh._';
     const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', images, ''];
     card.senses.forEach((sense, index) => {
       lines.push(`${index + 1}. _${sense.pos}_: ${sense.definition}`);

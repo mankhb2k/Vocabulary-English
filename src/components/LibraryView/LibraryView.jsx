@@ -4,6 +4,7 @@ import { CardGrid, Page, PageHeader, Toolbar, ToolbarGroup } from '../layout/ind
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Shuffle, Star } from 'lucide-react';
 import { CardDetail } from './CardDetail.jsx';
+import { CaptionedImage } from './CaptionedImage.jsx';
 import { apiJson, cardFromDatabase, matchedWord, matchesQuery, PARTS_OF_SPEECH, PLACEHOLDER_IMAGE, topicLabel, uniqueCards } from '../../lib/vocabulary.js';
 
 const topics = [['all', 'All'], ['daily', 'Daily'], ['greetings', 'Conversation'], ['work', 'Work'], ['travel', 'Travel']];
@@ -12,7 +13,7 @@ const PAGE_SIZE = 60;
 function CardTile({ card, favorite, match, onOpen }) {
   const [image, setImage] = useState(card.imageUrl || PLACEHOLDER_IMAGE);
   return <Card as="article" className={styles.tile} onClick={onOpen} aria-label={`View details for ${card.english}`}>
-    <img className={styles.tileImage} src={image} onError={() => setImage('/placeholder-1.png')} alt={`Illustration for ${card.english}`} loading="lazy"/>
+    <CaptionedImage className={styles.tileImage} src={image} onError={() => setImage('/placeholder-1.png')} caption={card.captions[0]} alt={`Illustration for ${card.english}`} loading="lazy"/>
     <div className={styles.tileBody}>
       <div>
         <div className={styles.tileTop}><span className={styles.badges}>{card.partsOfSpeech.map((name) => <Badge key={name}>{name}</Badge>)}</span><Star className={styles.favoriteIcon} size={16} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /></div>
