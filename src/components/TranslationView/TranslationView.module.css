@@ -792,7 +792,7 @@
   color: var(--muted);
   text-align: center;
 }
-@media (max-width: 590px) {
+@media (max-width: 599px) {
   .translationView {
     padding-top: 0;
   }

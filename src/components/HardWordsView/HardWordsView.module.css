@@ -53,6 +53,7 @@
 }
 .hardWordsControls {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
   margin-top: 30px;
@@ -262,7 +263,7 @@
   text-align: center;
 }
 .hardWordDetail {
-  max-width: 900px;
+  max-width: 1023px;
   margin: 26px auto 0;
 }
 .backToList {
@@ -672,7 +673,7 @@
 .secondaryButton:hover {
   background: var(--paper);
 }
-@media (max-width: 900px) {
+@media (max-width: 1023px) {
   .hardWordsGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -692,7 +693,7 @@
     flex: 1 1 auto;
   }
 }
-@media (max-width: 590px) {
+@media (max-width: 599px) {
   .hardWordsView {
     padding: 24px 14px 110px;
   }

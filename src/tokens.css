@@ -1,8 +1,19 @@
+/*
+ * Breakpoints (media queries cannot read variables, so use these numbers):
+ *   compact  <= 599px      bottom navigation
+ *   medium   600 - 1023px  icon rail
+ *   expanded >= 1024px     full sidebar
+ */
 :root {
   /* Layout */
   --sidebar-width: 248px;
-  --content-gutter: 52px;
+  --content-gutter: 48px;
   --content-max-width: 1440px;
+  --nav-height: 0px;
+
+  /* Controls */
+  --control-height: 40px;
+  --control-height-sm: 32px;
 
   /* Typography */
   --font-family-sans: "Inter", "Segoe UI", Arial, sans-serif;
@@ -105,4 +116,31 @@
   --surface-variant: var(--color-surface-variant);
   --surface-muted: var(--color-surface-variant);
   --outline: var(--color-outline);
+}
+
+:root {
+  --color-overlay: rgba(32, 33, 36, 0.4);
+  --shadow-card: 0 2px 12px rgba(17, 24, 39, 0.045);
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --sidebar-width: 76px;
+    --content-gutter: 24px;
+  }
+}
+
+@media (max-width: 599px) {
+  :root {
+    --sidebar-width: 0px;
+    --content-gutter: 16px;
+    --nav-height: 80px;
+  }
+}
+
+@media (max-width: 599px), (pointer: coarse) {
+  :root {
+    --control-height: var(--mobile-touch-target);
+    --control-height-sm: var(--mobile-touch-target);
+  }
 }

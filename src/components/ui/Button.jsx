@@ -1,3 +1,4 @@
+import { LoaderCircle } from 'lucide-react';
 import styles from './controls.module.css';
 
 const variantClasses = {
@@ -7,6 +8,7 @@ const variantClasses = {
   ghost: styles.ghost,
   danger: styles.danger,
   icon: styles.icon,
+  iconOutline: `${styles.icon} ${styles.iconOutline}`,
 };
 
 const sizeClasses = {
@@ -15,12 +17,16 @@ const sizeClasses = {
   large: styles.large,
 };
 
-export function Button({ variant, size, className = '', type = 'button', ...props }) {
-  const classes = [styles.button, variantClasses[variant], sizeClasses[size], className].filter(Boolean).join(' ');
-  return <button {...props} className={classes} type={type} />;
+export function Button({ variant, size, className = '', type = 'button', icon, iconEnd, loading = false, fullWidth = false, disabled, children, ...props }) {
+  const classes = [styles.button, variantClasses[variant], sizeClasses[size], fullWidth && styles.fullWidth, className].filter(Boolean).join(' ');
+  return <button {...props} className={classes} type={type} disabled={disabled || loading} aria-busy={loading || undefined}>
+    {loading ? <LoaderCircle className={styles.spinner} size={16} aria-hidden="true" /> : icon}
+    {children}
+    {iconEnd}
+  </button>;
 }
 
-export function IconButton({ label, title = label, ...props }) {
+export function IconButton({ label, title = label, variant = 'icon', ...props }) {
   const accessibleLabel = label || props['aria-label'];
-  return <Button {...props} variant={props.variant || 'icon'} aria-label={accessibleLabel} title={title} />;
+  return <Button {...props} variant={variant} aria-label={accessibleLabel} title={title} />;
 }

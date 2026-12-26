@@ -1,0 +1,77 @@
+.appShell {
+  min-height: 100vh;
+}
+.main {
+  min-width: 0;
+  margin-left: var(--sidebar-width);
+  padding: 0 var(--content-gutter) 70px;
+}
+.pageHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-7);
+}
+.pageHeaderText {
+  min-width: 0;
+  max-width: 610px;
+}
+.pageHeaderText h1 {
+  margin-bottom: var(--space-5);
+  overflow-wrap: anywhere;
+}
+.pageDescription {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+.pageActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5) var(--space-9);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--line);
+}
+.toolbarGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.cardGridContainer {
+  container-type: inline-size;
+}
+.cardGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+@container (min-width: 440px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (min-width: 660px) {
+  .cardGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@container (min-width: 920px) {
+  .cardGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599px) {
+  .main {
+    padding-bottom: 32px;
+    overflow-x: clip;
+  }
+}

@@ -120,7 +120,9 @@ export function Select({
       <span>{selectedOption?.label ?? placeholder}</span>
       <ChevronDown size={16} aria-hidden="true" />
     </button>
-    {open && <div id={listboxId} className={styles.selectListbox} role="listbox" aria-label={props['aria-label']}>
+    {/* preventDefault stops a surrounding <label> from reopening the list. */}
+    {open && <div className={styles.selectBackdrop} aria-hidden="true" onClick={(event) => { event.preventDefault(); setOpen(false); }} />}
+    {open && <div id={listboxId} className={`${styles.selectListbox} ${styles.selectSheet}`} role="listbox" aria-label={props['aria-label']}>
       {options.map((option, index) => <button
         key={`${option.value}-${index}`}
         id={`${listboxId}-option-${index}`}

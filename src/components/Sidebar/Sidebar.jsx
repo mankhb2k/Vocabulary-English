@@ -15,7 +15,7 @@ export function Sidebar({ view, onNavigate }) {
       <span className={cx(styles, "brand-mark")} aria-hidden="true"><span/><span/><span/></span><span>english<span className={cx(styles, "brand-dot")}>.</span></span>
     </a>
     <nav className={cx(styles, "main-nav")}>
-      {navItems.map(([id, label, Icon]) => <Button key={id} className={cx(styles, `nav-item c-button${view === id ? ' is-active' : ''}`)} type="button" onClick={() => onNavigate(id)}>
+      {navItems.map(([id, label, Icon]) => <Button key={id} className={cx(styles, `nav-item${view === id ? ' is-active' : ''}`)} type="button" onClick={() => onNavigate(id)}>
         <Icon size={22} strokeWidth={2} aria-hidden="true"/><span>{label}</span>
       </Button>)}
     </nav>

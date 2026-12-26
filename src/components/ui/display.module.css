@@ -1,0 +1,98 @@
+.card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--white);
+  box-shadow: var(--shadow-card);
+}
+.cardInteractive {
+  cursor: pointer;
+}
+.cardInteractive:hover {
+  border-color: var(--color-primary-muted);
+}
+.cardInteractive:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: 5px 8px;
+  border-radius: var(--radius-sm);
+  color: var(--color-success);
+  background: var(--mint);
+  font-size: var(--font-size-xxs);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: 0.12em;
+}
+.toast {
+  position: fixed;
+  right: var(--content-gutter);
+  bottom: calc(var(--nav-height) + env(safe-area-inset-bottom) + 16px);
+  z-index: 90;
+  max-width: min(320px, calc(100vw - 32px));
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-inverse);
+  background: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+  font-size: var(--font-size-md);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: 0.25s ease;
+}
+.toastVisible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.emptyState {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-5);
+  padding: 60px 20px;
+  color: var(--muted);
+  text-align: center;
+}
+.emptyState p {
+  margin: 0;
+}
+.sheet {
+  width: min(480px, calc(100vw - 32px));
+  max-height: 80vh;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  color: var(--ink);
+  background: var(--white);
+}
+.sheet::backdrop {
+  background: var(--color-overlay);
+}
+.sheetPanel {
+  padding: var(--space-9) var(--space-9) calc(var(--space-9) + env(safe-area-inset-bottom));
+}
+.sheetHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+.sheetHeader h2 {
+  margin: 0;
+  font-size: var(--font-size-card-title);
+}
+@media (max-width: 599px) {
+  .sheet {
+    width: 100%;
+    max-width: 100%;
+    margin: auto 0 0;
+    border-width: 1px 0 0;
+    border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+  }
+}
