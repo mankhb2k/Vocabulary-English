@@ -1,0 +1,140 @@
+// Kiểm tra library/cards.json theo chuẩn trong library/README.md.
+// Dùng: node scripts/validate_library.mjs [--review]
+import { readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+export const PARTS_OF_SPEECH = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'interjection', 'determiner'];
+const TOPICS = ['greetings', 'work', 'travel', 'other'];
+export const FORM_GROUPS = { verb: 'Động từ', noun: 'Danh từ số nhiều', adjective: 'So sánh (tính từ)', adverb: 'So sánh (trạng từ)' };
+const POS_LABEL = new RegExp(`^\\s*\\(?(${PARTS_OF_SPEECH.join('|')})\\)?\\s*:`, 'i');
+
+const text = (value) => (typeof value === 'string' ? value.trim() : '');
+const list = (value) => (Array.isArray(value) ? value : []);
+const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+function containsAny(sentence, words) {
+  return words.some((word) => word && new RegExp(`(?<![a-z])${escape(word)}(?![a-z])`, 'i').test(sentence));
+}
+
+// Các đuôi thường gặp, đủ để nhận ra từ phái sinh trong câu ví dụ của nó.
+function inflections(word) {
+  const forms = [word, `${word}s`, `${word}es`, `${word}d`, `${word}ed`, `${word}ing`];
+  if (word.endsWith('e')) forms.push(`${word.slice(0, -1)}ing`);
+  if (word.endsWith('y')) forms.push(`${word.slice(0, -1)}ies`, `${word.slice(0, -1)}ied`);
+  return forms;
+}
+
+export function validateLibrary(cards) {
+  if (!Array.isArray(cards)) return ['cards.json phải là một mảng thẻ'];
+
+  const errors = [];
+  const words = cards.map((card) => text(card.word).toLowerCase());
+  const seenIds = new Set();
+  const seenWords = new Set();
+
+  cards.forEach((card, index) => {
+    const word = text(card.word);
+    const name = word || `thẻ #${index + 1}`;
+    const fail = (message) => errors.push(`${name}: ${message}`);
+
+    if (!text(card.id)) fail('thiếu id');
+    else if (seenIds.has(card.id)) fail('trùng id');
+    seenIds.add(card.id);
+
+    if (!word) fail('thiếu word');
+    else if (seenWords.has(word.toLowerCase())) fail('trùng từ');
+    seenWords.add(word.toLowerCase());
+
+    if (!/^\/[^/]+\/$/.test(text(card.pronunciation))) fail('phiên âm phải có dạng /.../');
+    if (!TOPICS.includes(card.topic)) fail(`topic không hợp lệ: ${card.topic}`);
+    if (!text(card.image)) fail('thiếu ảnh');
+
+    const senses = list(card.senses);
+
+    const groups = card.forms ?? {};
+    const forms = [];
+    if (typeof groups !== 'object' || Array.isArray(groups)) fail('forms phải chia nhóm theo loại từ');
+    else Object.entries(groups).forEach(([pos, values]) => {
+      const where = `forms.${pos}`;
+      if (!Object.hasOwn(FORM_GROUPS, pos)) fail(`${where}: nhóm không hợp lệ`);
+      else if (!senses.some((sense) => sense.pos === pos)) fail(`${where}: thẻ không có nghĩa thuộc loại từ này`);
+      const group = list(values).map(text);
+      if (!group.length || group.some((form) => !form)) fail(`${where}: nhóm rỗng hoặc có mục rỗng`);
+      if (new Set(group.map((form) => form.toLowerCase())).size !== group.length) fail(`${where}: bị lặp`);
+      forms.push(...group);
+    });
+
+    if (!senses.length) fail('phải có ít nhất 1 nghĩa');
+    let exampleCount = 0;
+    senses.forEach((sense, senseIndex) => {
+      const where = `nghĩa ${senseIndex + 1}`;
+      if (!PARTS_OF_SPEECH.includes(sense.pos)) fail(`${where}: loại từ không hợp lệ: ${sense.pos}`);
+      if (!text(sense.definition)) fail(`${where}: thiếu definition`);
+      else if (POS_LABEL.test(sense.definition)) fail(`${where}: definition không được mở đầu bằng nhãn loại từ`);
+      const examples = list(sense.examples).map(text).filter(Boolean);
+      if (!examples.length) fail(`${where}: thiếu ví dụ`);
+      exampleCount += examples.length;
+      examples.forEach((example) => {
+        if (POS_LABEL.test(example)) fail(`${where}: ví dụ không được mở đầu bằng nhãn loại từ: "${example}"`);
+        if (!containsAny(example, [word, ...forms])) fail(`${where}: ví dụ không chứa từ hoặc dạng của từ: "${example}"`);
+      });
+    });
+    if (exampleCount < 3) fail(`cần ít nhất 3 ví dụ, đang có ${exampleCount}`);
+
+    list(card.related).forEach((related) => {
+      const other = text(related.word);
+      const where = `từ phái sinh "${other}"`;
+      if (!other) { fail('từ phái sinh thiếu word'); return; }
+      if (!PARTS_OF_SPEECH.includes(related.pos)) fail(`${where}: loại từ không hợp lệ: ${related.pos}`);
+      if (!text(related.definition)) fail(`${where}: thiếu definition`);
+      if (!containsAny(text(related.example), inflections(other.toLowerCase()))) fail(`${where}: ví dụ phải chứa từ này`);
+      if (words.includes(other.toLowerCase())) fail(`${where}: đã có thẻ riêng, hãy dùng seeAlso`);
+    });
+
+    list(card.seeAlso).forEach((other) => {
+      const target = text(other).toLowerCase();
+      if (target === word.toLowerCase() || !words.includes(target)) fail(`seeAlso trỏ tới thẻ không có: ${other}`);
+    });
+  });
+
+  return errors;
+}
+
+export function renderReview(cards, imageBase) {
+  const sections = cards.map((card) => {
+    const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', `![${card.word}](${imageBase}${encodeURIComponent(card.image)})`, ''];
+    card.senses.forEach((sense, index) => {
+      lines.push(`${index + 1}. _${sense.pos}_: ${sense.definition}`);
+      sense.examples.forEach((example) => lines.push(`   - ${example}`));
+    });
+    const groups = Object.entries(card.forms ?? {});
+    if (groups.length) {
+      lines.push('', '**Dạng biến đổi:**');
+      groups.forEach(([pos, values]) => lines.push(`- ${FORM_GROUPS[pos]}: ${values.join(', ')}`));
+    }
+    if (card.related?.length) {
+      lines.push('', '**Từ phái sinh:**');
+      card.related.forEach((related) => lines.push(`- **${related.word}** (_${related.pos}_): ${related.definition} Ví dụ: ${related.example}`));
+    }
+    if (card.note) lines.push('', `**Lưu ý:** ${card.note}`);
+    if (card.seeAlso?.length) lines.push('', `**Xem thêm:** ${card.seeAlso.join(', ')}`);
+    return lines.join('\n');
+  });
+  return [`# Duyệt Library: ${cards.length} thẻ`, ...sections].join('\n\n') + '\n';
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  const cards = JSON.parse(readFileSync(new URL('../library/cards.json', import.meta.url), 'utf8'));
+  const errors = validateLibrary(cards);
+  if (errors.length) {
+    console.error(errors.join('\n'));
+    console.error(`\n${errors.length} lỗi.`);
+    process.exit(1);
+  }
+  console.log(`Đạt: ${cards.length} thẻ, không có lỗi.`);
+  if (process.argv.includes('--review')) {
+    const target = new URL('../library/REVIEW.md', import.meta.url);
+    writeFileSync(target, renderReview(cards, 'https://english-cards-54m.pages.dev/api/vocabulary-image?key='));
+    console.log(`Đã tạo ${fileURLToPath(target)}`);
+  }
+}

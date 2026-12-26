@@ -1,0 +1,637 @@
+[
+  {
+    "id": "00be063d-2a71-4a5a-89ba-8a307cfe2fe2",
+    "word": "appear",
+    "pronunciation": "/əˈpɪr/",
+    "topic": "travel",
+    "image": "vocabulary/00be063d-2a71-4a5a-89ba-8a307cfe2fe2.webp",
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to come into view; to become visible.",
+        "examples": [
+          "A rainbow appeared after the rain.",
+          "The mist began to appear over the hills."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to seem to be a certain way.",
+        "examples": [
+          "She appears tired after the long flight.",
+          "He appears to know the answer."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "appears",
+        "appeared",
+        "appearing"
+      ]
+    },
+    "related": [
+      {
+        "word": "appearance",
+        "pos": "noun",
+        "definition": "the way someone or something looks; the moment someone or something appears.",
+        "example": "His sudden appearance surprised everyone."
+      },
+      {
+        "word": "apparent",
+        "pos": "adjective",
+        "definition": "easy to see or understand.",
+        "example": "It was apparent that she had not slept."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "be774308-75a0-42d1-99dc-87e32f04bff3",
+    "word": "bridge",
+    "pronunciation": "/brɪdʒ/",
+    "topic": "other",
+    "image": "vocabulary/be774308-75a0-42d1-99dc-87e32f04bff3-a2600d37-6041-49f6-8604-910e991daf13.webp",
+    "senses": [
+      {
+        "pos": "noun",
+        "definition": "a structure built over a river, road, or other obstacle so people or vehicles can cross.",
+        "examples": [
+          "The old stone bridge crosses the river near our house.",
+          "The new road bridge will make the journey much faster."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "something that connects people, groups, or ideas.",
+        "examples": [
+          "Music can be a bridge between different cultures."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to reduce the difference or distance between two things.",
+        "examples": [
+          "We need to bridge the gap between what we learn in class and what we do at work.",
+          "Her kindness helped bridge the distance between the two families."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "bridges"
+      ],
+      "verb": [
+        "bridges",
+        "bridged",
+        "bridging"
+      ]
+    },
+    "related": [],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "23ebf8d1-c6b5-46bd-aefb-41d25c817a6e",
+    "word": "capable",
+    "pronunciation": "/ˈkeɪpəbəl/",
+    "topic": "work",
+    "image": "vocabulary/23ebf8d1-c6b5-46bd-aefb-41d25c817a6e-ac062e2c-47a9-4f94-a0b0-72e5538ebfae.webp",
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "having the ability or skill needed to do something.",
+        "examples": [
+          "She is capable of finishing the project on time with excellent results.",
+          "The team proved they are capable of handling challenging assignments.",
+          "If you practice daily, you will become capable of speaking more fluently."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [
+      {
+        "word": "capability",
+        "pos": "noun",
+        "definition": "the ability to do something; what a person, machine, or system can do.",
+        "example": "The new software has advanced capabilities for data analysis."
+      }
+    ],
+    "note": "Đi với \"of + V-ing\": capable of doing something, không dùng \"capable to do\".",
+    "seeAlso": []
+  },
+  {
+    "id": "173631fe-f14a-48a0-b4c2-4475282d633e",
+    "word": "empty",
+    "pronunciation": "/ˈempti/",
+    "topic": "other",
+    "image": "vocabulary/173631fe-f14a-48a0-b4c2-4475282d633e.webp",
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "having nothing or nobody inside.",
+        "examples": [
+          "The bottle was empty, so I couldn't drink any water.",
+          "We opened the cabinet and found it completely empty."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to remove everything from something.",
+        "examples": [
+          "Please empty the trash can before you leave the room."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "an empty bottle or container, usually plural.",
+        "examples": [
+          "Please take the empties back to the store."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "emptier",
+        "emptiest"
+      ],
+      "verb": [
+        "empties",
+        "emptied",
+        "emptying"
+      ],
+      "noun": [
+        "empties"
+      ]
+    },
+    "related": [
+      {
+        "word": "emptiness",
+        "pos": "noun",
+        "definition": "the state of being empty; a feeling that something is missing.",
+        "example": "The emptiness of the house felt strange after they moved out."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "3a4dba12-f90c-4b73-81a5-b01af9464e26",
+    "word": "incumbent",
+    "pronunciation": "/ɪnˈkʌmbənt/",
+    "topic": "greetings",
+    "image": "vocabulary/3a4dba12-f90c-4b73-81a5-b01af9464e26.webp",
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "currently holding an official position.",
+        "examples": [
+          "The incumbent mayor is running for re-election.",
+          "As the incumbent president, she emphasized the administration's achievements."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "(incumbent on or upon someone) necessary as a duty.",
+        "examples": [
+          "It is incumbent upon all of us to protect the environment."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the person who currently holds an office or position.",
+        "examples": [
+          "During the election, the incumbent faced a tough challenger."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "incumbents"
+      ]
+    },
+    "related": [
+      {
+        "word": "incumbency",
+        "pos": "noun",
+        "definition": "the period during which someone holds an official position.",
+        "example": "The city built two new schools during her incumbency."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "9bad2977-9e1d-4b34-87af-4b74dac0860a",
+    "word": "manifest",
+    "pronunciation": "/ˈmænəfest/",
+    "topic": "other",
+    "image": "vocabulary/9bad2977-9e1d-4b34-87af-4b74dac0860a.webp",
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to show something clearly, or to become noticeable.",
+        "examples": [
+          "Her nervousness manifested itself in a shaky voice.",
+          "The illness can manifest in many different ways."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "a list of the cargo or passengers on a ship or plane.",
+        "examples": [
+          "The ship's manifest listed all the passengers and their luggage."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "clear and obvious; easily noticed.",
+        "examples": [
+          "He gave manifest signs of nervousness before the speech."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "manifests",
+        "manifested",
+        "manifesting"
+      ],
+      "noun": [
+        "manifests"
+      ]
+    },
+    "related": [
+      {
+        "word": "manifestation",
+        "pos": "noun",
+        "definition": "a clear sign that something exists or is happening.",
+        "example": "The protest was a manifestation of public anger."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "3a9c8fb2-e90b-4d61-b914-5320f7311caf",
+    "word": "manual",
+    "pronunciation": "/ˈmænjuəl/",
+    "topic": "work",
+    "image": "vocabulary/3a9c8fb2-e90b-4d61-b914-5320f7311caf-6587c4bd-e53f-4e71-b5ff-c0bd68e32174.webp",
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "done or operated by hand rather than automatically.",
+        "examples": [
+          "The car has a manual gearbox.",
+          "They preferred manual labor to using machines."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "a book that explains how to use something.",
+        "examples": [
+          "The user manual explains how to assemble the desk and connect the cables."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "manuals"
+      ]
+    },
+    "related": [
+      {
+        "word": "manually",
+        "pos": "adverb",
+        "definition": "by hand, not automatically.",
+        "example": "You can also enter the address manually."
+      }
+    ],
+    "note": "\"Manual\" không dùng làm động từ.",
+    "seeAlso": []
+  },
+  {
+    "id": "1ad34c7a-0b46-4d3b-bb9a-feaa67c92298",
+    "word": "medicine",
+    "pronunciation": "/ˈmedəsən/",
+    "topic": "other",
+    "image": "vocabulary/1ad34c7a-0b46-4d3b-bb9a-feaa67c92298.webp",
+    "senses": [
+      {
+        "pos": "noun",
+        "definition": "a substance used to treat illness or relieve pain.",
+        "examples": [
+          "She takes medicine every morning to control her allergy symptoms.",
+          "The doctor prescribed medicine for his infection."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the study and practice of treating illness.",
+        "examples": [
+          "Her brother is studying medicine at university.",
+          "Traditional medicine often uses herbs and natural remedies."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "medicines"
+      ]
+    },
+    "related": [
+      {
+        "word": "medical",
+        "pos": "adjective",
+        "definition": "connected with the treatment of illness.",
+        "example": "She needs medical advice before travelling."
+      },
+      {
+        "word": "medicate",
+        "pos": "verb",
+        "definition": "to give medicine to a person or an animal.",
+        "example": "The vet told us how to medicate the dog."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "6db3fe34-4e54-4cac-8da2-70cd8804291f",
+    "word": "propose",
+    "pronunciation": "/prəˈpoʊz/",
+    "topic": "work",
+    "image": "vocabulary/6db3fe34-4e54-4cac-8da2-70cd8804291f.webp",
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to suggest a plan or idea for other people to consider.",
+        "examples": [
+          "She proposed a new schedule to improve team productivity.",
+          "They proposed a solution that would reduce costs and increase efficiency."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to ask someone to marry you.",
+        "examples": [
+          "He proposed to her during their trip to the beach."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "proposes",
+        "proposed",
+        "proposing"
+      ]
+    },
+    "related": [
+      {
+        "word": "proposal",
+        "pos": "noun",
+        "definition": "a plan or suggestion; an offer of marriage.",
+        "example": "The committee accepted our proposal."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "96c0e238-c5d9-4545-a87e-4d2edebfdcfe",
+    "word": "sentence",
+    "pronunciation": "/ˈsentəns/",
+    "topic": "work",
+    "image": "vocabulary/96c0e238-c5d9-4545-a87e-4d2edebfdcfe-25cb32cd-7d5e-4f2d-9c87-a1ac91fd0444.webp",
+    "senses": [
+      {
+        "pos": "noun",
+        "definition": "a group of words that expresses a complete thought.",
+        "examples": [
+          "The teacher asked the students to write a complete sentence about their weekend.",
+          "Every sentence in the paragraph should begin with a capital letter."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the punishment that a judge gives.",
+        "examples": [
+          "The judge delivered the final sentence after considering all the evidence."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to officially give someone a punishment in a court.",
+        "examples": [
+          "The judge sentenced him to two years in prison."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "sentences"
+      ],
+      "verb": [
+        "sentences",
+        "sentenced",
+        "sentencing"
+      ]
+    },
+    "related": [],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "7f4d08bc-117d-4f4c-8893-5a3f4badbc00",
+    "word": "since",
+    "pronunciation": "/sɪns/",
+    "topic": "greetings",
+    "image": "vocabulary/7f4d08bc-117d-4f4c-8893-5a3f4badbc00.webp",
+    "senses": [
+      {
+        "pos": "preposition",
+        "definition": "from a particular time in the past until now.",
+        "examples": [
+          "I have lived here since 2015.",
+          "SINCE 2015 → 2025: 10 YEARS OF GROWTH"
+        ]
+      },
+      {
+        "pos": "conjunction",
+        "definition": "from the time when something happened.",
+        "examples": [
+          "I have learned a lot since I started in 2015."
+        ]
+      },
+      {
+        "pos": "conjunction",
+        "definition": "because.",
+        "examples": [
+          "Since it was raining, we stayed at home."
+        ]
+      },
+      {
+        "pos": "adverb",
+        "definition": "from that time until now.",
+        "examples": [
+          "2015 was the starting point and I have kept going ever since."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "Giới từ: chỉ mốc thời gian bắt đầu. Liên từ: chỉ thời gian hoặc lý do.",
+    "seeAlso": []
+  },
+  {
+    "id": "13120b13-d8f5-4465-9eac-ee02dd227710",
+    "word": "straight",
+    "pronunciation": "/streɪt/",
+    "topic": "travel",
+    "image": "vocabulary/13120b13-d8f5-4465-9eac-ee02dd227710.webp",
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not curved or bent.",
+        "examples": [
+          "He kept a straight posture during the presentation."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "honest and direct.",
+        "examples": [
+          "Please give me a straight answer."
+        ]
+      },
+      {
+        "pos": "adverb",
+        "definition": "in a straight line.",
+        "examples": [
+          "Drive straight for two kilometers, then turn right."
+        ]
+      },
+      {
+        "pos": "adverb",
+        "definition": "immediately, without stopping.",
+        "examples": [
+          "I went straight home after work."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the straight part of a race track.",
+        "examples": [
+          "The runner sped up on the home straight."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "straighter",
+        "straightest"
+      ],
+      "noun": [
+        "straights"
+      ]
+    },
+    "related": [
+      {
+        "word": "straighten",
+        "pos": "verb",
+        "definition": "to make something straight.",
+        "example": "He straightened his tie before the interview."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "aae42143-bf33-4b03-b2dc-76a6278e03ef",
+    "word": "value",
+    "pronunciation": "/ˈvæljuː/",
+    "topic": "other",
+    "image": "vocabulary/aae42143-bf33-4b03-b2dc-76a6278e03ef.webp",
+    "senses": [
+      {
+        "pos": "noun",
+        "definition": "how important or useful something is.",
+        "examples": [
+          "The value of a good education is difficult to measure."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the amount of money something is worth.",
+        "examples": [
+          "The house has doubled in value."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to consider something important.",
+        "examples": [
+          "I value honesty above all else in a friendship."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to estimate how much something is worth.",
+        "examples": [
+          "An expert valued the painting at five thousand dollars."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "values"
+      ],
+      "verb": [
+        "values",
+        "valued",
+        "valuing"
+      ]
+    },
+    "related": [
+      {
+        "word": "valuable",
+        "pos": "adjective",
+        "definition": "worth a lot of money; very useful or important.",
+        "example": "She gave me some valuable advice."
+      }
+    ],
+    "note": "",
+    "seeAlso": []
+  },
+  {
+    "id": "9045e031-9596-4b3b-83ed-2d18bd833056",
+    "word": "yet",
+    "pronunciation": "/jet/",
+    "topic": "greetings",
+    "image": "vocabulary/9045e031-9596-4b3b-83ed-2d18bd833056.webp",
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "up to now; used mostly in negatives and questions.",
+        "examples": [
+          "I haven’t finished my homework yet.",
+          "The train hasn’t arrived yet, but it should be here soon.",
+          "She isn’t ready to leave yet; she needs a few more minutes."
+        ]
+      },
+      {
+        "pos": "conjunction",
+        "definition": "but; used to add a surprising contrast.",
+        "examples": [
+          "The plan is simple, yet it works very well."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "",
+    "seeAlso": []
+  }
+]

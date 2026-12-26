@@ -8,7 +8,7 @@
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
     "pages:dev": "wrangler pages dev dist",
-    "test": "node --test functions/**/*.test.js"
+    "test": "node --test functions/**/*.test.js scripts/*.test.mjs"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.1.2",

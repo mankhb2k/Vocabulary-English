@@ -1,0 +1,74 @@
+# Chuẩn thẻ Library
+
+`library/cards.json` là nguồn đúng duy nhất cho Library. Người dùng không tự thêm thẻ; thẻ mới được soạn vào file này, được duyệt, rồi mới đồng bộ lên D1.
+
+## Một thẻ gồm gì
+
+| Trường | Nội dung |
+| --- | --- |
+| `id` | Mã cố định của thẻ. Giữ nguyên khi sửa thẻ. |
+| `word` | Từ gốc, viết thường (trừ tên riêng). |
+| `pronunciation` | IPA giọng Mỹ, đặt giữa hai dấu `/`. |
+| `topic` | `greetings`, `work`, `travel` hoặc `other`. |
+| `image` | Khóa ảnh trên R2. Mỗi thẻ một ảnh. |
+| `senses` | Các nghĩa: `pos`, `definition`, `examples`. |
+| `forms` | Dạng biến đổi ngữ pháp, chia nhóm theo loại từ (xem bên dưới). Chỉ liệt kê. |
+| `related` | Từ phái sinh: `word`, `pos`, `definition`, `example`. |
+| `note` | Lưu ý cách dùng, viết bằng tiếng Việt. Có thể để trống. |
+| `seeAlso` | Các thẻ khác dễ nhầm hoặc liên quan. |
+
+`pos` chỉ nhận: `noun`, `verb`, `adjective`, `adverb`, `preposition`, `conjunction`, `pronoun`, `interjection`, `determiner`.
+
+## Dạng biến đổi
+
+| Nhóm | Gồm | Ví dụ |
+| --- | --- | --- |
+| `verb` | Ngôi thứ ba số ít, quá khứ, quá khứ phân từ, V-ing | `empties`, `emptied`, `emptying` |
+| `noun` | Số nhiều | `empties` |
+| `adjective`, `adverb` | So sánh hơn, so sánh nhất | `emptier`, `emptiest` |
+
+Chỉ có nhóm khi thẻ có nghĩa thuộc loại từ đó. Một cách viết được xuất hiện ở hai nhóm. Từ không có biến đổi thì để `{}`.
+
+## Khi nào chung thẻ, khi nào tách thẻ
+
+Câu hỏi quyết định: **biết từ gốc thì có đoán được nghĩa của từ kia không?**
+
+| Trường hợp | Xử lý | Ví dụ |
+| --- | --- | --- |
+| Biến đổi ngữ pháp, nghĩa giữ nguyên | `forms` | `propose` → `proposes`, `proposed` |
+| Từ phái sinh, đoán được nghĩa | `related` | `capable` → `capability` |
+| Nghĩa đã đổi, không đoán được | Thẻ riêng | `hard` và `hardly`, `glass` và `glasses`, `build` và `building` |
+| Cùng cách viết, nhiều nghĩa | Một thẻ, nhiều `senses` | `sentence`: câu văn, bản án, kết án |
+
+Phân từ dùng như tính từ (`proposed`) nằm ở `forms`, trừ khi nghĩa đã đổi.
+
+## Quy tắc nội dung
+
+- Mỗi `sense` là một nghĩa, có một loại từ và ít nhất một ví dụ.
+- Chỉ ghi một loại từ khi **đúng cách viết đó** được dùng như vậy. `manual` không phải động từ.
+- Mỗi thẻ có ít nhất 3 ví dụ.
+- Mỗi ví dụ phải chứa từ gốc hoặc một dạng trong `forms`. Ví dụ của từ phái sinh phải chứa từ phái sinh đó.
+- `definition` viết bằng tiếng Anh đơn giản, không mở đầu bằng "Noun:" hay "Verb:".
+- Ví dụ là câu tiếng Anh tự nhiên, không mở đầu bằng nhãn loại từ.
+
+## Lọc và tìm kiếm
+
+- Lọc theo loại từ chỉ xét `senses`. Từ phái sinh không tính: `capable` không hiện khi lọc danh từ dù có `capability`.
+- Tìm kiếm phải ra thẻ khi gõ từ gốc, một dạng biến đổi hoặc một từ phái sinh.
+
+## Quy trình
+
+1. Soạn hoặc sửa `library/cards.json`.
+2. Chạy `node scripts/validate_library.mjs`. Phải không còn lỗi.
+3. Chạy `node scripts/validate_library.mjs --review` để tạo `library/REVIEW.md`, rồi đọc duyệt.
+4. Duyệt xong mới đồng bộ lên D1:
+
+   ```sh
+   node scripts/sync_library.mjs backups/sync.sql
+   npx wrangler d1 export english-cards-db --remote --output backups/truoc-khi-dong-bo.sql
+   npx wrangler d1 execute english-cards-db --remote --file backups/sync.sql
+   ```
+
+   Script chỉ thêm và cập nhật thẻ, không xóa. Không dùng `wrangler d1 migrations apply`: database mới ghi nhận `0001`–`0013` và `0020`, còn `0014`–`0019` đã được chạy tay.
+
+Validator bắt được lỗi cấu trúc: trùng từ, nghĩa thiếu ví dụ, ví dụ không chứa từ, thiếu ảnh. Nó **không** bắt được lỗi ngữ pháp hay định nghĩa sai, nên vẫn phải đọc duyệt.
