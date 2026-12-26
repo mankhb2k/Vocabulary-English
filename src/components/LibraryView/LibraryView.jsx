@@ -5,7 +5,10 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Shuffle, Star } from 'lucide-react';
 import { CardDetail } from './CardDetail.jsx';
 import { CaptionedImage } from './CaptionedImage.jsx';
-import { apiJson, cardFromDatabase, matchedWord, matchesQuery, PARTS_OF_SPEECH, PLACEHOLDER_IMAGE, topicLabel, uniqueCards } from '../../lib/vocabulary.js';
+import { matchedWord, matchesQuery, PARTS_OF_SPEECH, PLACEHOLDER_IMAGE, topicLabel } from '../../lib/vocabulary.js';
+import { speak } from '../../lib/speak.js';
+import { useLibrary } from '../../lib/useLibrary.js';
+import { FAVORITES_KEY, LEARNED_KEY, useStoredWords } from '../../lib/useStoredWords.js';
 
 const topics = [['all', 'All'], ['daily', 'Daily'], ['greetings', 'Conversation'], ['work', 'Work'], ['travel', 'Travel']];
 const PAGE_SIZE = 60;
@@ -28,7 +31,7 @@ function CardTile({ card, favorite, match, onOpen }) {
 }
 
 export function LibraryView({ active, cardWord, onNavigate, onBack, onToast }) {
-  const [cards, setCards] = useState([]);
+  const { cards } = useLibrary();
   const [query, setQuery] = useState('');
   const [topic, setTopic] = useState('all');
   const [wordType, setWordType] = useState('all');
@@ -36,15 +39,8 @@ export function LibraryView({ active, cardWord, onNavigate, onBack, onToast }) {
   const [randomOrder, setRandomOrder] = useState([]);
   const [selected, setSelected] = useState(null);
   const [shown, setShown] = useState(PAGE_SIZE);
-  const [favorites, setFavorites] = useState(() => JSON.parse(localStorage.getItem('englishCardsFavorites') || '[]'));
-
-  useEffect(() => {
-    let cancelled = false;
-    apiJson('/api/vocabulary?scope=all').then((payload) => {
-      if (!cancelled) setCards(uniqueCards((payload.items || []).map(cardFromDatabase)));
-    }).catch(() => {});
-    return () => { cancelled = true; };
-  }, []);
+  const favorites = useStoredWords(FAVORITES_KEY);
+  const learned = useStoredWords(LEARNED_KEY);
 
   const filtered = useMemo(() => {
     let result = cards.filter((card) => (topic === 'all' || card.topic === topic) && (wordType === 'all' || card.partsOfSpeech.includes(wordType)) && matchesQuery(card, query));
@@ -67,22 +63,13 @@ export function LibraryView({ active, cardWord, onNavigate, onBack, onToast }) {
   }, [cardWord, cards]);
 
   const openCard = (card) => { setSelected(card); onNavigate('library', card.english); };
-  // Stars are stored by word; ignore case so ones saved before words were lowercased still count.
-  const isFavorite = (word) => favorites.some((item) => item.toLowerCase() === word.toLowerCase());
-  const toggleFavorite = () => {
-    const next = isFavorite(selected.english) ? favorites.filter((item) => item.toLowerCase() !== selected.english.toLowerCase()) : [...favorites, selected.english];
-    setFavorites(next);
-    localStorage.setItem('englishCardsFavorites', JSON.stringify(next));
-  };
   const shuffle = () => {
     const ids = cards.map((card) => card.id || card.english.toLowerCase());
     for (let i = ids.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
     setSort('random'); setRandomOrder(ids);
   };
-  const speak = () => {
-    if (!('speechSynthesis' in window)) return onToast('Your browser does not support pronunciation playback.');
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(selected.english); utterance.lang = 'en-US'; utterance.rate = 0.86; window.speechSynthesis.speak(utterance);
+  const playWord = () => {
+    if (!speak(selected.english, 0.86)) onToast('Your browser does not support pronunciation playback.');
   };
 
   return <Page active={active} id="view-library">
@@ -100,9 +87,9 @@ export function LibraryView({ active, cardWord, onNavigate, onBack, onToast }) {
         </ToolbarGroup>
       </Toolbar>
       <div className={styles.results}>
-        {filtered.length ? <CardGrid>{filtered.slice(0, shown).map((card) => <CardTile key={card.id || card.english} card={card} favorite={isFavorite(card.english)} match={matchedWord(card, query)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
+        {filtered.length ? <CardGrid>{filtered.slice(0, shown).map((card) => <CardTile key={card.id || card.english} card={card} favorite={favorites.has(card.english)} match={matchedWord(card, query)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
         {filtered.length > shown && <div className={styles.more}><Button variant="secondary" onClick={() => setShown(shown + PAGE_SIZE)}>Show more</Button></div>}
       </div>
-    </> : <CardDetail key={selected.id} card={selected} cards={cards} favorite={isFavorite(selected.english)} onBack={onBack} onOpen={openCard} onSpeak={speak} onToggleFavorite={toggleFavorite}/>}
+    </> : <CardDetail key={selected.id} card={selected} cards={cards} favorite={favorites.has(selected.english)} learned={learned.has(selected.english)} onBack={onBack} onOpen={openCard} onSpeak={playWord} onToggleFavorite={() => favorites.toggle(selected.english)} onToggleLearned={() => learned.toggle(selected.english)}/>}
   </Page>;
 }

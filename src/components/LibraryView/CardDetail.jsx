@@ -1,8 +1,9 @@
 import { useState } from 'react';
-import { ArrowLeft, Star, Volume2 } from 'lucide-react';
+import { Star, Volume2 } from 'lucide-react';
 import styles from './LibraryView.module.css';
 import { CaptionedImage } from './CaptionedImage.jsx';
-import { Badge, Button, Card, IconButton } from '../ui/index.js';
+import { BackButton, Badge, Button, Card, IconButton } from '../ui/index.js';
+import { LearnedButton } from '../LearnedButton/LearnedButton.jsx';
 import { definitionLines, PLACEHOLDER_IMAGE, verbRows } from '../../lib/vocabulary.js';
 
 const formLabels = { noun: 'Plural', adjective: 'Comparative and superlative', adverb: 'Comparative and superlative (adverb)' };
@@ -49,7 +50,7 @@ function Gallery({ images, captions, word }) {
   </div>;
 }
 
-export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onToggleFavorite }) {
+export function CardDetail({ card, cards, favorite, learned, onBack, onOpen, onSpeak, onToggleFavorite, onToggleLearned }) {
   const forms = [
     ...(card.forms.verb ? verbRows(card.forms.verb, card.verbParts) : []),
     ...Object.entries(formLabels).filter(([pos]) => card.forms[pos]).map(([pos, label]) => [label, card.forms[pos]]),
@@ -57,7 +58,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
   const seeAlso = card.seeAlso.map((word) => cards.find((item) => item.english.toLowerCase() === word.toLowerCase())).filter(Boolean);
 
   return <section className={styles.detail} aria-live="polite">
-    <Button variant="ghost" size="small" icon={<ArrowLeft size={16} aria-hidden="true" />} onClick={onBack}>Back</Button>
+    <BackButton onClick={onBack} />
     <Card as="article" className={styles.detailCard}>
       <div className={styles.hero}>
         <Gallery images={card.imageUrls.length ? card.imageUrls : [PLACEHOLDER_IMAGE]} captions={card.captions} word={card.english}/>
@@ -69,6 +70,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
           <h2>{card.english}</h2>
           {card.meaning && <p className={styles.meaning} lang="vi">{card.meaning}</p>}
           <div className={styles.pronunciation}><span>{card.pronunciation || 'Press the speaker to listen'}</span><IconButton variant="iconOutline" label="Play pronunciation" onClick={onSpeak}><Volume2 size={16} aria-hidden="true" /></IconButton></div>
+          <LearnedButton className={styles.learned} learned={learned} onToggle={onToggleLearned} />
         </div>
       </div>
       <div className={styles.content}>

@@ -5,14 +5,14 @@ import { Sidebar } from '../Sidebar/Sidebar.jsx';
 import { LibraryView } from '../LibraryView/LibraryView.jsx';
 import { TranslationView } from '../TranslationView/TranslationView.jsx';
 import { NotesView } from '../NotesView/NotesView.jsx';
-import { HardWordsView } from '../HardWordsView/HardWordsView.jsx';
+import { PracticeView } from '../PracticeView/PracticeView.jsx';
 
 function readRoute() {
   const hash = decodeURIComponent(window.location.hash.slice(1));
   if (hash.startsWith('library/')) return { view: 'library', card: hash.slice('library/'.length) };
-  // Old links keep working: #ask was renamed to #hardwords and #add to #notes.
-  const view = { ask: 'hardwords', add: 'notes' }[hash] || hash;
-  return { view: ['library', 'translate', 'notes', 'hardwords'].includes(view) ? view : 'library', card: '' };
+  // Old links keep working: Hard words (#ask, #hardwords) became Practice, and #add became #notes.
+  const view = { ask: 'practice', hardwords: 'practice', add: 'notes' }[hash] || hash;
+  return { view: ['library', 'translate', 'notes', 'practice'].includes(view) ? view : 'library', card: '' };
 }
 
 export function App() {
@@ -62,7 +62,7 @@ export function App() {
       <LibraryView active={route.view === 'library'} cardWord={route.card} onNavigate={navigate} onBack={goBack} onToast={notify}/>
       <TranslationView active={route.view === 'translate'} onToast={notify}/>
       <NotesView active={route.view === 'notes'} onOpenCard={(card) => navigate('library', card)} onToast={notify}/>
-      <HardWordsView active={route.view === 'hardwords'}/>
+      <PracticeView active={route.view === 'practice'} onOpenCard={(card) => navigate('library', card)}/>
     </AppShell>
     <Toast message={toast}/>
   </>;

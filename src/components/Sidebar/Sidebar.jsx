@@ -6,7 +6,7 @@ const navItems = [
   ['library', 'Library', BookOpenText],
   ['translate', 'Translate', Languages],
   ['notes', 'Word notes', NotebookPen],
-  ['hardwords', 'Hard words', Brain],
+  ['practice', 'Practice', Brain],
 ];
 
 export function Sidebar({ view, onNavigate }) {

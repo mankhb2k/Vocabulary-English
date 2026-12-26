@@ -206,6 +206,9 @@
   gap: var(--space-4);
   color: var(--muted);
 }
+.heading .learned {
+  margin-top: var(--space-6);
+}
 .content {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

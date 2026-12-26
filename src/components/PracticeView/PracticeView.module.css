@@ -1,0 +1,205 @@
+/* Placement and content styles only. Fields, buttons and cards come from ui/ and layout/. */
+.stats {
+  display: flex;
+  gap: var(--space-8);
+  padding: var(--space-5) var(--space-7);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  color: var(--muted);
+  background: var(--white);
+  font-size: var(--font-size-sm);
+}
+.stats strong {
+  color: var(--color-primary);
+  font-size: var(--font-size-lg);
+}
+.toolbar {
+  margin-top: var(--space-10);
+}
+.filters > * {
+  width: 190px;
+}
+.filters > .starred {
+  width: auto;
+}
+.count {
+  margin: var(--space-9) 0 var(--space-5);
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+}
+.modeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+.modeGrid strong {
+  color: var(--color-primary);
+}
+.modeGrid span {
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+}
+.practice {
+  max-width: 680px;
+  margin: 0 auto;
+}
+.practiceCard {
+  margin-top: var(--space-5);
+  overflow-wrap: anywhere;
+}
+.practiceCard h2 {
+  margin: var(--space-4) 0;
+  color: var(--color-primary);
+  font-size: clamp(24px, 4vw, 36px);
+  letter-spacing: -0.7px;
+  line-height: 1.2;
+}
+.intro {
+  color: var(--muted);
+  line-height: 1.55;
+}
+.completeIcon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: var(--space-9);
+  border-radius: 50%;
+  color: var(--color-success);
+  background: var(--mint);
+}
+.completeActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+.topline {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+.progress {
+  height: 6px;
+  margin: var(--space-5) 0 var(--space-12);
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--paper-deep);
+}
+.progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary-muted);
+  transition: width 180ms ease;
+}
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+}
+.fillHint {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+}
+.pronunciation {
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--font-family-vietnamese);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+}
+.controlStack {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-5);
+  margin-top: var(--space-10);
+}
+.spellingForm {
+  display: flex;
+  gap: var(--space-4);
+  width: 100%;
+}
+.spellingForm input {
+  flex: 1;
+  min-width: 0;
+}
+.options {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-10);
+}
+.continue {
+  margin-top: var(--space-7);
+}
+.error {
+  margin: 0;
+  color: var(--color-danger);
+}
+.feedback {
+  display: grid;
+  gap: var(--space-3);
+  width: 100%;
+  margin-top: var(--space-7);
+  padding: var(--space-6);
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  font-size: var(--font-size-sm);
+  line-height: 1.45;
+}
+.feedback[data-tone='correct'] > strong {
+  color: var(--color-success);
+}
+.feedback[data-tone='wrong'] > strong {
+  color: var(--color-danger);
+}
+.feedback small {
+  color: var(--muted);
+  font-size: var(--font-size-xs);
+}
+.answer {
+  display: grid;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+.example {
+  color: var(--muted);
+}
+.answerActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+@media (max-width: 1023px) {
+  .modeGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599px) {
+  .stats {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .toolbar .filters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+  }
+  .filters > * {
+    width: 100%;
+  }
+  .filters > .starred {
+    grid-column: 1 / -1;
+  }
+  .modeGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .spellingForm {
+    flex-direction: column;
+  }
+}

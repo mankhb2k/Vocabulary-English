@@ -1,4 +1,5 @@
 export { Autocomplete } from './Autocomplete.jsx';
+export { BackButton } from './BackButton.jsx';
 export { Badge } from './Badge.jsx';
 export { Button, IconButton } from './Button.jsx';
 export { Card } from './Card.jsx';
