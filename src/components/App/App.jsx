@@ -23,9 +23,11 @@ export function App() {
   useEffect(() => {
     window.history.scrollRestoration = 'manual';
     const onPopState = (event) => {
-      setRoute(readRoute());
-      // Wait for the earlier page to be drawn before returning to where it was left.
-      const top = event.state?.scrollY || 0;
+      const next = readRoute();
+      setRoute(next);
+      // A card reopens at its top; lists and practice questions return to where they were left.
+      // Wait for the earlier page to be drawn before scrolling.
+      const top = next.card ? 0 : event.state?.scrollY || 0;
       window.requestAnimationFrame(() => window.requestAnimationFrame(() => window.scrollTo(0, top)));
     };
     window.addEventListener('popstate', onPopState);
