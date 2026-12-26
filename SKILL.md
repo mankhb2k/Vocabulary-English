@@ -36,6 +36,8 @@ Required fields are `word`, `definition`, and at least three non-empty `examples
 - `word` can be a single word, phrasal verb, collocation, or useful vocabulary phrase. Do not create a full sentence as the card title.
 - Write a clear English learner-friendly definition, not a translation.
 - If the item has more than one common part of speech, explain each form separately in the definition with clear labels such as `Verb:`, `Noun:`, `Adjective:`, or `Adverb:`. Do not merge different forms into one vague definition.
+- Label a part of speech only when the item itself, with the same spelling, is used that way in standard modern English. A form with a different spelling (`straighten`, `proposal`, `appearance`, `valuable`) is not a part of speech of this item. Leave out obsolete or rare uses.
+- Give every labeled part of speech at least one example sentence that uses the item in that role.
 - Write at least three natural English example sentences that demonstrate the item. Keep each sentence separate in the `examples` array; never leave it empty.
 - Use one of these topic values: `greetings`, `work`, `travel`, or `other`.
 - Use IPA when pronunciation is known; otherwise leave it empty rather than inventing a pronunciation.
