@@ -1,4 +1,7 @@
-/* Global element styles. The .c-* and .view classes are still used by views that have not moved to ui/ and layout/ yet. */
+/* Global element styles. */
+[lang="vi"] {
+  font-family: var(--font-family-vietnamese);
+}
 * {
   box-sizing: border-box;
 }
@@ -28,38 +31,6 @@ input:focus-visible {
 }
 #app {
   min-height: 100vh;
-}
-.c-surface {
-  border: 1px solid var(--line);
-  border-radius: var(--radius-xl);
-  background: var(--white);
-  box-shadow: 0 2px 12px rgba(17, 24, 39, 0.045);
-}
-.c-button {
-  border: 0;
-  font: inherit;
-  cursor: pointer;
-}
-.c-icon-button {
-  display: grid;
-  place-items: center;
-  border: 0;
-  background: transparent;
-}
-.c-pill {
-  display: inline-flex;
-  align-items: center;
-  width: fit-content;
-  border-radius: var(--radius-sm);
-}
-.c-media {
-  display: block;
-  width: 100%;
-  object-fit: contain;
-  background: var(--paper-deep);
-}
-.c-control {
-  font: inherit;
 }
 .view[hidden] {
   display: none;
@@ -107,16 +78,6 @@ h1 {
   font-size: clamp(28px, 3vw, 37px);
   letter-spacing: -1.4px;
   line-height: 1.12;
-}
-.page-heading {
-  max-width: 610px;
-}
-.page-heading h1 {
-  margin-bottom: 12px;
-}
-.page-heading > p:last-child {
-  color: var(--muted);
-  font-size: var(--font-size-body);
 }
 .definition-line {
   display: block;

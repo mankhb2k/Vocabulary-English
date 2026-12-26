@@ -1,16 +1,21 @@
 import { useEffect, useState } from 'react';
 
-const desktopSidebarQuery = '(min-width: 591px)';
+// From this width the panel sits beside the content and starts open.
+const dockedSidebarQuery = '(min-width: 1024px)';
 
 export function useSidebarOpen() {
-  const [open, setOpen] = useState(() => window.matchMedia(desktopSidebarQuery).matches);
+  const [docked, setDocked] = useState(() => window.matchMedia(dockedSidebarQuery).matches);
+  const [open, setOpen] = useState(docked);
 
   useEffect(() => {
-    const media = window.matchMedia(desktopSidebarQuery);
-    const syncToViewport = (event) => setOpen(event.matches);
+    const media = window.matchMedia(dockedSidebarQuery);
+    const syncToViewport = (event) => {
+      setDocked(event.matches);
+      setOpen(event.matches);
+    };
     media.addEventListener('change', syncToViewport);
     return () => media.removeEventListener('change', syncToViewport);
   }, []);
 
-  return [open, setOpen];
+  return [open, setOpen, docked];
 }

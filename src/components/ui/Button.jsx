@@ -9,6 +9,10 @@ const variantClasses = {
   danger: styles.danger,
   icon: styles.icon,
   iconOutline: `${styles.icon} ${styles.iconOutline}`,
+  iconPrimary: `${styles.icon} ${styles.iconPrimary}`,
+  subtle: styles.subtle,
+  tile: styles.tile,
+  option: styles.option,
 };
 
 const sizeClasses = {

@@ -1,3 +1,3 @@
-export function Page({ active, id, children }) {
-  return <div className={`view${active ? ' is-visible' : ''}`} id={id}>{children}</div>;
+export function Page({ active, id, className = '', children }) {
+  return <div className={['view', active && 'is-visible', className].filter(Boolean).join(' ')} id={id}>{children}</div>;
 }

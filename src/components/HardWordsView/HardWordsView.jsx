@@ -1,8 +1,8 @@
 import styles from './HardWordsView.module.css';
-import { Button, Input, Select } from '../ui/index.js';
-import { cx } from '../../lib/cx.js';
+import { Button, Card, EmptyState, IconButton, Input, SearchInput, Select } from '../ui/index.js';
+import { CardGrid, Page, PageHeader, Toolbar, ToolbarGroup } from '../layout/index.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Mic, RotateCcw, Search, Shuffle, Square, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Mic, RotateCcw, Shuffle, Square, Volume2 } from 'lucide-react';
 import { apiJson } from '../../lib/vocabulary.js';
 
 const learnedStorageKey = 'englishCardsHardWordsLearned';
@@ -311,187 +311,167 @@ export function HardWordsView({ active }) {
   const answerText = Array.isArray(currentQuestion?.answer) ? currentQuestion.answer.join(', ') : currentQuestion?.answer;
   const quizFinished = practice && quizDeck.length > 0 && quizIndex >= quizDeck.length;
 
-  return <div className={cx(styles, `view hard-words-view${active ? ' is-visible' : ''}`)} id="view-hardwords">
-    <div className={cx(styles, 'hard-words-shell')}>
-      {!practice ? <>
-        {!selectedWord && <>
-          <header className={cx(styles, 'hard-words-heading')}>
-          <div>
-            <p className={cx(styles, 'eyebrow')}>PRACTICAL VOCABULARY</p>
-            <h1>Words that are hard to picture</h1>
-            <p>Explore abstract words, connectors, and expressions with everyday and workplace examples.</p>
-          </div>
-          <div className={cx(styles, 'hard-words-stats')}>
+  const selectedLearned = selectedWord ? learnedWords.has(selectedWord.word.toLocaleLowerCase()) : false;
+  const backButton = (onClick) => <Button variant="ghost" size="small" onClick={onClick} icon={<ArrowLeft size={16} aria-hidden="true" />}>Back to words</Button>;
+
+  return <Page active={active} id="view-hardwords">
+    {!practice ? <>
+      {!selectedWord && <>
+        <PageHeader
+          eyebrow="PRACTICAL VOCABULARY"
+          title="Words that are hard to picture"
+          description="Explore abstract words, connectors, and expressions with everyday and workplace examples."
+          actions={<div className={styles.stats}>
             <span><strong>{words.length.toLocaleString('en-US')}</strong> words</span>
             <span><strong>{learned.length.toLocaleString('en-US')}</strong> learned</span>
-          </div>
-          </header>
-
-          <div className={cx(styles, 'hard-words-controls')}>
-          <label className={cx(styles, 'hard-words-search')}>
-            <span className={cx(styles, 'sr-only')}>Search words and meanings</span>
-            <Search size={18} aria-hidden="true" />
-            <Input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a word or meaning" autoComplete="off" />
-          </label>
-          <label className={cx(styles, 'hard-words-select-wrap')}>
-            <span className={cx(styles, 'sr-only')}>Filter by word group</span>
-            <Select value={group} onChange={(event) => setGroup(event.target.value)}>
+          </div>}
+        />
+        <SearchInput className={styles.search} label="Search words and meanings" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a word or meaning" />
+        <Toolbar className={styles.toolbar}>
+          <ToolbarGroup className={styles.filters}>
+            <Select className={styles.groupSelect} aria-label="Filter by word group" value={group} onChange={(event) => setGroup(event.target.value)}>
               <option value="all">All groups</option>
               {groups.map((item) => <option key={item} value={item}>{item}</option>)}
             </Select>
-          </label>
-          <label className={cx(styles, 'hard-words-select-wrap')}>
-            <span className={cx(styles, 'sr-only')}>Filter by part of speech</span>
-            <Select value={part} onChange={(event) => setPart(event.target.value)}>
+            <Select className={styles.filterSelect} aria-label="Filter by part of speech" value={part} onChange={(event) => setPart(event.target.value)}>
               <option value="all">All word types</option>
               {partsOfSpeech.map((item) => <option key={item} value={item}>{item}</option>)}
             </Select>
-          </label>
-          <label className={cx(styles, 'hard-words-select-wrap learned-filter-wrap')}>
-            <span className={cx(styles, 'sr-only')}>Filter by learning status</span>
-            <Select value={learnedFilter} onChange={(event) => setLearnedFilter(event.target.value)}>
-              <option value="all">All learning status</option>
+            <Select className={styles.filterSelect} aria-label="Filter by learning status" value={learnedFilter} onChange={(event) => setLearnedFilter(event.target.value)}>
+              <option value="all">All statuses</option>
               <option value="unlearned">Not learned</option>
               <option value="learned">Learned</option>
             </Select>
-          </label>
-          <div className={cx(styles, 'hard-words-sort-tools')}>
-            <label className={cx(styles, 'hard-words-sort-label')} htmlFor="hard-words-sort">Sort by</label>
-            <label className={cx(styles, 'hard-words-select-wrap hard-words-sort-wrap')}>
-              <span className={cx(styles, 'sr-only')}>Sort hard words</span>
-              <Select id="hard-words-sort" value={sort} onChange={(event) => setSort(event.target.value)}>
-                <option value="random">Random</option>
-                <option value="az">A–Z</option>
-              </Select>
-            </label>
-            <Button className={cx(styles, 'hard-words-shuffle c-button')} type="button" onClick={shuffleWords} aria-label="Shuffle words" title="Shuffle words"><Shuffle size={16} aria-hidden="true" /></Button>
-          </div>
-          <Button className={cx(styles, 'practice-button c-button')} type="button" onClick={() => startPractice()} disabled={!practiceWords.length}>
-            <BookOpenCheck size={17} aria-hidden="true" /> Practice
-          </Button>
-          </div>
-        </>}
+          </ToolbarGroup>
+          <ToolbarGroup className={styles.tools}>
+            <Select className={styles.sortSelect} aria-label="Sort hard words" value={sort} onChange={(event) => setSort(event.target.value)}>
+              <option value="random">Random</option>
+              <option value="az">A–Z</option>
+            </Select>
+            <IconButton variant="iconOutline" label="Shuffle words" onClick={shuffleWords}><Shuffle size={16} aria-hidden="true" /></IconButton>
+            <Button variant="primary" className={styles.practiceStart} onClick={() => startPractice()} disabled={!practiceWords.length} icon={<BookOpenCheck size={17} aria-hidden="true" />}>Practice</Button>
+          </ToolbarGroup>
+        </Toolbar>
+      </>}
 
-        {selectedWord ? <section className={cx(styles, 'hard-word-detail')} aria-live="polite">
-          <Button className={cx(styles, 'back-to-list c-button')} type="button" onClick={() => setSelectedWord(null)}><ArrowLeft size={16} aria-hidden="true" /> Back to words</Button>
-          <article className={cx(styles, 'detail-card c-surface')}>
-            <div className={cx(styles, 'detail-heading')}>
-              <span className={cx(styles, 'word-type')}>{selectedWord.partOfSpeech}</span>
-              <Button className={cx(styles, `learned-button c-button${learnedWords.has(selectedWord.word.toLocaleLowerCase()) ? ' is-learned' : ''}`)} type="button" onClick={() => toggleLearned(selectedWord.word)} aria-pressed={learnedWords.has(selectedWord.word.toLocaleLowerCase())}>
-                {learnedWords.has(selectedWord.word.toLocaleLowerCase()) ? <Check size={16} aria-hidden="true" /> : <BookOpenCheck size={16} aria-hidden="true" />}
-                {learnedWords.has(selectedWord.word.toLocaleLowerCase()) ? 'Unmark learned' : 'Mark as learned'}
-              </Button>
-              <h2>{selectedWord.word}</h2>
-              {selectedWord.pronounce && <p className={cx(styles, 'word-pronunciation')}>{selectedWord.pronounce}</p>}
-              <div className={cx(styles, 'detail-meaning-row')}><p lang="vi">{selectedWord.meaning}</p><Button className={cx(styles, 'speak-button c-button')} type="button" onClick={() => speak(selectedWord.word)} aria-label={`Hear ${selectedWord.word}`}><Volume2 size={18} aria-hidden="true" /></Button></div>
-              <span className={cx(styles, 'detail-group')}>{selectedWord.group}</span>
+      {selectedWord ? <section className={styles.detail} aria-live="polite">
+        {backButton(() => setSelectedWord(null))}
+        <Card as="article" className={styles.detailCard}>
+          <div className={styles.detailHeading}>
+            <div className={styles.detailTop}>
+              <span className={styles.wordType}>{selectedWord.partOfSpeech}</span>
+              <Button variant="secondary" size="small" onClick={() => toggleLearned(selectedWord.word)} aria-pressed={selectedLearned} icon={selectedLearned ? <Check size={16} aria-hidden="true" /> : <BookOpenCheck size={16} aria-hidden="true" />}>{selectedLearned ? 'Unmark learned' : 'Mark as learned'}</Button>
             </div>
-            <div className={cx(styles, 'detail-examples-wrap')}>
-              <h3>Everyday and work examples <span>{selectedWord.examples.length}</span></h3>
-              <ol className={cx(styles, 'detail-examples')}>
-                {selectedWord.examples.map((example, index) => <li key={`${selectedWord.word}-${index}`}>
-                  <div><p lang="en">{example.english}</p>{example.vietnamese && <span lang="vi">{example.vietnamese}</span>}</div>
-                  <Button className={cx(styles, 'example-speak c-button')} type="button" onClick={() => speak(example.english)} aria-label={`Hear example ${index + 1}`}><Volume2 size={16} aria-hidden="true" /></Button>
-                </li>)}
-              </ol>
-            </div>
-          </article>
-        </section> : <>
-          <div className={cx(styles, 'results-bar')}><span>{loadingWords ? 'Loading words…' : `${filtered.length.toLocaleString('en-US')} ${filtered.length === 1 ? 'word' : 'words'}`}</span><span>Choose a word to see its meaning and examples</span></div>
-          <div className={cx(styles, 'hard-words-grid')}>
-            {wordsError && <div className={cx(styles, 'empty-state')} role="alert">{wordsError}</div>}
-            {filtered.map((item) => {
-              const isLearned = learnedWords.has(item.word.toLocaleLowerCase());
-              return <div key={item.word} className={cx(styles, 'hard-word-item')}>
-                <Button className={cx(styles, `hard-word-card c-button${isLearned ? ' is-learned' : ''}`)} type="button" onClick={() => setSelectedWord(item)}>
-                  <span className={cx(styles, 'word-type')}>{item.partOfSpeech}</span>
-                  <strong>{item.word}</strong>
-                  {item.pronounce && <span className={cx(styles, 'word-pronunciation')}>{item.pronounce}</span>}
-                  <span lang="vi" className={cx(styles, 'word-meaning')}>{item.meaning}</span>
-                  <span className={cx(styles, 'word-group')}>{item.group}</span>
-                </Button>
-                {isLearned && <Button className={cx(styles, 'learned-card-unmark c-button')} type="button" onClick={() => toggleLearned(item.word)} aria-label={`Unmark ${item.word} as learned`}>Unmark</Button>}
-              </div>;
-            })}
-            {!loadingWords && !wordsError && !filtered.length && <div className={cx(styles, 'empty-state')}>{learnedFilter === 'learned' ? 'No learned words match these filters yet.' : 'No words match your search. Try another word or group.'}</div>}
+            <h2>{selectedWord.word}</h2>
+            {selectedWord.pronounce && <p className={styles.pronunciation}>{selectedWord.pronounce}</p>}
+            <div className={styles.meaningRow}><p lang="vi">{selectedWord.meaning}</p><IconButton variant="iconOutline" label={`Hear ${selectedWord.word}`} onClick={() => speak(selectedWord.word)}><Volume2 size={18} aria-hidden="true" /></IconButton></div>
+            <span className={styles.detailGroup}>{selectedWord.group}</span>
           </div>
-        </>}
-      </> : <section className={cx(styles, 'practice-view')} aria-live="polite">
-        <Button className={cx(styles, 'back-to-list c-button')} type="button" onClick={leavePractice}><ArrowLeft size={16} aria-hidden="true" /> Back to words</Button>
-        {!quizMode ? <div className={cx(styles, 'practice-card c-surface')}>
-          <p className={cx(styles, 'eyebrow')}>PRACTICE</p>
-          <h2>Choose a practice style</h2>
-          <p>Practice only uses unlearned words that match your filters. Questions are shuffled and prioritize words you have not seen recently.</p>
-          <div className={cx(styles, 'practice-mode-grid')}>
-            {!practiceWords.length && <p className={cx(styles, 'no-practice-words')} role="status">No unlearned words match these filters. Choose another filter or unmark a learned word.</p>}
-            <Button type="button" className={cx(styles, 'practice-mode-card c-button')} onClick={() => startPractice('meaning')} disabled={!practiceWords.length}><strong>Meaning</strong><span>Choose the English word that matches the Vietnamese meaning.</span></Button>
-            <Button type="button" className={cx(styles, 'practice-mode-card c-button')} onClick={() => startPractice('fill')} disabled={!fillPracticeWords.length}><strong>Fill in the blank</strong><span>Complete a real sentence with the right word.</span></Button>
-            <Button type="button" className={cx(styles, 'practice-mode-card c-button')} onClick={() => startPractice('spelling')} disabled={!practiceWords.length}><strong>Listen and spell</strong><span>Listen to the pronunciation, then type the word.</span></Button>
-            <Button type="button" className={cx(styles, 'practice-mode-card c-button')} onClick={() => startPractice('pronunciation')} disabled={!practiceWords.length}><strong>Pronunciation coach</strong><span>Say each word into your microphone and get feedback from GPT-5.4 mini.</span></Button>
-            <Button type="button" className={cx(styles, 'practice-mode-card c-button')} onClick={() => startPractice('relations')} disabled={!relationPracticeWords.length}><strong>Synonyms and antonyms</strong><span>Select all matching synonyms or antonyms.</span></Button>
+          <div className={styles.examplesWrap}>
+            <h3>Everyday and work examples <span>{selectedWord.examples.length}</span></h3>
+            <ol className={styles.examples}>
+              {selectedWord.examples.map((example, index) => <li key={`${selectedWord.word}-${index}`}>
+                <div><p lang="en">{example.english}</p>{example.vietnamese && <span lang="vi">{example.vietnamese}</span>}</div>
+                <IconButton label={`Hear example ${index + 1}`} onClick={() => speak(example.english)}><Volume2 size={16} aria-hidden="true" /></IconButton>
+              </li>)}
+            </ol>
           </div>
-        </div> : quizFinished ? <div className={cx(styles, 'practice-card c-surface')}>
-          <div className={cx(styles, 'practice-complete-icon')}><Check size={27} aria-hidden="true" /></div>
-          <p className={cx(styles, 'eyebrow')}>PRACTICE COMPLETE</p>
-          <h2>You got {score} out of {quizDeck.length}</h2>
-          <p>Keep reviewing these words to make them easier to recall.</p>
-          <div className={cx(styles, 'practice-complete-actions')}><Button className={cx(styles, 'practice-button c-button')} type="button" onClick={() => startPractice(quizMode)}><RotateCcw size={16} aria-hidden="true" /> Try again</Button><Button className={cx(styles, 'secondary-button c-button')} type="button" onClick={leavePractice}>Browse words</Button></div>
-        </div> : currentQuestion && <div className={cx(styles, 'practice-card c-surface')}>
-          <div className={cx(styles, 'practice-topline')}><span>Question {quizIndex + 1} of {quizDeck.length}</span><span>Score {score}</span></div>
-          <div className={cx(styles, 'practice-progress')}><span style={{ width: `${((quizIndex + (quizAnswer ? 1 : 0)) / quizDeck.length) * 100}%` }} /></div>
-          <p className={cx(styles, 'eyebrow')}>{quizMode === 'meaning' ? 'CHOOSE THE WORD' : quizMode === 'fill' ? 'COMPLETE THE SENTENCE' : quizMode === 'spelling' ? 'LISTEN AND SPELL' : 'WORD RELATIONSHIPS'}</p>
-          <h2>{quizMode === 'meaning' ? currentQuestion.prompt : quizMode === 'relations' ? currentQuestion.prompt : quizMode === 'fill' ? currentQuestion.prompt : quizMode === 'pronunciation' ? currentQuestion.item.word : currentQuestion.item.meaning}</h2>
-          {quizMode === 'pronunciation' && currentQuestion.item.pronounce && <p className={cx(styles, 'practice-pronunciation')}>{currentQuestion.item.pronounce}</p>}
-          {quizMode === 'meaning' && <p lang="vi" className={cx(styles, 'practice-group')}>{currentQuestion.item.group}</p>}
-          {quizMode === 'relations' && <p className={cx(styles, 'practice-group')}>Select every correct answer.</p>}
-          {quizMode === 'pronunciation' && <div className={cx(styles, 'pronunciation-controls')}>
-            <p>Listen once, then say the word clearly. Keep your recording short.</p>
-            <Button className={cx(styles, 'secondary-button c-button')} type="button" onClick={() => speak(currentQuestion.item.word)} disabled={isRecording || checkingPronunciation}><Volume2 size={17} aria-hidden="true" /> Listen to the word</Button>
-            {isRecording
-              ? <Button className={cx(styles, 'practice-button c-button')} type="button" onClick={stopPronunciationRecording}><Square size={16} aria-hidden="true" /> Stop and check</Button>
-              : <Button className={cx(styles, 'practice-button c-button')} type="button" onClick={startPronunciationRecording} disabled={Boolean(quizAnswer) || checkingPronunciation}><Mic size={17} aria-hidden="true" /> {checkingPronunciation ? 'Checking pronunciation…' : 'Record my pronunciation'}</Button>}
-            {pronunciationError && <p className={cx(styles, 'pronunciation-error')} role="alert">{pronunciationError}</p>}
-            {pronunciationResult && <div className={cx(styles, `pronunciation-result${pronunciationResult.passed ? ' is-correct' : ' is-wrong'}`)} role="status">
-              <strong>{pronunciationResult.score}/100 · {pronunciationResult.passed ? 'Recognized' : 'Try again'}</strong>
-              <span>Heard: “{pronunciationResult.transcript}”</span>
-              <span>{pronunciationResult.feedback}</span>
-              <span>{pronunciationResult.tip}</span>
-              <small>Score is based on speech recognition of the word, not a detailed analysis of accent or individual sounds.</small>
-            </div>}
+        </Card>
+      </section> : <>
+        <div className={styles.resultsBar}><span>{loadingWords ? 'Loading words…' : `${filtered.length.toLocaleString('en-US')} ${filtered.length === 1 ? 'word' : 'words'}`}</span><span>Choose a word to see its meaning and examples</span></div>
+        {wordsError && <div role="alert"><EmptyState>{wordsError}</EmptyState></div>}
+        <CardGrid>
+          {filtered.map((item) => {
+            const isLearned = learnedWords.has(item.word.toLocaleLowerCase());
+            return <div key={item.word} className={`${styles.item}${isLearned ? ` ${styles.isLearned}` : ''}`}>
+              <Card className={styles.wordCard} onClick={() => setSelectedWord(item)}>
+                <span className={styles.wordType}>{item.partOfSpeech}</span>
+                <strong>{item.word}</strong>
+                {item.pronounce && <span className={styles.pronunciation}>{item.pronounce}</span>}
+                <span lang="vi">{item.meaning}</span>
+                <span className={styles.wordGroup}>{item.group}</span>
+              </Card>
+              {isLearned && <Button variant="secondary" size="small" className={styles.unmark} onClick={() => toggleLearned(item.word)} aria-label={`Unmark ${item.word} as learned`}>Unmark</Button>}
+            </div>;
+          })}
+        </CardGrid>
+        {!loadingWords && !wordsError && !filtered.length && <EmptyState>{learnedFilter === 'learned' ? 'No learned words match these filters yet.' : 'No words match your search. Try another word or group.'}</EmptyState>}
+      </>}
+    </> : <section className={styles.practice} aria-live="polite">
+      {backButton(leavePractice)}
+      {!quizMode ? <Card padded className={styles.practiceCard}>
+        <p className="eyebrow">PRACTICE</p>
+        <h2>Choose a practice style</h2>
+        <p className={styles.intro}>Practice only uses unlearned words that match your filters. Questions are shuffled and prioritize words you have not seen recently.</p>
+        <div className={styles.modeGrid}>
+          {!practiceWords.length && <p className={styles.noPractice} role="status">No unlearned words match these filters. Choose another filter or unmark a learned word.</p>}
+          <Button variant="tile" onClick={() => startPractice('meaning')} disabled={!practiceWords.length}><strong>Meaning</strong><span>Choose the English word that matches the Vietnamese meaning.</span></Button>
+          <Button variant="tile" onClick={() => startPractice('fill')} disabled={!fillPracticeWords.length}><strong>Fill in the blank</strong><span>Complete a real sentence with the right word.</span></Button>
+          <Button variant="tile" onClick={() => startPractice('spelling')} disabled={!practiceWords.length}><strong>Listen and spell</strong><span>Listen to the pronunciation, then type the word.</span></Button>
+          <Button variant="tile" onClick={() => startPractice('pronunciation')} disabled={!practiceWords.length}><strong>Pronunciation coach</strong><span>Say each word into your microphone and get feedback from GPT-5.4 mini.</span></Button>
+          <Button variant="tile" onClick={() => startPractice('relations')} disabled={!relationPracticeWords.length}><strong>Synonyms and antonyms</strong><span>Select all matching synonyms or antonyms.</span></Button>
+        </div>
+      </Card> : quizFinished ? <Card padded className={styles.practiceCard}>
+        <div className={styles.completeIcon}><Check size={27} aria-hidden="true" /></div>
+        <p className="eyebrow">PRACTICE COMPLETE</p>
+        <h2>You got {score} out of {quizDeck.length}</h2>
+        <p className={styles.intro}>Keep reviewing these words to make them easier to recall.</p>
+        <div className={styles.completeActions}><Button variant="primary" onClick={() => startPractice(quizMode)} icon={<RotateCcw size={16} aria-hidden="true" />}>Try again</Button><Button variant="secondary" onClick={leavePractice}>Browse words</Button></div>
+      </Card> : currentQuestion && <Card padded className={styles.practiceCard}>
+        <div className={styles.topline}><span>Question {quizIndex + 1} of {quizDeck.length}</span><span>Score {score}</span></div>
+        <div className={styles.progress}><span style={{ width: `${((quizIndex + (quizAnswer ? 1 : 0)) / quizDeck.length) * 100}%` }} /></div>
+        <p className="eyebrow">{quizMode === 'meaning' ? 'CHOOSE THE WORD' : quizMode === 'fill' ? 'COMPLETE THE SENTENCE' : quizMode === 'spelling' ? 'LISTEN AND SPELL' : 'WORD RELATIONSHIPS'}</p>
+        <h2>{quizMode === 'meaning' ? currentQuestion.prompt : quizMode === 'relations' ? currentQuestion.prompt : quizMode === 'fill' ? currentQuestion.prompt : quizMode === 'pronunciation' ? currentQuestion.item.word : currentQuestion.item.meaning}</h2>
+        {quizMode === 'pronunciation' && currentQuestion.item.pronounce && <p className={styles.pronunciation}>{currentQuestion.item.pronounce}</p>}
+        {quizMode === 'meaning' && <p lang="vi" className={styles.hint}>{currentQuestion.item.group}</p>}
+        {quizMode === 'relations' && <p className={styles.hint}>Select every correct answer.</p>}
+        {quizMode === 'pronunciation' && <div className={styles.controlStack}>
+          <p className={styles.hint}>Listen once, then say the word clearly. Keep your recording short.</p>
+          <Button variant="secondary" onClick={() => speak(currentQuestion.item.word)} disabled={isRecording || checkingPronunciation} icon={<Volume2 size={17} aria-hidden="true" />}>Listen to the word</Button>
+          {isRecording
+            ? <Button variant="primary" onClick={stopPronunciationRecording} icon={<Square size={16} aria-hidden="true" />}>Stop and check</Button>
+            : <Button variant="primary" onClick={startPronunciationRecording} disabled={Boolean(quizAnswer) || checkingPronunciation} icon={<Mic size={17} aria-hidden="true" />}>{checkingPronunciation ? 'Checking pronunciation…' : 'Record my pronunciation'}</Button>}
+          {pronunciationError && <p className={styles.error} role="alert">{pronunciationError}</p>}
+          {pronunciationResult && <div className={styles.feedback} data-tone={pronunciationResult.passed ? 'correct' : 'wrong'} role="status">
+            <strong>{pronunciationResult.score}/100 · {pronunciationResult.passed ? 'Recognized' : 'Try again'}</strong>
+            <span>Heard: “{pronunciationResult.transcript}”</span>
+            <span>{pronunciationResult.feedback}</span>
+            <span>{pronunciationResult.tip}</span>
+            <small>Score is based on speech recognition of the word, not a detailed analysis of accent or individual sounds.</small>
           </div>}
-          {quizMode === 'spelling' && <div className={cx(styles, 'spelling-controls')}>
-            <Button className={cx(styles, 'secondary-button c-button')} type="button" onClick={() => speak(currentQuestion.item.word)}><Volume2 size={17} aria-hidden="true" /> Play pronunciation</Button>
-            <form onSubmit={(event) => { event.preventDefault(); if (typedValue.trim()) answerQuestion(typedValue); }}>
-              <label className={cx(styles, 'sr-only')} htmlFor="spelling-answer">Type the word you hear</label>
-              <Input id="spelling-answer" autoComplete="off" spellCheck="false" value={typedValue} onChange={(event) => setTypedValue(event.target.value)} disabled={Boolean(quizAnswer)} placeholder="Type the word you hear" />
-              <Button className={cx(styles, 'practice-button c-button')} type="submit" disabled={Boolean(quizAnswer) || !typedValue.trim()}>Check</Button>
-            </form>
-          </div>}
-          {(quizMode === 'meaning' || quizMode === 'fill' || quizMode === 'relations') && <div className={cx(styles, 'quiz-options')}>
-            {currentQuestion.options.map((option) => {
-              const isMulti = quizMode === 'relations';
-              const isSelected = selectedOptions.includes(option);
-              const isAnswer = quizAnswer !== '' && (isMulti ? currentQuestion.answer.includes(option) : option === currentQuestion.answer);
-              const isWrong = quizAnswer !== '' && (isMulti ? isSelected && !isAnswer : quizAnswer === option && option !== currentQuestion.answer);
-              const isPendingSelection = isMulti && quizAnswer === '' && isSelected;
-              return <Button key={option} className={cx(styles, `quiz-option c-button${isAnswer ? ' is-correct' : ''}${isWrong ? ' is-wrong' : ''}${isPendingSelection ? ' is-selected' : ''}`)} type="button" onClick={() => isMulti ? toggleOption(option) : answerQuestion(option)} disabled={quizAnswer !== ''} aria-pressed={isMulti ? isSelected : undefined}>
-                <span>{option}</span>{isAnswer && <Check size={17} aria-hidden="true" />}
-              </Button>;
-            })}
-          </div>}
-          {quizMode === 'relations' && quizAnswer === '' && <Button className={cx(styles, 'practice-button continue-button c-button')} type="button" onClick={() => answerQuestion(selectedOptions)}>Check selected words</Button>}
-          {quizAnswer && <div className={cx(styles, `answer-feedback${questionCorrect ? ' is-correct' : ' is-wrong'}`)} role="status">
-            <strong>{questionCorrect ? 'Correct!' : `Correct answers: ${answerText}.`}</strong>
-            {quizMode === 'fill' && <span lang="vi">{currentQuestion.item.meaning}</span>}
-            {meaningExample && <div className={cx(styles, 'answer-example')}>
-              <span className={cx(styles, 'answer-example-label')}>Example</span>
-              <span lang="en">{meaningExample.english}</span>
-              {meaningExample.vietnamese && <span lang="vi">{meaningExample.vietnamese}</span>}
-            </div>}
-          </div>}
-          {quizAnswer && <Button className={cx(styles, 'practice-button continue-button c-button')} type="button" onClick={nextQuestion}>{quizIndex + 1 === quizDeck.length ? 'See your score' : 'Next question'} <ArrowRight size={16} aria-hidden="true" /></Button>}
         </div>}
-      </section>}
-    </div>
-  </div>;
+        {quizMode === 'spelling' && <div className={styles.controlStack}>
+          <Button variant="secondary" onClick={() => speak(currentQuestion.item.word)} icon={<Volume2 size={17} aria-hidden="true" />}>Play pronunciation</Button>
+          <form className={styles.spellingForm} onSubmit={(event) => { event.preventDefault(); if (typedValue.trim()) answerQuestion(typedValue); }}>
+            <label className="sr-only" htmlFor="spelling-answer">Type the word you hear</label>
+            <Input id="spelling-answer" autoComplete="off" spellCheck="false" value={typedValue} onChange={(event) => setTypedValue(event.target.value)} disabled={Boolean(quizAnswer)} placeholder="Type the word you hear" />
+            <Button variant="primary" type="submit" disabled={Boolean(quizAnswer) || !typedValue.trim()}>Check</Button>
+          </form>
+        </div>}
+        {(quizMode === 'meaning' || quizMode === 'fill' || quizMode === 'relations') && <div className={styles.options}>
+          {currentQuestion.options.map((option) => {
+            const isMulti = quizMode === 'relations';
+            const isSelected = selectedOptions.includes(option);
+            const isAnswer = quizAnswer !== '' && (isMulti ? currentQuestion.answer.includes(option) : option === currentQuestion.answer);
+            const isWrong = quizAnswer !== '' && (isMulti ? isSelected && !isAnswer : quizAnswer === option && option !== currentQuestion.answer);
+            const isPendingSelection = isMulti && quizAnswer === '' && isSelected;
+            return <Button key={option} variant="option" data-state={isAnswer ? 'correct' : isWrong ? 'wrong' : isPendingSelection ? 'selected' : undefined} onClick={() => isMulti ? toggleOption(option) : answerQuestion(option)} disabled={quizAnswer !== ''} aria-pressed={isMulti ? isSelected : undefined}>
+              <span>{option}</span>{isAnswer && <Check size={17} aria-hidden="true" />}
+            </Button>;
+          })}
+        </div>}
+        {quizMode === 'relations' && quizAnswer === '' && <Button variant="primary" className={styles.continue} onClick={() => answerQuestion(selectedOptions)}>Check selected words</Button>}
+        {quizAnswer && <div className={styles.feedback} data-tone={questionCorrect ? 'correct' : 'wrong'} role="status">
+          <strong>{questionCorrect ? 'Correct!' : `Correct answers: ${answerText}.`}</strong>
+          {quizMode === 'fill' && <span lang="vi">{currentQuestion.item.meaning}</span>}
+          {meaningExample && <div className={styles.answerExample}>
+            <span className={styles.answerExampleLabel}>Example</span>
+            <span lang="en">{meaningExample.english}</span>
+            {meaningExample.vietnamese && <span lang="vi">{meaningExample.vietnamese}</span>}
+          </div>}
+        </div>}
+        {quizAnswer && <Button variant="primary" className={styles.continue} onClick={nextQuestion} iconEnd={<ArrowRight size={16} aria-hidden="true" />}>{quizIndex + 1 === quizDeck.length ? 'See your score' : 'Next question'}</Button>}
+      </Card>}
+    </section>}
+  </Page>;
 }

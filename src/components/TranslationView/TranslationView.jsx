@@ -1,10 +1,9 @@
 import styles from './TranslationView.module.css';
-import { Button, Dropdown, Input, Select, TextArea } from '../ui/index.js';
-import { cx } from '../../lib/cx.js';
+import { Badge, Button, Card, Dropdown, EmptyState, Field, IconButton, SearchInput, Select, Sheet, TextArea } from '../ui/index.js';
+import { Page } from '../layout/index.js';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUp, Check, ChevronDown, ChevronLeft, ChevronRight, Copy, Plus, Sparkles, Volume2, X } from 'lucide-react';
+import { ArrowUp, Check, ChevronDown, ChevronLeft, ChevronRight, Copy, PanelRightClose, PanelRightOpen, Plus, Sparkles, Volume2, X } from 'lucide-react';
 import { apiJson } from '../../lib/vocabulary.js';
-import { PanelToggleButton } from '../PanelToggleButton/PanelToggleButton.jsx';
 import { HistorySidebar } from '../HistorySidebar/HistorySidebar.jsx';
 import { useSidebarOpen } from '../../hooks/useSidebarOpen.js';
 import { createTranslationSamples } from '../../mock/translation-samples.js';
@@ -40,7 +39,7 @@ export function TranslationView({ active, onToast }) {
   const [source, setSource] = useState('');
   const [search, setSearch] = useState('');
   const [busy, setBusy] = useState(false);
-  const [historyOpen, setHistoryOpen] = useSidebarOpen();
+  const [historyOpen, setHistoryOpen, docked] = useSidebarOpen();
   const [historyMode, setHistoryMode] = useState(false);
   const [date, setDate] = useState('all');
   const [calendarOpen, setCalendarOpen] = useState(false);
@@ -220,35 +219,105 @@ export function TranslationView({ active, onToast }) {
       onToast(message);
     } catch { onToast('Unable to copy this message.'); }
   };
-  const openDay = (day) => { shouldScrollToBottom.current = true; setDate(day); setMonth(day.slice(0, 7)); setHistoryMode(true); if (window.matchMedia('(max-width: 590px)').matches) setHistoryOpen(false); setCalendarOpen(false); };
+  const openDay = (day) => { shouldScrollToBottom.current = true; setDate(day); setMonth(day.slice(0, 7)); setHistoryMode(true); if (!docked) setHistoryOpen(false); setCalendarOpen(false); };
   const changeMonth = (amount) => { const [year, monthValue] = month.split('-').map(Number); const next = new Date(year, monthValue - 1 + amount, 1); setMonth(`${next.getFullYear()}-${String(next.getMonth() + 1).padStart(2, '0')}`); };
   const yearNum = Number(month.slice(0, 4)); const monthNum = Number(month.slice(5, 7));
   const calendarCells = useMemo(() => { const first = new Date(yearNum, monthNum - 1, 1).getDay(); const count = new Date(yearNum, monthNum, 0).getDate(); return [...Array(first).fill(null), ...Array.from({ length: count }, (_, index) => `${month}-${String(index + 1).padStart(2, '0')}`)]; }, [month, yearNum, monthNum]);
   const activeDateLabel = selectedDays.length ? `${selectedDays.length} ${selectedDays.length === 1 ? 'day' : 'days'} selected` : 'All dates';
 
-  return <div className={cx(styles, `view translation-view${active ? ' is-visible' : ''}`)} id="view-translate">
-    <section className={cx(styles, "translation-chat-shell", historyOpen && "is-history-open")}>
-      <div className={cx(styles, "translation-main")}><div className={cx(styles, "translation-top-actions")}><Dropdown
-        className={cx(styles, 'translation-voice-menu')}
-        panelClassName={cx(styles, 'translation-voice-panel')}
-        id="translation-voice-panel"
-        label="US English voice settings"
-        open={voiceOpen}
-        onOpenChange={setVoiceOpen}
-        trigger={<Button className={cx(styles, 'translation-voice-toggle c-button')} type="button" aria-label="Choose US English voice"><Volume2 aria-hidden="true" /><span>US</span></Button>}
-      >
-        <label htmlFor="translation-voice-select">US English voice</label>
-        <Select id="translation-voice-select" value={voiceUri} onChange={(event) => { setVoiceUri(event.target.value); if (event.target.value) localStorage.setItem('englishCardsUsVoice', event.target.value); else localStorage.removeItem('englishCardsUsVoice'); }}>
-          <option value="">Auto (US English)</option>
-          {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} ({voice.lang}){voice.default ? ' — default' : ''}</option>)}
-        </Select>
-        <Button className={cx(styles, 'translation-voice-preview c-button')} type="button" onClick={() => speak('This is a sample of the selected US English voice.')}>Preview voice</Button>
-        <p>Voices available on this device</p>
-      </Dropdown><PanelToggleButton className={cx(styles, "translation-history-toggle")} controls="translation-history-panel" expanded={historyOpen} label={historyOpen ? "Close translation history" : "Open translation history"} onClick={() => setHistoryOpen((value) => !value)}/> </div>
-      <div className={cx(styles, "translation-messages")} id="translation-list" aria-live="polite">{visibleItems.length ? visibleItems.map((item) => <article className={cx(styles, `translation-turn${item.pending ? ' is-pending' : ''}`)} key={item.id}><div className={cx(styles, "translation-user-row")}><div className={cx(styles, "translation-user-bubble")}>{item.sourceText}</div></div><div className={cx(styles, "translation-user-meta")}><time>{asDate(item.createdAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</time><Button className={cx(styles, "c-button")} type="button" onClick={() => copy(item.sourceText, 'Vietnamese message copied.')}>Copy</Button></div><div className={cx(styles, "translation-ai-row")}><span className={cx(styles, "translation-ai-mark")} aria-hidden="true"><Sparkles size={14} aria-hidden="true" /></span><span>English translation</span>{item.isMock && <span className={cx(styles, "translation-demo-badge")}>DEMO</span>}</div><div className={cx(styles, "translation-ai-bubble")}>{item.pending ? <span className={cx(styles, "translation-typing")} role="status" aria-label="Translating"><span /><span /><span /></span> : item.translatedText}</div>{!item.pending && <div className={cx(styles, "translation-message-actions")}><Button className={cx(styles, `translation-action-button c-button${copiedItemId === item.id ? ' is-copied' : ''}`)} type="button" onClick={() => copy(item.translatedText, 'English translation copied.', item.id)} aria-label={copiedItemId === item.id ? 'Translation copied' : 'Copy English translation'} title={copiedItemId === item.id ? 'Copied' : 'Copy English'}>{copiedItemId === item.id ? <Check size={20} aria-hidden="true" /> : <Copy size={20} aria-hidden="true" />}</Button><Button className={cx(styles, "translation-action-button c-button")} type="button" onClick={() => speak(item.translatedText)} aria-label="Read English aloud" title="Read aloud"><Volume2 size={20} aria-hidden="true" /></Button></div>}</article>) : <div className={cx(styles, "translation-empty")}>{busy ? 'Loading translations…' : 'Your translations will appear here. Send a Vietnamese sentence to get started.'}</div>}{loadingOlder && <p className={cx(styles, "translation-day-empty")}>Loading older translations…</p>}</div>
-      <div className={cx(styles, "translation-composer", historyMode && "is-history")}>{historyMode && <Button className={cx(styles, "translation-new c-button")} type="button" onClick={() => { setHistoryMode(false); setDate("all"); setSearch(""); setSource(""); }}><Plus size={17} aria-hidden="true" /> New Translate</Button>}<form id="translation-form" onSubmit={submit}><label className={cx(styles, "sr-only")} htmlFor="translation-source">Vietnamese message</label><TextArea ref={textareaRef} id="translation-source" name="sourceText" lang="vi" rows="1" maxLength="8000" placeholder="Nhập câu tiếng Việt..." value={source} onChange={(event) => setSource(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }}/><Button className={cx(styles, "translation-send c-button")} type="submit" aria-label="Send message" disabled={!source.trim()}><ArrowUp size={19} aria-hidden="true" /></Button></form></div>
+  const historyCount = <span className={styles.count}>{filteredGroups.reduce((total, item) => total + Number(item.count || 0), 0)} translations</span>;
+  const historyLabel = historyOpen ? 'Close translation history' : 'Open translation history';
+  const HistoryIcon = historyOpen ? PanelRightClose : PanelRightOpen;
+
+  const historyContent = <>
+    <div className={styles.filters}>
+      <div className={styles.dateFilter}>
+        <span>Go to day</span>
+        <Button variant="secondary" fullWidth className={styles.dateTrigger} aria-expanded={calendarOpen} onClick={() => setCalendarOpen((value) => !value)} iconEnd={<ChevronDown size={16} aria-hidden="true" />}>{activeDateLabel}</Button>
+        {calendarOpen && <div className={styles.calendar} role="group" aria-label="Filter history by date">
+          <div className={styles.calendarHeader}>
+            <IconButton label="Previous month" onClick={() => changeMonth(-1)}><ChevronLeft size={16} aria-hidden="true" /></IconButton>
+            <Select aria-label="Month" value={monthNum} onChange={(event) => setMonth(`${yearNum}-${String(event.target.value).padStart(2, '0')}`)}>{Array.from({ length: 12 }, (_, index) => <option key={index + 1} value={index + 1}>{new Date(2020, index, 1).toLocaleDateString('en-US', { month: 'short' })}</option>)}</Select>
+            <Select aria-label="Year" value={yearNum} onChange={(event) => setMonth(`${event.target.value}-${String(monthNum).padStart(2, '0')}`)}>{Array.from({ length: Math.max(5, yearNum - 2018 + 1) }, (_, index) => 2018 + index).map((year) => <option key={year}>{year}</option>)}</Select>
+            <IconButton label="Next month" onClick={() => changeMonth(1)}><ChevronRight size={16} aria-hidden="true" /></IconButton>
+          </div>
+          <div className={styles.weekdays} aria-hidden="true">{['Su', 'Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa'].map((day) => <span key={day}>{day}</span>)}</div>
+          <div className={styles.days}>{calendarCells.map((day, index) => day ? <button key={day} type="button" className={styles.day} aria-pressed={draftDays.includes(day)} onClick={() => setDraftDays((current) => current.includes(day) ? current.filter((value) => value !== day) : [...current, day])}>{Number(day.slice(-2))}</button> : <span key={`blank-${index}`}/>)}</div>
+          <div className={styles.calendarFooter}>
+            <span>{draftDays.length ? `${draftDays.length} selected` : 'All dates'}</span>
+            <Button variant="subtle" size="small" onClick={() => { setSelectedDays([]); setDraftDays([]); }}>All</Button>
+            <Button variant="subtle" size="small" onClick={() => { setDraftDays(selectedDays); setCalendarOpen(false); }}>Cancel</Button>
+            <Button variant="primary" size="small" onClick={() => { setSelectedDays(draftDays); setCalendarOpen(false); }}>Apply filter</Button>
+          </div>
+        </div>}
       </div>
-      <HistorySidebar className={cx(styles, "translation-history-sidebar")} openClassName={styles.isOpen} id="translation-history-panel" label="Translation history by day" open={historyOpen}><div className={cx(styles, "translation-history-panel-heading")}><div><strong>History</strong><span className={cx(styles, "translation-count")}>{filteredGroups.reduce((total, item) => total + Number(item.count || 0), 0)} translations</span></div><Button className={cx(styles, "c-button")} type="button" aria-label="Close history" onClick={() => setHistoryOpen(false)}><X size={18} aria-hidden="true" /></Button></div><div className={cx(styles, "translation-history-filters")}><div className={cx(styles, "translation-date-filter")}><span>Go to day</span><Button className={cx(styles, "translation-calendar-trigger")} type="button" aria-haspopup="dialog" aria-expanded={calendarOpen} onClick={() => setCalendarOpen((value) => !value)}><span>{activeDateLabel}</span><ChevronDown size={16} aria-hidden="true" /></Button>{calendarOpen && <div className={cx(styles, "translation-calendar")} role="dialog" aria-label="Filter history by date"><div className={cx(styles, "translation-calendar-header")}><Button type="button" onClick={() => { setSelectedDays([]); setDraftDays([]); }}>All</Button><Button type="button" onClick={() => changeMonth(-1)} aria-label="Previous month"><ChevronLeft size={16} aria-hidden="true" /></Button><Select aria-label="Month" value={monthNum} onChange={(event) => setMonth(`${yearNum}-${String(event.target.value).padStart(2, '0')}`)}>{Array.from({ length: 12 }, (_, index) => <option key={index + 1} value={index + 1}>{new Date(2020, index, 1).toLocaleDateString('en-US', { month: 'long' })}</option>)}</Select><Select aria-label="Year" value={yearNum} onChange={(event) => setMonth(`${event.target.value}-${String(monthNum).padStart(2, '0')}`)}>{Array.from({ length: Math.max(5, yearNum - 2018 + 1) }, (_, index) => 2018 + index).map((year) => <option key={year}>{year}</option>)}</Select><Button type="button" onClick={() => changeMonth(1)} aria-label="Next month"><ChevronRight size={16} aria-hidden="true" /></Button></div><div className={cx(styles, "translation-calendar-weekdays")} aria-hidden="true">{['Su','Mo','Tu','We','Th','Fr','Sa'].map((day) => <span key={day}>{day}</span>)}</div><div className={cx(styles, "translation-calendar-days")}>{calendarCells.map((day, index) => day ? <Button key={day} type="button" className={cx(styles, `translation-calendar-day${draftDays.includes(day) ? ' is-selected' : ''}`)} onClick={() => setDraftDays((current) => current.includes(day) ? current.filter((value) => value !== day) : [...current, day])}>{Number(day.slice(-2))}</Button> : <span key={`blank-${index}`}/>)}</div><div className={cx(styles, "translation-calendar-footer")}><span className={cx(styles, "translation-calendar-selected-count")}>{draftDays.length ? `${draftDays.length} selected` : 'All dates'}</span><Button type="button" onClick={() => { setDraftDays(selectedDays); setCalendarOpen(false); }}>Cancel</Button><Button type="button" onClick={() => { setSelectedDays(draftDays); setCalendarOpen(false); }}>Apply filter</Button></div></div>}</div><label className={cx(styles, "translation-search-filter")}><span className={cx(styles, "sr-only")}>Search Vietnamese and English messages</span><Input type="search" placeholder="Search history" autoComplete="off" value={search} onChange={(event) => setSearch(event.target.value)}/></label></div><div className={cx(styles, "translation-day-list")} aria-live="polite">{filteredGroups.length ? filteredGroups.map((group) => <Button key={group.day} className={cx(styles, "translation-day-item c-button")} type="button" onClick={() => { setSearch(''); openDay(group.day); }}><span className={cx(styles, "translation-day-heading")}><strong>{asDate(`${group.day} 12:00:00`).toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' })}</strong><small>{group.count} translations</small></span><span className={cx(styles, "translation-day-preview")}><span>{group.latest_source}</span><span>{group.latest_translation}</span></span></Button>) : <p className={cx(styles, "translation-day-empty")}>{groups.length ? 'No chats match your search.' : 'No chats saved yet.'}</p>}</div></HistorySidebar>
+      <SearchInput label="Search Vietnamese and English messages" placeholder="Search history" value={search} onChange={(event) => setSearch(event.target.value)} />
+    </div>
+    <div className={styles.dayList} aria-live="polite">
+      {filteredGroups.length ? filteredGroups.map((group) => <Card key={group.day} className={styles.dayItem} onClick={() => { setSearch(''); openDay(group.day); }}>
+        <span className={styles.dayHeading}><strong>{asDate(`${group.day} 12:00:00`).toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' })}</strong><small>{group.count} translations</small></span>
+        <span className={styles.dayPreview}><span>{group.latest_source}</span><span>{group.latest_translation}</span></span>
+      </Card>) : <EmptyState>{groups.length ? 'No chats match your search.' : 'No chats saved yet.'}</EmptyState>}
+    </div>
+  </>;
+
+  return <Page active={active} id="view-translate" className={styles.page}>
+    <section className={`${styles.shell}${docked && historyOpen ? ` ${styles.withHistory}` : ''}`}>
+      <div className={styles.main}>
+        <div className={styles.topActions}>
+          <Dropdown
+            panelClassName={styles.voicePanel}
+            id="translation-voice-panel"
+            label="US English voice settings"
+            open={voiceOpen}
+            onOpenChange={setVoiceOpen}
+            trigger={<Button variant="secondary" className={styles.floating} aria-label="Choose US English voice" icon={<Volume2 size={19} aria-hidden="true" />}>US</Button>}
+          >
+            <Field label="US English voice">
+              <Select id="translation-voice-select" value={voiceUri} onChange={(event) => { setVoiceUri(event.target.value); if (event.target.value) localStorage.setItem('englishCardsUsVoice', event.target.value); else localStorage.removeItem('englishCardsUsVoice'); }}>
+                <option value="">Auto (US English)</option>
+                {voices.map((voice) => <option key={voice.voiceURI} value={voice.voiceURI}>{voice.name} ({voice.lang}){voice.default ? ' — default' : ''}</option>)}
+              </Select>
+            </Field>
+            <Button variant="primary" onClick={() => speak('This is a sample of the selected US English voice.')}>Preview voice</Button>
+            <p>Voices available on this device</p>
+          </Dropdown>
+          <IconButton variant="iconOutline" className={styles.floating} label={historyLabel} title={historyLabel} aria-controls="translation-history-panel" aria-expanded={historyOpen} onClick={() => setHistoryOpen((value) => !value)}><HistoryIcon size={21} aria-hidden="true" /></IconButton>
+        </div>
+
+        <div className={styles.messages} id="translation-list" aria-live="polite">
+          {visibleItems.length ? visibleItems.map((item) => <article className={`${styles.turn}${item.pending ? ' is-pending' : ''}`} key={item.id}>
+            <div className={styles.userRow}><div className={styles.userBubble}>{item.sourceText}</div></div>
+            <div className={styles.userMeta}><time>{asDate(item.createdAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</time><Button variant="subtle" size="small" onClick={() => copy(item.sourceText, 'Vietnamese message copied.')}>Copy</Button></div>
+            <div className={styles.aiRow}><span className={styles.aiMark} aria-hidden="true"><Sparkles size={14} /></span><span>English translation</span>{item.isMock && <Badge tone="warning">DEMO</Badge>}</div>
+            <div className={styles.aiBubble}>{item.pending ? <span className={styles.typing} role="status" aria-label="Translating"><span /><span /><span /></span> : item.translatedText}</div>
+            {!item.pending && <div className={styles.messageActions}>
+              <IconButton onClick={() => copy(item.translatedText, 'English translation copied.', item.id)} label={copiedItemId === item.id ? 'Translation copied' : 'Copy English translation'} title={copiedItemId === item.id ? 'Copied' : 'Copy English'}>{copiedItemId === item.id ? <Check className={styles.copied} size={20} aria-hidden="true" /> : <Copy size={20} aria-hidden="true" />}</IconButton>
+              <IconButton onClick={() => speak(item.translatedText)} label="Read English aloud" title="Read aloud"><Volume2 size={20} aria-hidden="true" /></IconButton>
+            </div>}
+          </article>) : <div className={styles.empty}><EmptyState>{busy ? 'Loading translations…' : 'Your translations will appear here. Send a Vietnamese sentence to get started.'}</EmptyState></div>}
+          {loadingOlder && <p className={styles.loadingOlder}>Loading older translations…</p>}
+        </div>
+
+        <div className={styles.composer}>
+          {historyMode && <Button variant="primary" className={styles.newTranslate} onClick={() => { setHistoryMode(false); setDate('all'); setSearch(''); setSource(''); }} icon={<Plus size={17} aria-hidden="true" />}>New Translate</Button>}
+          <form id="translation-form" onSubmit={submit}>
+            <label className="sr-only" htmlFor="translation-source">Vietnamese message</label>
+            <TextArea bare ref={textareaRef} className={styles.composerInput} id="translation-source" name="sourceText" lang="vi" rows="1" maxLength="8000" placeholder="Nhập câu tiếng Việt..." value={source} onChange={(event) => setSource(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }}/>
+            <IconButton variant="iconPrimary" type="submit" label="Send message" disabled={!source.trim()}><ArrowUp size={19} aria-hidden="true" /></IconButton>
+          </form>
+        </div>
+      </div>
+
+      {docked
+        ? <HistorySidebar className={styles.historySidebar} openClassName={styles.isOpen} id="translation-history-panel" label="Translation history by day" open={historyOpen}>
+          <div className={styles.historyHeading}><div><strong>History</strong>{historyCount}</div><IconButton label="Close history" onClick={() => setHistoryOpen(false)}><X size={18} aria-hidden="true" /></IconButton></div>
+          {historyContent}
+        </HistorySidebar>
+        : <Sheet id="translation-history-panel" title="History" open={active && historyOpen} onClose={() => setHistoryOpen(false)}>
+          {historyCount}
+          {historyContent}
+        </Sheet>}
     </section>
-  </div>;
+  </Page>;
 }

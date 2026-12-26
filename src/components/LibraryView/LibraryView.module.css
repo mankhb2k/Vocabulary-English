@@ -26,6 +26,7 @@
 .tile {
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 .tileImage,
 .heroImage {
@@ -94,6 +95,7 @@
 .detailCard {
   container-type: inline-size;
   margin-top: var(--space-5);
+  overflow: hidden;
 }
 .hero {
   display: grid;

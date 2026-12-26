@@ -1,6 +1,6 @@
 import styles from './AddView.module.css';
-import { Autocomplete, Button, Checkbox, Input, Select, TextArea } from '../ui/index.js';
-import { cx } from '../../lib/cx.js';
+import { Autocomplete, Button, Card, Checkbox, Field, IconButton, Input, Select, TextArea } from '../ui/index.js';
+import { Page, PageHeader } from '../layout/index.js';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, CircleCheck, Sparkles, Upload, X } from 'lucide-react';
 import { apiJson, definitionLines, exampleList } from '../../lib/vocabulary.js';
@@ -9,7 +9,7 @@ const emptyForm = { word: '', definition: '', pronunciation: '', topic: 'greetin
 const normalize = (value) => String(value || '').trim().toLowerCase().replace(/\s+/g, ' ');
 
 function DefinitionPreview({ text }) {
-  return <>{definitionLines(text).map((line, index) => <span className={cx(styles, "definition-line")} key={index}>{line.label && <strong>{line.label} </strong>}{line.text}</span>)}</>;
+  return <>{definitionLines(text).map((line, index) => <span className="definition-line" key={index}>{line.label && <strong>{line.label} </strong>}{line.text}</span>)}</>;
 }
 
 export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onToast }) {
@@ -113,28 +113,63 @@ export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onT
   const applyDraft = () => setForm((current) => ({ ...current, word: draft.word || '', definition: draft.definition || '', pronunciation: draft.pronunciation || '', topic: draft.topic || 'other', familyRoot: draft.familyRoot || '', isFamilyRoot: Boolean(draft.isFamilyRoot), example: exampleList(draft.examples?.length ? draft.examples : draft.example).map((item, index) => `${index + 1}. ${item}`).join('\n') }));
   const needsRoot = Boolean(draft?.rootSuggestion && !draft.familyRoot && normalize(draft.rootSuggestion) !== normalize(draft.word));
 
-  return <div className={cx(styles, `view${active ? ' is-visible' : ''}`)} id="view-add">
-    <section className={cx(styles, "page-heading")}><p className={cx(styles, "eyebrow")}>YOUR VOCABULARY</p><h1>Add a new vocabulary item</h1><p>Save a word, phrase, its English definition, and a memorable image to make learning personal.</p></section>
-    <section className={cx(styles, "ai-assistant c-surface")} id="ai-assistant"><div className={cx(styles, "ai-assistant-heading")}><div><span className={cx(styles, "section-label")}>AI ASSISTANT</span><h2>Build a vocabulary card</h2><p>Ask your configured AI to prepare a structured English vocabulary draft.</p></div><span className={cx(styles, "ai-spark")} aria-hidden="true"><Sparkles size={17} aria-hidden="true" /></span></div>
-      <form className={cx(styles, "ai-form")} onSubmit={generateDraft}><label className={cx(styles, "form-field")}><span>Word or vocabulary item</span><Input value={aiPrompt} onChange={(event) => setAiPrompt(event.target.value)} type="text" placeholder="For example: sustainable" maxLength="120" required/></label><Button className={cx(styles, "secondary-button c-button")} type="submit" disabled={aiBusy}>Generate draft <ArrowRight size={16} aria-hidden="true" /></Button></form>
-      <p className={cx(styles, "ai-status", aiStatus.type && `is-${aiStatus.type}`)} role="status">{aiStatus.message}</p>
-      {draft && <div className={cx(styles, "ai-draft-preview")}><div className={cx(styles, "ai-draft-heading")}><span className={cx(styles, "section-label")}>AI DRAFT</span><Button className={cx(styles, "secondary-button c-button")} type="button" onClick={applyDraft}>Use this draft</Button></div><h3>{draft.word}</h3><p><DefinitionPreview text={draft.definition}/></p><div className={cx(styles, "ai-draft-meta")}><span>{draft.pronunciation || 'Pronunciation not provided'}</span><span>{draft.topic || 'other'}</span><span>{draft.isFamilyRoot ? `Family root card: ${draft.word}` : draft.familyRoot ? `Family root: ${draft.familyRoot}` : draft.rootSuggestion ? `Root suggestion: ${draft.rootSuggestion}` : 'No confident root suggestion'}</span></div><p className={cx(styles, "ai-draft-example")}>“{draft.example}”</p>
-        {needsRoot && <div className={cx(styles, "ai-family-actions")}><p className={cx(styles, "ai-family-status")}>Root card “{draft.rootSuggestion}” is not in your vocabulary yet.</p><div className={cx(styles, "ai-family-buttons")}><Button className={cx(styles, "secondary-button c-button")} type="button" onClick={generateRoot} disabled={aiBusy}>Generate root card</Button></div></div>}
-        {rootDraft && <div className={cx(styles, "ai-root-draft")}><span className={cx(styles, "section-label")}>ROOT DRAFT</span><h4>{rootDraft.word}</h4><p><DefinitionPreview text={rootDraft.definition}/></p><div className={cx(styles, "ai-root-draft-meta")}><span>{rootDraft.pronunciation}</span><span>{rootDraft.topic}</span></div><p className={cx(styles, "ai-root-draft-example")}>“{rootDraft.example}”</p><Button className={cx(styles, "primary-button c-button")} type="button" onClick={saveRoot} disabled={aiBusy}>Save root word <ArrowRight size={16} aria-hidden="true" /></Button></div>}
-      </div>}
-    </section>
-    <section className={cx(styles, "vocab-form-layout")}><form className={cx(styles, "vocab-form c-surface")} ref={formRef} onSubmit={submit}><div className={cx(styles, "form-heading")}><div><span className={cx(styles, "section-label")}>VOCABULARY DETAILS</span><h2>{editingCard ? 'Edit vocabulary card' : 'Create a new card'}</h2></div><span className={cx(styles, "form-required")}>* required</span></div>
-      <div className={cx(styles, "form-grid")}>
-        <label className={cx(styles, "form-field form-field-wide")}><span>Word or vocabulary item <b>*</b></span><Input name="word" value={form.word} onChange={update('word')} type="text" placeholder="For example: resilient or take a break" required maxLength="120"/><small>Words, phrasal verbs, and useful vocabulary items are welcome.</small></label>
-        <label className={cx(styles, "form-field form-field-wide")}><span>English definition <b>*</b></span><TextArea name="definition" value={form.definition} onChange={update('definition')} rows="3" placeholder="Able to recover quickly from difficulties." required maxLength="500"/></label>
-        <label className={cx(styles, "form-field")}><span>Pronunciation</span><Input name="pronunciation" value={form.pronunciation} onChange={update('pronunciation')} type="text" placeholder="/rɪˈzɪliənt/" maxLength="120"/></label>
-        <label className={cx(styles, "form-field")}><span>Topic</span><Select name="topic" value={form.topic} onChange={update('topic')}><option value="greetings">Conversation</option><option value="work">Work</option><option value="travel">Travel</option><option value="other">Other</option></Select></label>
-        <label className={cx(styles, "form-field form-field-wide")}><span>Word family root</span><Autocomplete name="familyRoot" value={form.familyRoot} onChange={update('familyRoot')} options={rootOptions} placeholder="For example: help" maxLength="120"/><small>Optional. Link this item to an existing root. AI suggestions appear above when available.</small><Checkbox className={cx(styles, 'root-toggle')} name="isFamilyRoot" checked={form.isFamilyRoot} onChange={update('isFamilyRoot')} value="true" label="Use this card as a word family root" /></label>
-        <label className={cx(styles, "form-field form-field-wide")}><span>Example sentences <b>*</b></span><TextArea name="example" value={form.example} onChange={update('example')} rows="5" placeholder="Write at least 3 sentences, one per line." required maxLength="1500"/><small>Write at least three natural sentences, one per line.</small></label>
+  return <Page active={active} id="view-add">
+    <PageHeader eyebrow="YOUR VOCABULARY" title="Add a new vocabulary item" description="Save a word, phrase, its English definition, and a memorable image to make learning personal." />
+
+    <Card as="section" padded className={styles.assistant} id="ai-assistant">
+      <div className={styles.cardHeading}>
+        <div><span className="section-label">AI ASSISTANT</span><h2>Build a vocabulary card</h2><p>Ask your configured AI to prepare a structured English vocabulary draft.</p></div>
+        <span className={styles.spark} aria-hidden="true"><Sparkles size={17} /></span>
       </div>
-      <label className={cx(styles, "image-upload")} htmlFor="vocab-image"><span className={cx(styles, "upload-icon")}><Upload size={18} aria-hidden="true" /></span><span><strong>Choose an image <b>(optional)</b></strong><small>PNG, JPG or WEBP · max 5MB · Falls back to placeholder-1.png</small></span><input ref={fileRef} id="vocab-image" name="image" type="file" accept="image/png,image/jpeg,image/webp" onChange={(event) => setFile(event.target.files?.[0] || null)}/></label>
-      {file && <div className={cx(styles, "image-preview")}><img src={imageUrl} alt="Selected image preview"/><span title={file.name}>{file.name} · {(file.size / 1024 / 1024).toFixed(2)}MB</span><Button type="button" aria-label="Remove selected image" onClick={() => { setFile(null); if (fileRef.current) fileRef.current.value = ''; }}><X size={16} aria-hidden="true" /></Button></div>}
-      <div className={cx(styles, "form-actions")}><span className={cx(styles, "form-status", formStatus.type && `is-${formStatus.type}`)} role="status">{formStatus.type === "success" && <CircleCheck size={16} aria-hidden="true" />}{formStatus.message}</span><Button className={cx(styles, "primary-button c-button")} type="submit" disabled={saving}>{saving ? 'Saving…' : editingCard ? 'Update vocabulary' : 'Save vocabulary'} <ArrowRight size={16} aria-hidden="true" /></Button></div>
-    </form></section>
-  </div>;
+      <form className={styles.aiForm} onSubmit={generateDraft}>
+        <Field label="Word or vocabulary item"><Input value={aiPrompt} onChange={(event) => setAiPrompt(event.target.value)} type="text" placeholder="For example: sustainable" maxLength="120" required/></Field>
+        <Button variant="secondary" type="submit" loading={aiBusy} iconEnd={<ArrowRight size={16} aria-hidden="true" />}>Generate draft</Button>
+      </form>
+      <p className={styles.aiStatus} data-tone={aiStatus.type || undefined} role="status">{aiStatus.message}</p>
+      {draft && <div className={styles.draft}>
+        <div className={styles.draftHeading}><span className="section-label">AI DRAFT</span><Button variant="secondary" size="small" onClick={applyDraft}>Use this draft</Button></div>
+        <h3>{draft.word}</h3>
+        <p><DefinitionPreview text={draft.definition}/></p>
+        <div className={styles.meta}><span>{draft.pronunciation || 'Pronunciation not provided'}</span><span>{draft.topic || 'other'}</span><span>{draft.isFamilyRoot ? `Family root card: ${draft.word}` : draft.familyRoot ? `Family root: ${draft.familyRoot}` : draft.rootSuggestion ? `Root suggestion: ${draft.rootSuggestion}` : 'No confident root suggestion'}</span></div>
+        <p className={styles.draftExample}>“{draft.example}”</p>
+        {needsRoot && <div className={styles.familyActions}><p>Root card “{draft.rootSuggestion}” is not in your vocabulary yet.</p><Button variant="secondary" onClick={generateRoot} disabled={aiBusy}>Generate root card</Button></div>}
+        {rootDraft && <div className={styles.rootDraft}>
+          <span className="section-label">ROOT DRAFT</span>
+          <h4>{rootDraft.word}</h4>
+          <p><DefinitionPreview text={rootDraft.definition}/></p>
+          <div className={styles.meta}><span>{rootDraft.pronunciation}</span><span>{rootDraft.topic}</span></div>
+          <p className={styles.draftExample}>“{rootDraft.example}”</p>
+          <Button variant="primary" onClick={saveRoot} disabled={aiBusy} iconEnd={<ArrowRight size={16} aria-hidden="true" />}>Save root word</Button>
+        </div>}
+      </div>}
+    </Card>
+
+    <Card as="form" padded className={styles.form} ref={formRef} onSubmit={submit}>
+      <div className={styles.cardHeading}>
+        <div><span className="section-label">VOCABULARY DETAILS</span><h2>{editingCard ? 'Edit vocabulary card' : 'Create a new card'}</h2></div>
+        <span className={styles.requiredNote}>* required</span>
+      </div>
+      <div className={styles.formGrid}>
+        <Field className={styles.wide} label="Word or vocabulary item" required hint="Words, phrasal verbs, and useful vocabulary items are welcome."><Input name="word" value={form.word} onChange={update('word')} type="text" placeholder="For example: resilient or take a break" required maxLength="120"/></Field>
+        <Field className={styles.wide} label="English definition" required><TextArea name="definition" value={form.definition} onChange={update('definition')} rows="3" placeholder="Able to recover quickly from difficulties." required maxLength="500"/></Field>
+        <Field label="Pronunciation"><Input name="pronunciation" value={form.pronunciation} onChange={update('pronunciation')} type="text" placeholder="/rɪˈzɪliənt/" maxLength="120"/></Field>
+        <Field label="Topic"><Select name="topic" value={form.topic} onChange={update('topic')}><option value="greetings">Conversation</option><option value="work">Work</option><option value="travel">Travel</option><option value="other">Other</option></Select></Field>
+        <div className={`${styles.wide} ${styles.rootGroup}`}>
+          <Field label="Word family root" hint="Optional. Link this item to an existing root. AI suggestions appear above when available."><Autocomplete name="familyRoot" value={form.familyRoot} onChange={update('familyRoot')} options={rootOptions} placeholder="For example: help" maxLength="120"/></Field>
+          <Checkbox name="isFamilyRoot" checked={form.isFamilyRoot} onChange={update('isFamilyRoot')} value="true" label="Use this card as a word family root" />
+        </div>
+        <Field className={styles.wide} label="Example sentences" required hint="Write at least three natural sentences, one per line."><TextArea name="example" value={form.example} onChange={update('example')} rows="5" placeholder="Write at least 3 sentences, one per line." required maxLength="1500"/></Field>
+      </div>
+      <label className={styles.upload} htmlFor="vocab-image">
+        <span className={styles.uploadIcon}><Upload size={18} aria-hidden="true" /></span>
+        <span><strong>Choose an image <b>(optional)</b></strong><small>PNG, JPG or WEBP · max 5MB · Falls back to placeholder-1.png</small></span>
+        <input className="sr-only" ref={fileRef} id="vocab-image" name="image" type="file" accept="image/png,image/jpeg,image/webp" onChange={(event) => setFile(event.target.files?.[0] || null)}/>
+      </label>
+      {file && <div className={styles.preview}><img src={imageUrl} alt="Selected image preview"/><span title={file.name}>{file.name} · {(file.size / 1024 / 1024).toFixed(2)}MB</span><IconButton label="Remove selected image" onClick={() => { setFile(null); if (fileRef.current) fileRef.current.value = ''; }}><X size={16} aria-hidden="true" /></IconButton></div>}
+      <div className={styles.actions}>
+        <span className={styles.formStatus} data-tone={formStatus.type || undefined} role="status">{formStatus.type === 'success' && <CircleCheck size={16} aria-hidden="true" />}{formStatus.message}</span>
+        <Button variant="primary" type="submit" loading={saving} iconEnd={<ArrowRight size={16} aria-hidden="true" />}>{saving ? 'Saving…' : editingCard ? 'Update vocabulary' : 'Save vocabulary'}</Button>
+      </div>
+    </Card>
+  </Page>;
 }

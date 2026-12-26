@@ -218,13 +218,20 @@
 }
 .textarea {
   min-height: 96px;
+  overflow-wrap: anywhere;
   resize: vertical;
+}
+.input.bare {
+  border: 0;
+  background: transparent;
+  outline: 0;
 }
 .checkbox {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   width: fit-content;
+  min-height: var(--control-height-sm);
   color: var(--ink);
   font-size: var(--font-size-md);
   cursor: pointer;
@@ -364,4 +371,84 @@
   .selectSheet .selectOption {
     font-size: var(--font-size-lg);
   }
+}
+.fieldRequired {
+  color: var(--color-accent);
+}
+.iconPrimary {
+  border-radius: 50%;
+  color: var(--color-text-inverse);
+  background: var(--color-primary);
+}
+.icon.iconPrimary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+.icon.iconPrimary:disabled {
+  opacity: 0.4;
+}
+.subtle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-height);
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  background: transparent;
+  font-size: var(--font-size-sm);
+}
+.subtle:hover:not(:disabled) {
+  color: var(--color-primary);
+  background: var(--color-surface-variant);
+}
+/* A large multi-line choice, and a single answer row that can show its result. */
+.tile,
+.option {
+  display: flex;
+  min-width: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  color: var(--ink);
+  background: var(--white);
+  font-size: var(--font-size-md);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.tile {
+  flex-direction: column;
+  gap: 8px;
+}
+.option {
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 50px;
+}
+.tile:hover:not(:disabled),
+.option:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  background: var(--color-page);
+}
+.tile:disabled {
+  opacity: 0.55;
+}
+.option:disabled {
+  cursor: default;
+}
+.option[data-state='selected'] {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: var(--color-primary-pale);
+}
+.option[data-state='correct'] {
+  border-color: var(--color-success);
+  color: var(--color-success);
+  background: var(--color-success-soft);
+}
+.option[data-state='wrong'] {
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+  background: var(--white);
 }
