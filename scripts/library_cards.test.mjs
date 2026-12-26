@@ -28,6 +28,15 @@ test('structured content reaches the app unchanged', () => {
   });
 });
 
+test('every image reaches the app, cover first', () => {
+  source.forEach((expected) => {
+    const actual = card(expected.word);
+    const urls = expected.images.map((key) => `/api/vocabulary-image?key=${encodeURIComponent(key)}`);
+    assert.deepEqual(actual.imageUrls, urls);
+    assert.equal(actual.imageUrl, urls[0]);
+  });
+});
+
 test('search finds a card by a word form or a derived word', () => {
   assert.ok(found('appeared').includes('appear'));
   assert.ok(found('capability').includes('capable'));
@@ -45,4 +54,5 @@ test('a card saved from Add word still shows its definition and examples', async
   assert.deepEqual(plain.partsOfSpeech, ['Adjective']);
   assert.deepEqual(plain.examples, ['A.', 'B.']);
   assert.equal(plain.notes, '');
+  assert.deepEqual(plain.imageUrls, ['/api/vocabulary-image?key=x']);
 });

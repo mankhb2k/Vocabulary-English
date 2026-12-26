@@ -10,7 +10,7 @@
 | `word` | Từ gốc, viết thường (trừ tên riêng). |
 | `pronunciation` | IPA giọng Mỹ, đặt giữa hai dấu `/`. |
 | `topic` | `greetings`, `work`, `travel` hoặc `other`. |
-| `image` | Khóa ảnh trên R2. Mỗi thẻ một ảnh. |
+| `images` | 1 đến 5 khóa ảnh trên R2. Ảnh đầu tiên là ảnh bìa. |
 | `senses` | Các nghĩa: `pos`, `definition`, `examples`. |
 | `forms` | Dạng biến đổi ngữ pháp, chia nhóm theo loại từ (xem bên dưới). Chỉ liệt kê. |
 | `related` | Từ phái sinh: `word`, `pos`, `definition`, `example`. |
@@ -18,6 +18,19 @@
 | `seeAlso` | Các thẻ khác dễ nhầm hoặc liên quan. |
 
 `pos` chỉ nhận: `noun`, `verb`, `adjective`, `adverb`, `preposition`, `conjunction`, `pronoun`, `interjection`, `determiner`.
+
+## Ảnh
+
+- Mỗi từ là một thư mục trên R2: `vocabulary/<từ>/`, ví dụ `vocabulary/empty/`. Cụm từ thì thay dấu cách bằng gạch nối.
+- Mỗi thẻ có tối đa 5 ảnh. Thêm ảnh khi một ảnh không diễn tả hết các nghĩa.
+- Tên file là mã tính từ nội dung ảnh. Không ghi đè một khóa bằng ảnh khác, vì trình duyệt cache ảnh 1 năm.
+- Thêm ảnh bằng script (tải lên R2 và ghi vào `cards.json`), rồi đồng bộ như bình thường:
+
+  ```sh
+  node scripts/add_images.mjs empty anh-1.webp anh-2.webp
+  ```
+
+- Muốn đổi ảnh bìa hoặc bỏ ảnh thì sửa mảng `images` trong `cards.json`.
 
 ## Dạng biến đổi
 
@@ -69,6 +82,6 @@ Phân từ dùng như tính từ (`proposed`) nằm ở `forms`, trừ khi nghĩ
    npx wrangler d1 execute english-cards-db --remote --file backups/sync.sql
    ```
 
-   Script chỉ thêm và cập nhật thẻ, không xóa. Không dùng `wrangler d1 migrations apply`: database mới ghi nhận `0001`–`0013` và `0020`, còn `0014`–`0019` đã được chạy tay.
+   Script chỉ thêm và cập nhật thẻ, không xóa. Không dùng `wrangler d1 migrations apply`: `0014`–`0019` đã được chạy tay mà không được ghi nhận, nên lệnh này sẽ chạy lại chúng.
 
 Validator bắt được lỗi cấu trúc: trùng từ, nghĩa thiếu ví dụ, ví dụ không chứa từ, thiếu ảnh. Nó **không** bắt được lỗi ngữ pháp hay định nghĩa sai, nên vẫn phải đọc duyệt.

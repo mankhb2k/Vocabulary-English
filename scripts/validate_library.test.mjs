@@ -8,7 +8,7 @@ const card = (overrides = {}) => ({
   word: 'empty',
   pronunciation: '/ˈempti/',
   topic: 'other',
-  image: 'vocabulary/a.webp',
+  images: ['vocabulary/empty/a.webp'],
   senses: [{ pos: 'adjective', definition: 'having nothing inside.', examples: ['The box is empty.', 'An empty room.', 'The street was empty.'] }],
   forms: { adjective: ['emptier'] },
   related: [{ word: 'emptiness', pos: 'noun', definition: 'the state of being empty.', example: 'The emptiness felt strange.' }],
@@ -50,13 +50,20 @@ test('a definition cannot start with a part-of-speech label', () => {
 });
 
 test('a word with its own card cannot also be a related word', () => {
-  const emptiness = card({ id: 'id-2', word: 'emptiness', related: [], forms: {}, senses: [{ pos: 'noun', definition: 'the state of being empty.', examples: ['emptiness one', 'emptiness two', 'emptiness three'] }] });
+  const emptiness = card({ id: 'id-2', word: 'emptiness', images: ['vocabulary/emptiness/a.webp'], related: [], forms: {}, senses: [{ pos: 'noun', definition: 'the state of being empty.', examples: ['emptiness one', 'emptiness two', 'emptiness three'] }] });
   hasError([card(), emptiness], 'đã có thẻ riêng');
 });
 
 test('an image and a slashed pronunciation are required', () => {
-  hasError([card({ image: '' })], 'thiếu ảnh');
+  hasError([card({ images: [] })], 'thiếu ảnh');
   hasError([card({ pronunciation: 'EM-pee' })], 'phiên âm');
+});
+
+test('a card holds at most five images, all in the folder of its word', () => {
+  const images = [1, 2, 3, 4, 5].map((number) => `vocabulary/empty/${number}.webp`);
+  assert.deepEqual(validateLibrary([card({ images })]), []);
+  hasError([card({ images: [...images, 'vocabulary/empty/6.webp'] })], 'tối đa 5 ảnh');
+  hasError([card({ images: ['vocabulary/bridge/a.webp'] })], 'ảnh phải nằm trong');
 });
 
 test('the real library file passes', () => {

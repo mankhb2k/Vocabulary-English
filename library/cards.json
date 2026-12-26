@@ -4,7 +4,9 @@
     "word": "appear",
     "pronunciation": "/əˈpɪr/",
     "topic": "travel",
-    "image": "vocabulary/00be063d-2a71-4a5a-89ba-8a307cfe2fe2.webp",
+    "images": [
+      "vocabulary/appear/fdd855733408.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -52,7 +54,9 @@
     "word": "bridge",
     "pronunciation": "/brɪdʒ/",
     "topic": "other",
-    "image": "vocabulary/be774308-75a0-42d1-99dc-87e32f04bff3-a2600d37-6041-49f6-8604-910e991daf13.webp",
+    "images": [
+      "vocabulary/bridge/b05203543cf9.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -97,7 +101,9 @@
     "word": "capable",
     "pronunciation": "/ˈkeɪpəbəl/",
     "topic": "work",
-    "image": "vocabulary/23ebf8d1-c6b5-46bd-aefb-41d25c817a6e-ac062e2c-47a9-4f94-a0b0-72e5538ebfae.webp",
+    "images": [
+      "vocabulary/capable/98894ddd776d.webp"
+    ],
     "senses": [
       {
         "pos": "adjective",
@@ -126,7 +132,9 @@
     "word": "empty",
     "pronunciation": "/ˈempti/",
     "topic": "other",
-    "image": "vocabulary/173631fe-f14a-48a0-b4c2-4475282d633e.webp",
+    "images": [
+      "vocabulary/empty/367586846a04.webp"
+    ],
     "senses": [
       {
         "pos": "adjective",
@@ -181,7 +189,9 @@
     "word": "incumbent",
     "pronunciation": "/ɪnˈkʌmbənt/",
     "topic": "greetings",
-    "image": "vocabulary/3a4dba12-f90c-4b73-81a5-b01af9464e26.webp",
+    "images": [
+      "vocabulary/incumbent/a9d1202ad48c.webp"
+    ],
     "senses": [
       {
         "pos": "adjective",
@@ -227,7 +237,9 @@
     "word": "manifest",
     "pronunciation": "/ˈmænəfest/",
     "topic": "other",
-    "image": "vocabulary/9bad2977-9e1d-4b34-87af-4b74dac0860a.webp",
+    "images": [
+      "vocabulary/manifest/47b70ee1aa12.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -278,7 +290,9 @@
     "word": "manual",
     "pronunciation": "/ˈmænjuəl/",
     "topic": "work",
-    "image": "vocabulary/3a9c8fb2-e90b-4d61-b914-5320f7311caf-6587c4bd-e53f-4e71-b5ff-c0bd68e32174.webp",
+    "images": [
+      "vocabulary/manual/4fe661974d7d.webp"
+    ],
     "senses": [
       {
         "pos": "adjective",
@@ -317,7 +331,9 @@
     "word": "medicine",
     "pronunciation": "/ˈmedəsən/",
     "topic": "other",
-    "image": "vocabulary/1ad34c7a-0b46-4d3b-bb9a-feaa67c92298.webp",
+    "images": [
+      "vocabulary/medicine/1c42eddd0194.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -363,7 +379,9 @@
     "word": "propose",
     "pronunciation": "/prəˈpoʊz/",
     "topic": "work",
-    "image": "vocabulary/6db3fe34-4e54-4cac-8da2-70cd8804291f.webp",
+    "images": [
+      "vocabulary/propose/7e4cebd506c9.webp"
+    ],
     "senses": [
       {
         "pos": "verb",
@@ -404,7 +422,9 @@
     "word": "sentence",
     "pronunciation": "/ˈsentəns/",
     "topic": "work",
-    "image": "vocabulary/96c0e238-c5d9-4545-a87e-4d2edebfdcfe-25cb32cd-7d5e-4f2d-9c87-a1ac91fd0444.webp",
+    "images": [
+      "vocabulary/sentence/150c725f4edc.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -448,7 +468,9 @@
     "word": "since",
     "pronunciation": "/sɪns/",
     "topic": "greetings",
-    "image": "vocabulary/7f4d08bc-117d-4f4c-8893-5a3f4badbc00.webp",
+    "images": [
+      "vocabulary/since/30423974c4d4.webp"
+    ],
     "senses": [
       {
         "pos": "preposition",
@@ -490,7 +512,9 @@
     "word": "straight",
     "pronunciation": "/streɪt/",
     "topic": "travel",
-    "image": "vocabulary/13120b13-d8f5-4465-9eac-ee02dd227710.webp",
+    "images": [
+      "vocabulary/straight/75e2149450f6.webp"
+    ],
     "senses": [
       {
         "pos": "adjective",
@@ -553,7 +577,9 @@
     "word": "value",
     "pronunciation": "/ˈvæljuː/",
     "topic": "other",
-    "image": "vocabulary/aae42143-bf33-4b03-b2dc-76a6278e03ef.webp",
+    "images": [
+      "vocabulary/value/25d6a780a700.webp"
+    ],
     "senses": [
       {
         "pos": "noun",
@@ -610,7 +636,9 @@
     "word": "yet",
     "pronunciation": "/jet/",
     "topic": "greetings",
-    "image": "vocabulary/9045e031-9596-4b3b-83ed-2d18bd833056.webp",
+    "images": [
+      "vocabulary/yet/57e7fcb8c9ae.webp"
+    ],
     "senses": [
       {
         "pos": "adverb",

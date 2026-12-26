@@ -24,8 +24,23 @@ function PlainContent({ card }) {
   </>;
 }
 
+// The first image is the cover; the thumbnails switch between up to five illustrations.
+function Gallery({ images, word }) {
+  const [index, setIndex] = useState(0);
+  const [failed, setFailed] = useState([]);
+  const source = (position) => failed.includes(position) ? '/placeholder-1.png' : images[position];
+  const fail = (position) => setFailed((current) => current.includes(position) ? current : [...current, position]);
+  return <div className={styles.gallery}>
+    <img className={styles.heroImage} src={source(index)} onError={() => fail(index)} alt={`Illustration ${index + 1} of ${images.length} for ${word}`}/>
+    {images.length > 1 && <div className={styles.thumbs}>
+      {images.map((url, position) => <Button key={url} className={styles.thumb} aria-pressed={position === index} aria-label={`Show illustration ${position + 1}`} onClick={() => setIndex(position)}>
+        <img src={source(position)} onError={() => fail(position)} alt="" loading="lazy"/>
+      </Button>)}
+    </div>}
+  </div>;
+}
+
 export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onToggleFavorite }) {
-  const [image, setImage] = useState(card.imageUrl || PLACEHOLDER_IMAGE);
   const forms = Object.keys(formLabels).filter((pos) => card.forms[pos]).map((pos) => [pos, card.forms[pos]]);
   const seeAlso = card.seeAlso.map((word) => cards.find((item) => item.english.toLowerCase() === word.toLowerCase())).filter(Boolean);
 
@@ -33,7 +48,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
     <Button variant="ghost" size="small" icon={<ArrowLeft size={16} aria-hidden="true" />} onClick={onBack}>Back</Button>
     <Card as="article" className={styles.detailCard}>
       <div className={styles.hero}>
-        <img className={styles.heroImage} src={image} onError={() => setImage('/placeholder-1.png')} alt={`Illustration for ${card.english}`}/>
+        <Gallery images={card.imageUrls.length ? card.imageUrls : [PLACEHOLDER_IMAGE]} word={card.english}/>
         <div className={styles.heading}>
           <div className={styles.headingTop}>
             <span className={styles.badges}>{card.partsOfSpeech.map((name) => <Badge key={name}>{name}</Badge>)}</span>

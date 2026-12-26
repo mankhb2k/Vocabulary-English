@@ -6,11 +6,15 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 export const PARTS_OF_SPEECH = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'interjection', 'determiner'];
 const TOPICS = ['greetings', 'work', 'travel', 'other'];
 export const FORM_GROUPS = { verb: 'Động từ', noun: 'Danh từ số nhiều', adjective: 'So sánh (tính từ)', adverb: 'So sánh (trạng từ)' };
+export const MAX_IMAGES = 5;
 const POS_LABEL = new RegExp(`^\\s*\\(?(${PARTS_OF_SPEECH.join('|')})\\)?\\s*:`, 'i');
 
 const text = (value) => (typeof value === 'string' ? value.trim() : '');
 const list = (value) => (Array.isArray(value) ? value : []);
 const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+// Mỗi từ là một thư mục trên R2: vocabulary/<slug>/...
+export const slug = (word) => word.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
 function containsAny(sentence, words) {
   return words.some((word) => word && new RegExp(`(?<![a-z])${escape(word)}(?![a-z])`, 'i').test(sentence));
@@ -47,7 +51,13 @@ export function validateLibrary(cards) {
 
     if (!/^\/[^/]+\/$/.test(text(card.pronunciation))) fail('phiên âm phải có dạng /.../');
     if (!TOPICS.includes(card.topic)) fail(`topic không hợp lệ: ${card.topic}`);
-    if (!text(card.image)) fail('thiếu ảnh');
+    const images = list(card.images).map(text);
+    if (!images.length) fail('thiếu ảnh');
+    if (images.length > MAX_IMAGES) fail(`tối đa ${MAX_IMAGES} ảnh, đang có ${images.length}`);
+    if (new Set(images).size !== images.length) fail('ảnh bị lặp');
+    const folder = `vocabulary/${slug(word)}/`;
+    images.filter((key) => !(key.startsWith(folder) && /^[a-z0-9-]+\.(webp|jpg|png)$/.test(key.slice(folder.length))))
+      .forEach((key) => fail(`ảnh phải nằm trong ${folder}: ${key}`));
 
     const senses = list(card.senses);
 
@@ -102,7 +112,7 @@ export function validateLibrary(cards) {
 
 export function renderReview(cards, imageBase) {
   const sections = cards.map((card) => {
-    const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', `![${card.word}](${imageBase}${encodeURIComponent(card.image)})`, ''];
+    const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', card.images.map((key) => `![${card.word}](${imageBase}${encodeURIComponent(key)})`).join('\n'), ''];
     card.senses.forEach((sense, index) => {
       lines.push(`${index + 1}. _${sense.pos}_: ${sense.definition}`);
       sense.examples.forEach((example) => lines.push(`   - ${example}`));

@@ -18,6 +18,7 @@ export function cardFromDatabase(item) {
     seeAlso: item.seeAlso || [],
     partsOfSpeech: senses.length ? sensePartsOfSpeech(senses) : partsOfSpeech(item.definition),
     imageUrl: item.imageUrl,
+    imageUrls: item.imageUrls || (item.imageUrl ? [item.imageUrl] : []),
   };
 }
 
