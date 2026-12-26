@@ -11,6 +11,10 @@ export function cardFromDatabase(item) {
     notes: senses.length ? item.note || '' : item.notes || '',
     topic: item.topic || 'other',
     pronunciation: item.pronunciation || '',
+    meaning: item.meaning || '',
+    group: item.group || '',
+    synonyms: item.synonyms || [],
+    antonyms: item.antonyms || [],
     examples: exampleList(item.examples || item.example),
     senses,
     forms: item.forms || {},
@@ -52,7 +56,7 @@ export function verbRows(forms, parts) {
 export function matchesQuery(card, query) {
   const needle = query.trim().toLowerCase();
   if (!needle) return true;
-  return [card.english, card.definition, ...otherWords(card), ...(card.captions || [])].some((value) => value.toLowerCase().includes(needle));
+  return [card.english, card.definition, card.meaning || '', ...otherWords(card), ...(card.captions || [])].some((value) => value.toLowerCase().includes(needle));
 }
 
 // The card that already covers a word: by its headword, a word form or a derived word.

@@ -32,7 +32,7 @@ Required fields are `word`, `definition`, and at least three non-empty `examples
 
 ## Content rules
 
-- Use English only. Do not add Vietnamese translations or Vietnamese explanations.
+- Write definitions and examples in English only, without Vietnamese translations of the examples. Vietnamese belongs in two places: the short `meaning` of the card and its usage note. See `library/README.md` for the current card fields.
 - `word` can be a single word, phrasal verb, collocation, or useful vocabulary phrase. Do not create a full sentence as the card title.
 - Write a clear English learner-friendly definition, not a translation.
 - If the item has more than one common part of speech, explain each form separately in the definition with clear labels such as `Verb:`, `Noun:`, `Adjective:`, or `Adverb:`. Do not merge different forms into one vague definition.

@@ -187,6 +187,15 @@
   letter-spacing: -1.8px;
   line-height: 1.08;
 }
+.meaning {
+  margin: 0 0 var(--space-5);
+  font-size: var(--font-size-lg);
+}
+.tile p.tileMeaning {
+  margin-bottom: var(--space-3);
+  color: var(--ink);
+  font-weight: var(--font-weight-bold);
+}
 .pronunciation {
   display: flex;
   align-items: center;

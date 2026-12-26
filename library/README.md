@@ -9,6 +9,9 @@
 | `id` | Mã cố định của thẻ. Giữ nguyên khi sửa thẻ. |
 | `word` | Từ gốc, viết thường (trừ tên riêng). |
 | `pronunciation` | IPA giọng Mỹ, đặt giữa hai dấu `/`. |
+| `meaning` | Nghĩa tiếng Việt ngắn, bắt buộc. Nhiều nghĩa thì ngăn bằng `;`. |
+| `group` | Nhóm để chọn phạm vi luyện tập, lấy trong `GROUPS` của `scripts/validate_library.mjs`. |
+| `synonyms`, `antonyms` | Từ đồng nghĩa và trái nghĩa. Chỉ ghi khi cặp rõ ràng, không thì để `[]`. |
 | `topic` | `daily`, `greetings` (hiện là Conversation), `work`, `travel` hoặc `other`. |
 | `images` | Tối đa 5 khóa ảnh trên R2. Ảnh đầu tiên là ảnh bìa. Chưa có ảnh thì để `[]`, web hiện ảnh tạm. |
 | `captions` | Câu mô tả cho từng ảnh, gắn theo khóa ảnh: `{ "<khóa ảnh>": "waiting for the bus" }`. Web vẽ chữ lên ảnh. |
@@ -90,6 +93,7 @@ Phân từ dùng như tính từ (`proposed`) nằm ở `forms`, trừ khi nghĩ
 - Mỗi thẻ có ít nhất 3 ví dụ.
 - Danh sách động từ cần làm nằm ở `library/verbs.tsv`. Cột khung câu ví dụ trong sheet gốc không dùng, vì ghép máy ra câu sai.
 - Mỗi ví dụ phải chứa từ gốc hoặc một dạng trong `forms`. Ví dụ của từ phái sinh phải chứa từ phái sinh đó.
+- Tiếng Việt chỉ nằm ở `meaning` và `note`. Ví dụ để tiếng Anh, không kèm bản dịch, để học theo ngữ cảnh.
 - `definition` viết bằng tiếng Anh đơn giản, không mở đầu bằng "Noun:" hay "Verb:".
 - Ví dụ là câu tiếng Anh tự nhiên, không mở đầu bằng nhãn loại từ.
 

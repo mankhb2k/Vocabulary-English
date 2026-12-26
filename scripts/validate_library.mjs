@@ -7,6 +7,11 @@ export const PARTS_OF_SPEECH = ['noun', 'verb', 'adjective', 'adverb', 'preposit
 const TOPICS = ['daily', 'greetings', 'work', 'travel', 'other'];
 export const FORM_GROUPS = { verb: 'Động từ', noun: 'Danh từ số nhiều', adjective: 'So sánh (tính từ)', adverb: 'So sánh (trạng từ)' };
 export const MAX_IMAGES = 5;
+// Nhóm để chọn phạm vi luyện tập.
+export const GROUPS = [
+  'Core verbs', 'Everyday verbs', 'Work and IT', 'Travel', 'Communication', 'Phrasal verbs', 'Thinking', 'Feelings and personality',
+  'Describing things', 'Life, work and study', 'Time and degree', 'Linking words', 'Prepositions', 'Quantifiers and pronouns', 'Modal verbs', 'Conversation',
+];
 const POS_LABEL = new RegExp(`^\\s*\\(?(${PARTS_OF_SPEECH.join('|')})\\)?\\s*:`, 'i');
 
 const text = (value) => (typeof value === 'string' ? value.trim() : '');
@@ -57,6 +62,15 @@ export function validateLibrary(cards) {
 
     if (!/^\/[^/]+\/$/.test(text(card.pronunciation))) fail('phiên âm phải có dạng /.../');
     if (!TOPICS.includes(card.topic)) fail(`topic không hợp lệ: ${card.topic}`);
+    if (!text(card.meaning)) fail('thiếu meaning (nghĩa tiếng Việt ngắn)');
+    if (!GROUPS.includes(card.group)) fail(`group không hợp lệ: ${card.group}`);
+    const synonyms = list(card.synonyms).map((value) => text(value).toLowerCase());
+    const antonyms = list(card.antonyms).map((value) => text(value).toLowerCase());
+    [['synonyms', synonyms], ['antonyms', antonyms]].forEach(([key, values]) => {
+      if (values.some((value) => !value || value === word.toLowerCase())) fail(`${key}: có mục rỗng hoặc trùng chính từ đó`);
+      if (new Set(values).size !== values.length) fail(`${key}: bị lặp`);
+    });
+    synonyms.filter((value) => antonyms.includes(value)).forEach((value) => fail(`"${value}" vừa đồng nghĩa vừa trái nghĩa`));
     const images = list(card.images).map(text);
     if (images.length > MAX_IMAGES) fail(`tối đa ${MAX_IMAGES} ảnh, đang có ${images.length}`);
     if (new Set(images).size !== images.length) fail('ảnh bị lặp');
@@ -146,7 +160,9 @@ export function validateLibrary(cards) {
 export function renderReview(cards, imageBase) {
   const sections = cards.map((card) => {
     const images = card.images.map((key) => `![${card.word}](${imageBase}${encodeURIComponent(key)})${card.captions?.[key] ? `\n_${card.captions[key]}_` : ''}`).join('\n') || '_Chưa có ảnh._';
-    const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', images, ''];
+    const lines = [`## ${card.word}  ${card.pronunciation}`, '', card.meaning, '', `Chủ đề: ${card.topic}. Nhóm: ${card.group}`, '', images, ''];
+    if (card.synonyms?.length) lines.push(`Đồng nghĩa: ${card.synonyms.join(', ')}`, '');
+    if (card.antonyms?.length) lines.push(`Trái nghĩa: ${card.antonyms.join(', ')}`, '');
     card.senses.forEach((sense, index) => {
       lines.push(`${index + 1}. _${sense.pos}_: ${sense.definition}`);
       sense.examples.forEach((example) => lines.push(`   - ${example}`));

@@ -3,7 +3,9 @@
     "id": "00be063d-2a71-4a5a-89ba-8a307cfe2fe2",
     "word": "appear",
     "pronunciation": "/əˈpɪr/",
+    "meaning": "xuất hiện; có vẻ",
     "topic": "travel",
+    "group": "Everyday verbs",
     "images": [
       "vocabulary/appear/fdd855733408.webp",
       "vocabulary/appear/c61596758ef1.webp"
@@ -52,13 +54,22 @@
       }
     ],
     "note": "appear to + V — có vẻ, dường như làm gì\nit appears that … — có vẻ như là\nappear + tính từ — trông có vẻ (appear calm)\nappear in a film — xuất hiện trong phim\nappear on TV — lên truyền hình\nappear in court — ra hầu tòa",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "seem",
+      "show up"
+    ],
+    "antonyms": [
+      "disappear"
+    ]
   },
   {
     "id": "be774308-75a0-42d1-99dc-87e32f04bff3",
     "word": "bridge",
     "pronunciation": "/brɪdʒ/",
+    "meaning": "cây cầu; thu hẹp khoảng cách",
     "topic": "other",
+    "group": "Life, work and study",
     "images": [
       "vocabulary/bridge/b05203543cf9.webp",
       "vocabulary/bridge/88cde73cce41.webp",
@@ -105,13 +116,17 @@
     },
     "related": [],
     "note": "bridge the gap between A and B — thu hẹp khoảng cách giữa A và B\na bridge over / across a river — cây cầu bắc qua sông\na bridge between A and B — cầu nối giữa A và B\nbuild a bridge — xây cầu\ncross a bridge — đi qua cầu",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "23ebf8d1-c6b5-46bd-aefb-41d25c817a6e",
     "word": "capable",
     "pronunciation": "/ˈkeɪpəbəl/",
+    "meaning": "có khả năng, có năng lực",
     "topic": "work",
+    "group": "Describing things",
     "images": [
       "vocabulary/capable/98894ddd776d.webp"
     ],
@@ -136,13 +151,22 @@
       }
     ],
     "note": "capable of + V-ing — có khả năng làm gì (không dùng \"capable to\")\nperfectly capable — hoàn toàn đủ khả năng\nhighly capable — rất có năng lực\na capable manager — người quản lý có năng lực\nin capable hands — được giao cho người đủ năng lực",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "able",
+      "competent"
+    ],
+    "antonyms": [
+      "incapable"
+    ]
   },
   {
     "id": "173631fe-f14a-48a0-b4c2-4475282d633e",
     "word": "empty",
     "pronunciation": "/ˈempti/",
+    "meaning": "trống rỗng; làm trống, đổ hết",
     "topic": "other",
+    "group": "Describing things",
     "images": [
       "vocabulary/empty/367586846a04.webp",
       "vocabulary/empty/4c51616520b9.webp",
@@ -199,13 +223,21 @@
       }
     ],
     "note": "empty of something — không có gì, vắng bóng (empty of people)\nempty A into B — đổ hết A vào B\non an empty stomach — khi bụng đói\nan empty promise — lời hứa suông\nhalf empty — vơi một nửa",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "vacant"
+    ],
+    "antonyms": [
+      "full"
+    ]
   },
   {
     "id": "3a4dba12-f90c-4b73-81a5-b01af9464e26",
     "word": "incumbent",
     "pronunciation": "/ɪnˈkʌmbənt/",
+    "meaning": "đương nhiệm; có bổn phận; người đương chức",
     "topic": "greetings",
+    "group": "Life, work and study",
     "images": [
       "vocabulary/incumbent/a9d1202ad48c.webp",
       "vocabulary/incumbent/0bc0ffa9e2ad.webp"
@@ -248,13 +280,17 @@
       }
     ],
     "note": "it is incumbent on / upon someone to + V — ai đó có bổn phận phải làm gì\nthe incumbent president / mayor — tổng thống / thị trưởng đương nhiệm\nchallenge the incumbent — tranh cử với người đương nhiệm\ndefeat the incumbent — đánh bại người đương nhiệm",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "9bad2977-9e1d-4b34-87af-4b74dac0860a",
     "word": "manifest",
     "pronunciation": "/ˈmænəfest/",
+    "meaning": "biểu lộ; bản kê hàng hóa; rõ ràng",
     "topic": "other",
+    "group": "Describing things",
     "images": [
       "vocabulary/manifest/47b70ee1aa12.webp",
       "vocabulary/manifest/281b10962468.webp",
@@ -307,13 +343,22 @@
       }
     ],
     "note": "manifest itself in something — biểu hiện qua điều gì\nmanifest itself as something — biểu hiện dưới dạng gì\nsymptoms manifest — triệu chứng xuất hiện\na ship's manifest — bản kê hàng hóa trên tàu\na passenger manifest — danh sách hành khách",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "reveal",
+      "obvious"
+    ],
+    "antonyms": [
+      "hide"
+    ]
   },
   {
     "id": "3a9c8fb2-e90b-4d61-b914-5320f7311caf",
     "word": "manual",
     "pronunciation": "/ˈmænjuəl/",
+    "meaning": "thủ công, làm bằng tay; sách hướng dẫn",
     "topic": "work",
+    "group": "Describing things",
     "images": [
       "vocabulary/manual/4fe661974d7d.webp",
       "vocabulary/manual/8f579b8744ef.webp"
@@ -349,13 +394,21 @@
       }
     ],
     "note": "manual labor — lao động chân tay\na user manual — sách hướng dẫn sử dụng\na manual gearbox — hộp số tay\nread the manual — đọc sách hướng dẫn\n\"Manual\" không dùng làm động từ.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "handbook"
+    ],
+    "antonyms": [
+      "automatic"
+    ]
   },
   {
     "id": "1ad34c7a-0b46-4d3b-bb9a-feaa67c92298",
     "word": "medicine",
     "pronunciation": "/ˈmedəsən/",
+    "meaning": "thuốc; ngành y",
     "topic": "other",
+    "group": "Life, work and study",
     "images": [
       "vocabulary/medicine/1c42eddd0194.webp",
       "vocabulary/medicine/15819647e64f.webp"
@@ -398,13 +451,20 @@
       }
     ],
     "note": "take medicine — uống thuốc (không nói \"drink medicine\")\nmedicine for something — thuốc trị bệnh gì\nprescribe medicine — kê đơn thuốc\na dose of medicine — một liều thuốc\nover-the-counter medicine — thuốc không cần kê đơn\nstudy medicine — học ngành y",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "drug",
+      "medication"
+    ],
+    "antonyms": []
   },
   {
     "id": "6db3fe34-4e54-4cac-8da2-70cd8804291f",
     "word": "propose",
     "pronunciation": "/prəˈpoʊz/",
+    "meaning": "đề xuất; cầu hôn",
     "topic": "work",
+    "group": "Work and IT",
     "images": [
       "vocabulary/propose/7e4cebd506c9.webp",
       "vocabulary/propose/f6a3f7c53b00.webp"
@@ -446,13 +506,19 @@
       }
     ],
     "note": "propose a plan / solution — đề xuất kế hoạch / giải pháp\npropose + V-ing — đề xuất làm gì\npropose to + V — dự định làm gì\npropose that someone (should) + V — đề nghị ai đó nên làm gì\npropose to someone — cầu hôn ai\npropose a toast — đề nghị nâng ly",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "suggest"
+    ],
+    "antonyms": []
   },
   {
     "id": "96c0e238-c5d9-4545-a87e-4d2edebfdcfe",
     "word": "sentence",
     "pronunciation": "/ˈsentəns/",
+    "meaning": "câu văn; bản án; kết án",
     "topic": "work",
+    "group": "Communication",
     "images": [
       "vocabulary/sentence/150c725f4edc.webp",
       "vocabulary/sentence/49cc084f8f85.webp",
@@ -498,13 +564,17 @@
     },
     "related": [],
     "note": "make a sentence — đặt câu\nsentence someone to something — kết án ai (sentence him to two years)\nserve a sentence — thụ án\na prison sentence — án tù\na life sentence — án chung thân",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "7f4d08bc-117d-4f4c-8893-5a3f4badbc00",
     "word": "since",
     "pronunciation": "/sɪns/",
+    "meaning": "từ khi, kể từ; bởi vì",
     "topic": "greetings",
+    "group": "Linking words",
     "images": [
       "vocabulary/since/30423974c4d4.webp",
       "vocabulary/since/1e2620db9993.webp"
@@ -543,13 +613,19 @@
     "forms": {},
     "related": [],
     "note": "since + mốc thời gian — từ lúc đó đến nay, thường đi với thì hiện tại hoàn thành (since 2015)\nsince then — kể từ đó\never since — suốt từ đó đến nay\nit has been a long time since … — đã lâu rồi kể từ khi\nsince when …? — từ bao giờ\nGiới từ: chỉ mốc thời gian bắt đầu. Liên từ: chỉ thời gian hoặc lý do.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "because"
+    ],
+    "antonyms": []
   },
   {
     "id": "13120b13-d8f5-4465-9eac-ee02dd227710",
     "word": "straight",
     "pronunciation": "/streɪt/",
+    "meaning": "thẳng; thẳng thắn; ngay lập tức",
     "topic": "travel",
+    "group": "Describing things",
     "images": [
       "vocabulary/straight/75e2149450f6.webp",
       "vocabulary/straight/fb82492d1ab8.webp",
@@ -611,13 +687,22 @@
       }
     ],
     "note": "go straight ahead — đi thẳng\nstraight away — ngay lập tức\nin a straight line — theo đường thẳng\na straight answer — câu trả lời thẳng thắn\nget something straight — làm rõ, hiểu đúng chuyện gì\nthree days straight — ba ngày liên tiếp",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "direct"
+    ],
+    "antonyms": [
+      "curved",
+      "crooked"
+    ]
   },
   {
     "id": "aae42143-bf33-4b03-b2dc-76a6278e03ef",
     "word": "value",
     "pronunciation": "/ˈvæljuː/",
+    "meaning": "giá trị; coi trọng; định giá",
     "topic": "other",
+    "group": "Life, work and study",
     "images": [
       "vocabulary/value/25d6a780a700.webp",
       "vocabulary/value/40b29575330c.webp"
@@ -675,13 +760,19 @@
       }
     ],
     "note": "of great value — rất có giá trị\ngood value for money — đáng đồng tiền\nincrease / fall in value — tăng / giảm giá trị\nvalue something at + số tiền — định giá cái gì\nvalue someone's opinion — coi trọng ý kiến của ai",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "worth"
+    ],
+    "antonyms": []
   },
   {
     "id": "9045e031-9596-4b3b-83ed-2d18bd833056",
     "word": "yet",
     "pronunciation": "/jet/",
+    "meaning": "chưa; vậy mà, nhưng",
     "topic": "greetings",
+    "group": "Linking words",
     "images": [
       "vocabulary/yet/57e7fcb8c9ae.webp",
       "vocabulary/yet/11e6f7ab24a9.webp"
@@ -707,13 +798,19 @@
     "forms": {},
     "related": [],
     "note": "not … yet — vẫn chưa\nhave yet to + V — vẫn chưa làm gì\nyet another — thêm một … nữa\nyet again — lại một lần nữa\nas yet — cho đến lúc này",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "however"
+    ],
+    "antonyms": []
   },
   {
     "id": "60a3a078-7e5c-4d43-895d-7b463849aa2a",
     "word": "be",
     "pronunciation": "/biː/",
+    "meaning": "là, thì, ở",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/be/90936dac9eeb.webp"
     ],
@@ -775,13 +872,17 @@
     ],
     "captions": {
       "vocabulary/be/90936dac9eeb.webp": "they are very good friends"
-    }
+    },
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "e1eb813a-793b-41b5-ae04-08a1a544896e",
     "word": "have",
     "pronunciation": "/hæv/",
+    "meaning": "có; ăn, uống; bị (bệnh)",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/have/feb26da2625b.webp"
     ],
@@ -838,13 +939,22 @@
     ],
     "captions": {
       "vocabulary/have/feb26da2625b.webp": "having lunch with the family"
-    }
+    },
+    "synonyms": [
+      "own",
+      "possess"
+    ],
+    "antonyms": [
+      "lack"
+    ]
   },
   {
     "id": "58e4fed8-f1ce-4093-8c6f-80c8924c19dc",
     "word": "do",
     "pronunciation": "/duː/",
+    "meaning": "làm",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/do/78a4b997320d.webp"
     ],
@@ -901,13 +1011,19 @@
     ],
     "captions": {
       "vocabulary/do/78a4b997320d.webp": "doing the dishes after dinner"
-    }
+    },
+    "synonyms": [
+      "perform"
+    ],
+    "antonyms": []
   },
   {
     "id": "89fd43f9-78e2-4278-af7a-568cbd57afe5",
     "word": "get",
     "pronunciation": "/ɡet/",
+    "meaning": "nhận được; trở nên; đến nơi; hiểu",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/get/448dfd2d8f64.webp"
     ],
@@ -977,13 +1093,20 @@
     ],
     "captions": {
       "vocabulary/get/448dfd2d8f64.webp": "getting on the bus"
-    }
+    },
+    "synonyms": [
+      "receive",
+      "obtain"
+    ],
+    "antonyms": []
   },
   {
     "id": "7b7e4aef-a120-4067-8403-21cf01311c38",
     "word": "make",
     "pronunciation": "/meɪk/",
+    "meaning": "làm ra, tạo ra; khiến cho",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/make/984a8e529cfa.webp"
     ],
@@ -1040,13 +1163,21 @@
     ],
     "captions": {
       "vocabulary/make/984a8e529cfa.webp": "making a birthday cake"
-    }
+    },
+    "synonyms": [
+      "create"
+    ],
+    "antonyms": [
+      "destroy"
+    ]
   },
   {
     "id": "15b3d773-5645-42a5-95ff-535dc259c38c",
     "word": "take",
     "pronunciation": "/teɪk/",
+    "meaning": "cầm, lấy, mang đi; mất (thời gian)",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/take/63ea3f515354.webp"
     ],
@@ -1105,13 +1236,19 @@
     ],
     "captions": {
       "vocabulary/take/63ea3f515354.webp": "taking a photo together"
-    }
+    },
+    "synonyms": [],
+    "antonyms": [
+      "give"
+    ]
   },
   {
     "id": "6d495298-b262-41d2-a7d2-c2a7682da8d2",
     "word": "go",
     "pronunciation": "/ɡoʊ/",
+    "meaning": "đi; rời đi",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/go/e0842441aaa6.webp"
     ],
@@ -1169,13 +1306,21 @@
     ],
     "captions": {
       "vocabulary/go/e0842441aaa6.webp": "going to work by motorbike"
-    }
+    },
+    "synonyms": [
+      "leave"
+    ],
+    "antonyms": [
+      "come"
+    ]
   },
   {
     "id": "2ef655a6-c93c-4883-8576-88958bc60737",
     "word": "come",
     "pronunciation": "/kʌm/",
+    "meaning": "đến, lại đây",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/come/54152a3c1832.webp"
     ],
@@ -1224,13 +1369,21 @@
     ],
     "captions": {
       "vocabulary/come/54152a3c1832.webp": "come in, the door is open"
-    }
+    },
+    "synonyms": [
+      "arrive"
+    ],
+    "antonyms": [
+      "go"
+    ]
   },
   {
     "id": "55489521-a513-4a8c-b1aa-b4945be92adf",
     "word": "see",
     "pronunciation": "/siː/",
+    "meaning": "nhìn thấy; hiểu; gặp",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/see/c8f8be322e1c.webp"
     ],
@@ -1285,13 +1438,19 @@
     "seeAlso": [],
     "captions": {
       "vocabulary/see/c8f8be322e1c.webp": "I can see the mountains"
-    }
+    },
+    "synonyms": [
+      "notice"
+    ],
+    "antonyms": []
   },
   {
     "id": "9e532a34-b810-43cf-adf6-b9f8237a9f5d",
     "word": "know",
     "pronunciation": "/noʊ/",
+    "meaning": "biết; quen biết",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/know/fa7391413519.webp"
     ],
@@ -1351,13 +1510,17 @@
     "seeAlso": [],
     "captions": {
       "vocabulary/know/fa7391413519.webp": "grandma knows how to cook"
-    }
+    },
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "a0b236a6-73e1-415b-88a7-ff45f157c7be",
     "word": "think",
     "pronunciation": "/θɪŋk/",
+    "meaning": "nghĩ; cho rằng",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/think/70246b6de8db.webp"
     ],
@@ -1410,13 +1573,19 @@
     "seeAlso": [],
     "captions": {
       "vocabulary/think/70246b6de8db.webp": "thinking about a hard question"
-    }
+    },
+    "synonyms": [
+      "believe"
+    ],
+    "antonyms": []
   },
   {
     "id": "fd5a2adc-f186-4009-883e-d09349e10c49",
     "word": "want",
     "pronunciation": "/wɑːnt/",
+    "meaning": "muốn",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/want/c5b8d7858467.webp"
     ],
@@ -1464,13 +1633,19 @@
     ],
     "captions": {
       "vocabulary/want/c5b8d7858467.webp": "the child wants a balloon"
-    }
+    },
+    "synonyms": [
+      "wish"
+    ],
+    "antonyms": []
   },
   {
     "id": "37042a18-d42a-4b0e-ab4f-ddd871deb25e",
     "word": "need",
     "pronunciation": "/niːd/",
+    "meaning": "cần; nhu cầu",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/need/1e0ee554cae6.webp"
     ],
@@ -1521,13 +1696,19 @@
     ],
     "captions": {
       "vocabulary/need/1e0ee554cae6.webp": "the plants need some water"
-    }
+    },
+    "synonyms": [
+      "require"
+    ],
+    "antonyms": []
   },
   {
     "id": "b14cd616-2148-47b6-a4f0-580d273d27e7",
     "word": "like",
     "pronunciation": "/laɪk/",
+    "meaning": "thích; giống như",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/like/f623d111353c.webp"
     ],
@@ -1582,13 +1763,21 @@
     ],
     "captions": {
       "vocabulary/like/f623d111353c.webp": "I really like this song"
-    }
+    },
+    "synonyms": [
+      "enjoy"
+    ],
+    "antonyms": [
+      "dislike"
+    ]
   },
   {
     "id": "fbd38823-57a2-46c5-af1c-9bb9be0c6076",
     "word": "feel",
     "pronunciation": "/fiːl/",
+    "meaning": "cảm thấy; sờ vào",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/feel/51e4271cad6d.webp"
     ],
@@ -1651,13 +1840,17 @@
     ],
     "captions": {
       "vocabulary/feel/51e4271cad6d.webp": "feeling tired after work"
-    }
+    },
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "091609b3-8c4c-43c2-841e-7f314711ec08",
     "word": "say",
     "pronunciation": "/seɪ/",
+    "meaning": "nói (ra điều gì)",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/say/7cc99e60b2c3.webp"
     ],
@@ -1712,13 +1905,17 @@
     ],
     "captions": {
       "vocabulary/say/7cc99e60b2c3.webp": "saying goodbye at the station"
-    }
+    },
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "cb722970-3625-4083-9390-a9876dff3056",
     "word": "tell",
     "pronunciation": "/tel/",
+    "meaning": "bảo, kể cho ai; nhận ra",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/tell/d0245bc43e15.webp"
     ],
@@ -1767,13 +1964,19 @@
     ],
     "captions": {
       "vocabulary/tell/d0245bc43e15.webp": "telling a story at bedtime"
-    }
+    },
+    "synonyms": [
+      "inform"
+    ],
+    "antonyms": []
   },
   {
     "id": "e8953c36-df5d-4890-b4dd-e70d103d1736",
     "word": "give",
     "pronunciation": "/ɡɪv/",
+    "meaning": "đưa, cho; tặng",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/give/ba3984d8d9dd.webp"
     ],
@@ -1823,13 +2026,21 @@
     ],
     "captions": {
       "vocabulary/give/ba3984d8d9dd.webp": "giving flowers to her mother"
-    }
+    },
+    "synonyms": [
+      "offer"
+    ],
+    "antonyms": [
+      "take"
+    ]
   },
   {
     "id": "60ff8ff6-192e-410b-9189-099c874538ec",
     "word": "find",
     "pronunciation": "/faɪnd/",
+    "meaning": "tìm thấy; thấy rằng",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/find/48e0d3ee3fe7.webp"
     ],
@@ -1882,13 +2093,21 @@
     "seeAlso": [],
     "captions": {
       "vocabulary/find/48e0d3ee3fe7.webp": "found a wallet on the street"
-    }
+    },
+    "synonyms": [
+      "discover"
+    ],
+    "antonyms": [
+      "lose"
+    ]
   },
   {
     "id": "8bd16c47-4ba5-450e-8ce6-43b621059429",
     "word": "keep",
     "pronunciation": "/kiːp/",
+    "meaning": "giữ; cứ tiếp tục",
     "topic": "daily",
+    "group": "Core verbs",
     "images": [
       "vocabulary/keep/9c06829d1c7b.webp"
     ],
@@ -1946,13 +2165,19 @@
     ],
     "captions": {
       "vocabulary/keep/9c06829d1c7b.webp": "keep quiet in the library"
-    }
+    },
+    "synonyms": [
+      "hold"
+    ],
+    "antonyms": []
   },
   {
     "id": "8898dc36-3d1c-434e-9f11-a818f622e349",
     "word": "wake up",
     "pronunciation": "/weɪk ʌp/",
+    "meaning": "thức dậy; đánh thức",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -1988,13 +2213,19 @@
     "note": "wake someone up — đánh thức ai\nwake up late — dậy muộn\nwake up to + danh từ — thức dậy và thấy, nghe điều gì\nwake up là tỉnh giấc; get up là ra khỏi giường.\nĐại từ đứng giữa: nói \"wake me up\", không nói \"wake up me\".",
     "seeAlso": [
       "get up"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "fall asleep"
     ]
   },
   {
     "id": "417ab368-a220-414a-8db6-185cddc498f0",
     "word": "get up",
     "pronunciation": "/ɡet ʌp/",
+    "meaning": "ra khỏi giường; đứng dậy",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2031,13 +2262,19 @@
     "seeAlso": [
       "wake up",
       "get"
-    ]
+    ],
+    "synonyms": [
+      "stand up"
+    ],
+    "antonyms": []
   },
   {
     "id": "5496f63c-f84a-4441-b70b-a428e0d0698d",
     "word": "eat",
     "pronunciation": "/iːt/",
+    "meaning": "ăn",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2066,13 +2303,17 @@
     "note": "eat out — đi ăn ngoài\neat breakfast / eat lunch — ăn sáng / trưa (cũng nói have breakfast)\neat up — ăn hết\nsomething to eat — cái gì để ăn\nHave you eaten yet? — bạn ăn chưa (câu hỏi thăm thường gặp)\nVới món trong bữa ăn, người bản xứ hay dùng have: \"I'll have the soup\".",
     "seeAlso": [
       "eat out"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "a8376ce9-0e3c-417b-b046-ad6f212ca650",
     "word": "drink",
     "pronunciation": "/drɪŋk/",
+    "meaning": "uống; đồ uống",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2117,13 +2358,19 @@
     },
     "related": [],
     "note": "something to drink — cái gì để uống\ngo for a drink — đi uống gì đó\ndrink too much — uống quá nhiều (thường hiểu là rượu)\nNói \"I don't drink\" nghĩa là tôi không uống rượu.\nQuá khứ là drank, phân từ là drunk; drunk cũng là tính từ \"say\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "beverage"
+    ],
+    "antonyms": []
   },
   {
     "id": "d2cdd0ba-90ae-419b-b454-428d70e3946c",
     "word": "sleep",
     "pronunciation": "/sliːp/",
+    "meaning": "ngủ; giấc ngủ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2159,13 +2406,19 @@
     "note": "go to sleep — đi ngủ, thiếp đi\nget some sleep — ngủ một chút\nsleep in — ngủ nướng\nsleep on it — để qua đêm rồi quyết định\nSleep well — chúc ngủ ngon\ngo to bed là lên giường; fall asleep là ngủ thiếp đi.",
     "seeAlso": [
       "sleep in"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "wake up"
     ]
   },
   {
     "id": "eae64f3a-9a33-4652-942c-8fdde7b7fade",
     "word": "buy",
     "pronunciation": "/baɪ/",
+    "meaning": "mua",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2193,13 +2446,21 @@
     "note": "buy someone something — mua cho ai cái gì\nbuy something for someone — mua cái gì cho ai\nbuy something from — mua của ai, ở đâu\nbuy time — kéo dài thêm thời gian\nKhi nói chuyện, \"get\" hay được dùng thay buy: \"I got a new phone\".",
     "seeAlso": [
       "sell"
+    ],
+    "synonyms": [
+      "purchase"
+    ],
+    "antonyms": [
+      "sell"
     ]
   },
   {
     "id": "1a952037-eedf-4bed-89ea-4a88894ecee4",
     "word": "pay",
     "pronunciation": "/peɪ/",
+    "meaning": "trả tiền; tiền lương",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2234,13 +2495,17 @@
     "note": "pay for — trả tiền cho món gì\npay by card / pay in cash — trả bằng thẻ / tiền mặt\npay the bill — thanh toán hóa đơn\npay back — trả lại tiền\npay attention to — chú ý đến\npay a visit — ghé thăm\nNói \"pay for the ticket\", không nói \"pay the ticket\".",
     "seeAlso": [
       "pay attention to"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "0afe8307-5d06-4a33-8b45-9d722f826d7d",
     "word": "sell",
     "pronunciation": "/sel/",
+    "meaning": "bán",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2276,13 +2541,19 @@
     "seeAlso": [
       "buy",
       "sell out"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "buy"
     ]
   },
   {
     "id": "692e7d65-cf31-4a04-8984-7f806e9c1166",
     "word": "open",
     "pronunciation": "/ˈoʊpən/",
+    "meaning": "mở; đang mở",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2325,13 +2596,19 @@
     "note": "open an account — mở tài khoản\nopen a file — mở tệp\nkeep something open — để mở\nopen to + danh từ — sẵn sàng đón nhận (open to new ideas)\nTính từ là open (\"The door is open\"), không nói \"is opened\" khi tả trạng thái.\nBật đèn, bật máy dùng turn on, không dùng open.",
     "seeAlso": [
       "close"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "close"
     ]
   },
   {
     "id": "ac03a6e8-85d5-4e37-86be-758309866f1e",
     "word": "close",
     "pronunciation": "/kloʊz/",
+    "meaning": "đóng; gần",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2374,13 +2651,22 @@
     "note": "close to — gần với\nclose friend — bạn thân\nclose the deal — chốt thỏa thuận\nclose down — đóng cửa hẳn\nPhát âm: động từ close đọc /kloʊz/, tính từ close (gần) đọc /kloʊs/.\nCửa hàng đóng cửa thì nói \"We are closed\".",
     "seeAlso": [
       "open"
+    ],
+    "synonyms": [
+      "shut",
+      "near"
+    ],
+    "antonyms": [
+      "open"
     ]
   },
   {
     "id": "b10b865e-9f61-4301-8b16-8ec67e96cf9f",
     "word": "start",
     "pronunciation": "/stɑːrt/",
+    "meaning": "bắt đầu",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2426,13 +2712,22 @@
     "seeAlso": [
       "finish",
       "start over"
+    ],
+    "synonyms": [
+      "begin"
+    ],
+    "antonyms": [
+      "finish",
+      "stop"
     ]
   },
   {
     "id": "064b474c-88ea-40c1-aa2d-a08d7bf8a4a1",
     "word": "finish",
     "pronunciation": "/ˈfɪnɪʃ/",
+    "meaning": "hoàn thành, kết thúc",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2476,13 +2771,22 @@
     "note": "finish + V-ing — làm xong việc gì\nfinish up — làm nốt cho xong\nfinish with — dùng xong\nAre you finished? — bạn xong chưa\nSau finish dùng V-ing: \"I finished eating\", không nói \"finished to eat\".",
     "seeAlso": [
       "start"
+    ],
+    "synonyms": [
+      "complete",
+      "end"
+    ],
+    "antonyms": [
+      "start"
     ]
   },
   {
     "id": "6419ffba-766e-42c3-86d4-4e33d521364b",
     "word": "wait",
     "pronunciation": "/weɪt/",
+    "meaning": "đợi, chờ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2520,13 +2824,17 @@
     "note": "wait for — đợi ai, cái gì\nwait to + V — đợi để làm gì\nwait a minute — đợi chút\ncan't wait to + V — nóng lòng muốn làm gì\nwait and see — chờ xem\nI can't wait! — mong quá đi mất (khi háo hức)\nNói \"wait for me\", không nói \"wait me\".",
     "seeAlso": [
       "can't wait"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "9c36f884-a734-43fa-9700-79abef2ae644",
     "word": "meet",
     "pronunciation": "/miːt/",
+    "meaning": "gặp, gặp gỡ; đáp ứng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2566,13 +2874,17 @@
     },
     "related": [],
     "note": "Nice to meet you — rất vui được gặp bạn (lần đầu gặp)\nmeet up — hẹn gặp nhau (thân mật)\nmeet with — gặp để bàn việc\nmeet a deadline — kịp hạn\nmeet someone's needs — đáp ứng nhu cầu của ai\nGặp người đã quen thì nói \"Nice to see you\", không dùng meet.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "5d1491bd-59ce-4074-bec5-accc6d2af3d0",
     "word": "talk",
     "pronunciation": "/tɔːk/",
+    "meaning": "nói chuyện, trò chuyện",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2612,13 +2924,19 @@
       "speak",
       "say",
       "tell"
-    ]
+    ],
+    "synonyms": [
+      "chat"
+    ],
+    "antonyms": []
   },
   {
     "id": "b187a8eb-6ffc-4173-b15c-93d45062401b",
     "word": "speak",
     "pronunciation": "/spiːk/",
+    "meaning": "nói; biết nói (một thứ tiếng)",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2669,13 +2987,17 @@
     "seeAlso": [
       "talk",
       "speak up"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "f110e3d9-c7af-4d16-ab65-df84a01f1126",
     "word": "ask",
     "pronunciation": "/æsk/",
+    "meaning": "hỏi; yêu cầu, nhờ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2711,13 +3033,21 @@
     "seeAlso": [
       "answer",
       "ask out"
+    ],
+    "synonyms": [
+      "request"
+    ],
+    "antonyms": [
+      "answer"
     ]
   },
   {
     "id": "9d92d518-b0b4-4a8c-aeb8-80d8f4924130",
     "word": "answer",
     "pronunciation": "/ˈænsər/",
+    "meaning": "trả lời; nghe (điện thoại); câu trả lời",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2762,13 +3092,21 @@
     "note": "answer the phone — nghe máy\nanswer the door — ra mở cửa\nanswer to — câu trả lời cho (the answer to the question)\nanswer for — chịu trách nhiệm về\nNói \"answer me\", không nói \"answer to me\" khi là động từ.",
     "seeAlso": [
       "ask"
+    ],
+    "synonyms": [
+      "reply"
+    ],
+    "antonyms": [
+      "ask"
     ]
   },
   {
     "id": "3722591a-d61b-40fa-a9a4-1c0e3f3e48d0",
     "word": "listen",
     "pronunciation": "/ˈlɪsən/",
+    "meaning": "lắng nghe",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2796,13 +3134,17 @@
     "note": "listen to — nghe ai, cái gì\nlisten for — lắng tai chờ nghe\nlisten up — nghe đây này (thân mật)\nlisten to someone's advice — nghe lời khuyên\nPhải có to trước thứ được nghe: \"listen to the radio\".\nlisten là chủ động lắng nghe; hear là tự nghe thấy.\nChữ t trong listen không phát âm.",
     "seeAlso": [
       "hear"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "6e399478-625a-408e-98c0-a5c70c1668c3",
     "word": "watch",
     "pronunciation": "/wɑːtʃ/",
+    "meaning": "xem, theo dõi; canh chừng; đồng hồ đeo tay",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2848,13 +3190,17 @@
     "seeAlso": [
       "see",
       "watch out"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "b8d1401d-53d2-4794-b4f2-412b153ca7f1",
     "word": "read",
     "pronunciation": "/riːd/",
+    "meaning": "đọc",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2886,13 +3232,17 @@
       }
     ],
     "note": "read about — đọc về\nread aloud — đọc to\nread over — đọc lại cho kỹ\nread someone's mind — đoán được ý ai\nQuá khứ và phân từ viết là read nhưng đọc là /red/.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "c31c578f-4cb4-4886-85ab-e7214519a2e9",
     "word": "write",
     "pronunciation": "/raɪt/",
+    "meaning": "viết",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2926,13 +3276,17 @@
       }
     ],
     "note": "write down — ghi lại\nwrite to — viết thư cho\nwrite back — viết hồi âm\nwrite about — viết về\nin writing — bằng văn bản\nChữ w trong write không phát âm.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "4ddcf95d-6094-4316-8ca7-d728c3db11b7",
     "word": "call",
     "pronunciation": "/kɔːl/",
+    "meaning": "gọi điện; gọi tên",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -2986,13 +3340,19 @@
       "call off",
       "call for",
       "call it a day"
-    ]
+    ],
+    "synonyms": [
+      "phone"
+    ],
+    "antonyms": []
   },
   {
     "id": "675f4058-eac9-4153-80f9-dee141668088",
     "word": "send",
     "pronunciation": "/send/",
+    "meaning": "gửi",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3020,13 +3380,19 @@
     "note": "send someone something — gửi cho ai cái gì\nsend something to — gửi cái gì đến\nsend back — gửi trả lại\nsend off — gửi đi\nTrong công việc: \"I've sent it\" là tôi gửi rồi (sent).",
     "seeAlso": [
       "receive"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "receive"
     ]
   },
   {
     "id": "f6a86948-d21e-46ca-b4f0-2d4d11fbac97",
     "word": "receive",
     "pronunciation": "/rɪˈsiːv/",
+    "meaning": "nhận được",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3062,13 +3428,21 @@
     "seeAlso": [
       "send",
       "get"
+    ],
+    "synonyms": [
+      "get"
+    ],
+    "antonyms": [
+      "send"
     ]
   },
   {
     "id": "0af0b9f9-0de6-4125-9c33-14fc2b012624",
     "word": "help",
     "pronunciation": "/help/",
+    "meaning": "giúp đỡ; sự giúp đỡ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3108,13 +3482,19 @@
       }
     ],
     "note": "help someone + V — giúp ai làm gì (cũng nói help someone to + V)\nhelp with — giúp việc gì\nhelp yourself — cứ tự nhiên lấy dùng\ncan't help + V-ing — không nhịn được việc gì\nask for help — nhờ giúp đỡ\nHelp! — cứu với\nhelp không đếm được: nói \"some help\", không nói \"a help\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "assist"
+    ],
+    "antonyms": []
   },
   {
     "id": "64c685f8-543c-4ff0-8c81-0a9f5cfd9c79",
     "word": "try",
     "pronunciation": "/traɪ/",
+    "meaning": "cố gắng; thử",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3159,13 +3539,19 @@
     "note": "try to + V — cố gắng làm gì\ntry + V-ing — thử làm gì xem sao\ntry on — mặc thử\ntry out — dùng thử\ngive something a try — thử cái gì\n\"I tried to open it\" là cố mở; \"I tried opening it\" là thử mở xem có được việc không.",
     "seeAlso": [
       "try on"
-    ]
+    ],
+    "synonyms": [
+      "attempt"
+    ],
+    "antonyms": []
   },
   {
     "id": "91b39ef4-e024-40e6-a446-35d2e3301290",
     "word": "use",
     "pronunciation": "/juːz/",
+    "meaning": "dùng, sử dụng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3210,13 +3596,17 @@
     "note": "use something to + V — dùng cái gì để làm gì\nuse up — dùng hết\nused to + V — từng hay làm gì (nay không còn)\nbe used to + V-ing — đã quen làm gì\nin use — đang được dùng\nIt's no use + V-ing — làm gì cũng vô ích (\"It's no use crying.\")\nPhát âm: động từ use đọc /juːz/, danh từ use đọc /juːs/.\nĐừng nhầm used to (từng) với be used to (quen).",
     "seeAlso": [
       "used to"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "b88259d8-a577-4613-8646-278ee62370b0",
     "word": "look for",
     "pronunciation": "/lʊk fɔːr/",
+    "meaning": "tìm kiếm",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3245,13 +3635,19 @@
     "seeAlso": [
       "find",
       "look"
-    ]
+    ],
+    "synonyms": [
+      "search for"
+    ],
+    "antonyms": []
   },
   {
     "id": "b240d390-674c-4ccb-b99a-9b9b92ba6f65",
     "word": "put",
     "pronunciation": "/pʊt/",
+    "meaning": "đặt, để",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3281,13 +3677,19 @@
       "put off",
       "put away",
       "put up with"
-    ]
+    ],
+    "synonyms": [
+      "place"
+    ],
+    "antonyms": []
   },
   {
     "id": "cba79739-6dd8-4ba3-a39d-a407705ba0da",
     "word": "bring",
     "pronunciation": "/brɪŋ/",
+    "meaning": "mang đến",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3317,13 +3719,17 @@
       "take",
       "bring up",
       "bring about"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "9e7e48f3-442e-4783-a743-be2dd057726a",
     "word": "leave",
     "pronunciation": "/liːv/",
+    "meaning": "rời đi; để lại; nghỉ phép",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3365,13 +3771,22 @@
     "note": "leave for — lên đường đi đâu\nleave a message — để lại lời nhắn\nleave me alone — để tôi yên\nleave out — bỏ sót\nbe left — còn lại (\"There is one ticket left.\")\non leave — đang nghỉ phép\n\"I left Hanoi\" là rời Hà Nội; \"I left for Hanoi\" là lên đường đi Hà Nội.",
     "seeAlso": [
       "leave out"
+    ],
+    "synonyms": [
+      "go"
+    ],
+    "antonyms": [
+      "arrive",
+      "stay"
     ]
   },
   {
     "id": "050098ef-a826-48b0-81f2-fdac426bc9ac",
     "word": "arrive",
     "pronunciation": "/əˈraɪv/",
+    "meaning": "đến nơi",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3406,13 +3821,21 @@
     "note": "arrive at + địa điểm nhỏ — đến (arrive at the station)\narrive in + thành phố, nước — đến (arrive in Tokyo)\narrive on time — đến đúng giờ\narrive home — về đến nhà (không có to)\nKhông nói \"arrive to\"; khi nói chuyện thường dùng get to.",
     "seeAlso": [
       "reach"
+    ],
+    "synonyms": [
+      "come"
+    ],
+    "antonyms": [
+      "leave"
     ]
   },
   {
     "id": "1d25ac96-b4e5-43c4-9ffe-0d2c3dd2837b",
     "word": "stay",
     "pronunciation": "/steɪ/",
+    "meaning": "ở lại; lưu trú",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3464,13 +3887,21 @@
     "seeAlso": [
       "live",
       "stay up"
+    ],
+    "synonyms": [
+      "remain"
+    ],
+    "antonyms": [
+      "leave"
     ]
   },
   {
     "id": "1017bb91-8804-46b7-a16f-b54125ee7f4a",
     "word": "live",
     "pronunciation": "/lɪv/",
+    "meaning": "sống, ở; trực tiếp",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3525,13 +3956,21 @@
     "note": "live with — sống cùng; chấp nhận chịu đựng\nlive on — sống bằng (tiền, món ăn)\nlive alone — sống một mình\nI have lived here for + thời gian — tôi sống ở đây được bao lâu\nPhát âm: động từ live đọc /lɪv/, tính từ live (trực tiếp) đọc /laɪv/.",
     "seeAlso": [
       "stay"
+    ],
+    "synonyms": [
+      "reside"
+    ],
+    "antonyms": [
+      "die"
     ]
   },
   {
     "id": "01a2319b-f2ff-4edd-877e-c85d375f46be",
     "word": "work",
     "pronunciation": "/wɜːrk/",
+    "meaning": "làm việc; hoạt động; công việc",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3580,13 +4019,21 @@
     "note": "work for — làm cho ai, công ty nào\nwork as — làm nghề gì\nwork on — đang làm, đang xử lý việc gì\nwork out — tập thể dục; tìm ra cách giải quyết\nat work — đang ở chỗ làm\ngo to work — đi làm\nIt works! — được rồi, chạy rồi\nwork (công việc) không đếm được: nói \"a job\", không nói \"a work\".",
     "seeAlso": [
       "work out"
+    ],
+    "synonyms": [
+      "job"
+    ],
+    "antonyms": [
+      "rest"
     ]
   },
   {
     "id": "eebb2cf7-8ca5-4c06-abfe-2be71fdea81e",
     "word": "play",
     "pronunciation": "/pleɪ/",
+    "meaning": "chơi; chơi nhạc cụ; vở kịch",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3642,13 +4089,17 @@
       }
     ],
     "note": "play + môn thể thao — chơi (play tennis, không có the)\nplay the + nhạc cụ — chơi (play the guitar)\nplay with — chơi với\nplay a role — đóng một vai trò\nplay by ear — tùy cơ ứng biến (play it by ear)\nNgười lớn đi chơi thì dùng hang out hoặc go out, không dùng play.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "7fda4c85-d808-42ba-9a99-80cd29307b2d",
     "word": "learn",
     "pronunciation": "/lɜːrn/",
+    "meaning": "học; biết được",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3684,13 +4135,21 @@
     "seeAlso": [
       "teach",
       "learn by heart"
+    ],
+    "synonyms": [
+      "study"
+    ],
+    "antonyms": [
+      "teach"
     ]
   },
   {
     "id": "6db85b80-1fc1-497f-97d4-0bb8101824cc",
     "word": "teach",
     "pronunciation": "/tiːtʃ/",
+    "meaning": "dạy",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3725,13 +4184,21 @@
     "note": "teach someone to + V — dạy ai làm gì\nteach someone something — dạy ai cái gì\nteach a lesson — cho một bài học\nteach yourself — tự học\nKhông nói \"teach to me\"; nói \"teach me\".",
     "seeAlso": [
       "learn"
+    ],
+    "synonyms": [
+      "instruct"
+    ],
+    "antonyms": [
+      "learn"
     ]
   },
   {
     "id": "36145ad6-382a-4855-bc76-4fa3c398b181",
     "word": "remember",
     "pronunciation": "/rɪˈmembər/",
+    "meaning": "nhớ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3766,13 +4233,21 @@
     "note": "remember to + V — nhớ phải làm gì (việc chưa làm)\nremember + V-ing — nhớ là đã làm gì (việc đã xảy ra)\nas far as I remember — theo tôi nhớ\nremember me to — gửi lời hỏi thăm tới\n\"Remember to call\" là nhớ gọi nhé; \"I remember calling\" là tôi nhớ đã gọi rồi.\nNhắc người khác nhớ thì dùng remind, không dùng remember.",
     "seeAlso": [
       "forget"
+    ],
+    "synonyms": [
+      "recall"
+    ],
+    "antonyms": [
+      "forget"
     ]
   },
   {
     "id": "45c26e37-c479-498b-b239-ec25a60894a7",
     "word": "forget",
     "pronunciation": "/fərˈɡet/",
+    "meaning": "quên",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3802,13 +4277,19 @@
     "seeAlso": [
       "remember",
       "leave"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "remember"
     ]
   },
   {
     "id": "46bf0541-e0e3-4b95-b79b-8ec02c764233",
     "word": "understand",
     "pronunciation": "/ˌʌndərˈstænd/",
+    "meaning": "hiểu",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3847,13 +4328,21 @@
       }
     ],
     "note": "make yourself understood — diễn đạt cho người ta hiểu (make yourself understand là sai)\nunderstand why — hiểu tại sao\nas I understand it — theo tôi hiểu\nKhi vừa hiểu ra, người ta hay nói \"I see\" thay cho \"I understand\".\nKhông dùng dạng đang diễn ra: nói \"I understand\", không nói \"I am understanding\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "get"
+    ],
+    "antonyms": [
+      "misunderstand"
+    ]
   },
   {
     "id": "c021c459-6df3-42c9-8959-6a6045952801",
     "word": "hope",
     "pronunciation": "/hoʊp/",
+    "meaning": "hy vọng; niềm hy vọng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3897,13 +4386,19 @@
     "note": "hope to + V — hy vọng làm gì\nI hope so — tôi mong vậy\nI hope not — tôi mong là không\nI'm hoping to + V — tôi đang mong được (nói nhẹ nhàng)\nhope for — mong chờ điều gì\nhope dùng cho điều có thể xảy ra; wish dùng cho điều khó hoặc không có thật.",
     "seeAlso": [
       "wish"
-    ]
+    ],
+    "synonyms": [
+      "wish"
+    ],
+    "antonyms": []
   },
   {
     "id": "dc749e95-a392-4204-8d7c-63554ca3a3a9",
     "word": "believe",
     "pronunciation": "/bɪˈliːv/",
+    "meaning": "tin, cho rằng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3942,13 +4437,21 @@
       }
     ],
     "note": "believe in — tin vào (sự tồn tại, giá trị của ai hay điều gì)\nI can't believe it — không thể tin được\nbelieve it or not — tin hay không tùy bạn\nI believe so — tôi nghĩ là vậy\n\"I believe him\" là tin lời anh ấy; \"I believe in him\" là tin vào con người, khả năng của anh ấy.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "think"
+    ],
+    "antonyms": [
+      "doubt"
+    ]
   },
   {
     "id": "a9697665-d22c-40e3-8d51-98f2ced7442e",
     "word": "happen",
     "pronunciation": "/ˈhæpən/",
+    "meaning": "xảy ra",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -3974,13 +4477,19 @@
     },
     "related": [],
     "note": "What's happening? — chuyện gì thế\nhappen to + người — xảy ra với ai\nhappen to + V — tình cờ làm gì (\"I happened to see her.\")\nas it happens — tình cờ là\nChủ ngữ thường là sự việc, ít khi là người: \"It happened to me\", không nói \"I happened an accident\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "occur"
+    ],
+    "antonyms": []
   },
   {
     "id": "e9f6117a-5cd2-4d57-9145-36a1408200d6",
     "word": "seem",
     "pronunciation": "/siːm/",
+    "meaning": "có vẻ, dường như",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4009,13 +4518,19 @@
     "seeAlso": [
       "appear",
       "look"
-    ]
+    ],
+    "synonyms": [
+      "appear"
+    ],
+    "antonyms": []
   },
   {
     "id": "aece7122-74a4-4c4d-ad2a-ee14b9d4c3f0",
     "word": "become",
     "pronunciation": "/bɪˈkʌm/",
+    "meaning": "trở thành, trở nên",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4043,13 +4558,19 @@
     "note": "become + danh từ — trở thành ai, cái gì\nbecome + tính từ — trở nên thế nào\nWhat became of — chuyện gì đã xảy đến với (What became of him? Ông ấy rồi ra sao; became)\nKhi nói chuyện thường dùng get thay become trước tính từ: \"get tired\".\nQuá khứ phân từ giống từ gốc: \"has become\".",
     "seeAlso": [
       "get"
-    ]
+    ],
+    "synonyms": [
+      "turn into"
+    ],
+    "antonyms": []
   },
   {
     "id": "8534c08e-45bb-494b-9c51-915eec0e07f7",
     "word": "mean",
     "pronunciation": "/miːn/",
+    "meaning": "có nghĩa là; định; xấu tính",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4096,13 +4617,19 @@
       }
     ],
     "note": "I mean — ý tôi là (nói để sửa hoặc giải thích)\nmean to + V — cố ý làm gì\nmean + V-ing — đồng nghĩa với việc phải làm gì\nbe meant to + V — đáng lẽ phải làm gì\nYou mean …? — ý bạn là … à\nHỏi nghĩa: \"What does it mean?\", không nói \"What means it?\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "intend"
+    ],
+    "antonyms": []
   },
   {
     "id": "4dfa6cf3-4922-4fab-bbb6-ece923e67786",
     "word": "hear",
     "pronunciation": "/hɪr/",
+    "meaning": "nghe thấy; được tin",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4138,13 +4665,17 @@
     "seeAlso": [
       "listen",
       "hear from"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "e876feac-8f33-45b9-aaab-302c10725862",
     "word": "move",
     "pronunciation": "/muːv/",
+    "meaning": "di chuyển; chuyển nhà; làm xúc động",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4202,13 +4733,17 @@
     "note": "move to — chuyển đến\nmove in / move out — dọn vào / dọn đi\nmove on — chuyển sang việc khác, bước tiếp\nmove over — nhích sang một bên\nGet a move on — nhanh lên nào (move)\nChuyển nhà chỉ cần nói \"I'm moving\".",
     "seeAlso": [
       "move on"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "ecb745d3-6a25-496a-a754-a883ef6eea44",
     "word": "spend",
     "pronunciation": "/spend/",
+    "meaning": "tiêu (tiền); dành (thời gian)",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4241,13 +4776,19 @@
     },
     "related": [],
     "note": "spend money on — tiêu tiền vào\nspend time on — dành thời gian cho\nspend time + V-ing — dành thời gian làm gì\nspend the night — ở lại qua đêm\nNói \"spend time doing\", không nói \"spend time to do\".\nTiền dùng spend, không dùng use: \"spend money\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "save"
+    ]
   },
   {
     "id": "0bd900b9-599d-40d9-82e4-46c46067111b",
     "word": "continue",
     "pronunciation": "/kənˈtɪnjuː/",
+    "meaning": "tiếp tục",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4282,13 +4823,21 @@
     "note": "continue to + V — tiếp tục làm gì\ncontinue + V-ing — tiếp tục làm gì (hai cách gần như nhau)\ncontinue with — tiếp tục việc gì\nto be continued — còn tiếp\nKhi nói chuyện thường dùng keep + V-ing hoặc go on.",
     "seeAlso": [
       "keep"
+    ],
+    "synonyms": [
+      "carry on"
+    ],
+    "antonyms": [
+      "stop"
     ]
   },
   {
     "id": "5f2ef224-1ca3-42aa-af11-7966b6ccb60f",
     "word": "grow",
     "pronunciation": "/ɡroʊ/",
+    "meaning": "lớn lên; trồng; dần trở nên",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4337,13 +4886,19 @@
     "note": "grow up — lớn lên, trưởng thành\ngrow into — lớn lên thành\ngrow out of — lớn quá không mặc vừa; bỏ được thói quen khi lớn\ngrow old — già đi\nCon người lớn lên dùng grow up; trồng cây, nuôi tóc dùng grow (\"grow your hair\").",
     "seeAlso": [
       "grow up"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "shrink"
     ]
   },
   {
     "id": "ee9f7abc-1d97-451b-9bbd-c40a8f1eb21c",
     "word": "win",
     "pronunciation": "/wɪn/",
+    "meaning": "thắng; giành được",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4392,13 +4947,19 @@
       }
     ],
     "note": "win a prize — trúng giải\nwin at — thắng ở trò gì\nYou can't win them all — không phải lúc nào cũng thắng (win)\nwin thắng trận, giải; beat thắng đối thủ: \"win the game\", \"beat the other team\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "lose"
+    ]
   },
   {
     "id": "5b0746c3-3c64-4117-b605-df58f0b2f48d",
     "word": "love",
     "pronunciation": "/lʌv/",
+    "meaning": "yêu, rất thích; tình yêu",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4450,13 +5011,21 @@
     "note": "love + V-ing — rất thích làm gì\nlove to + V — rất thích làm gì\nI'd love to — tôi rất sẵn lòng (nhận lời mời)\nfall in love with — phải lòng ai\nin love with — đang yêu\nLove, … — thân mến (kết thư cho người thân)\n\"I'd love to\" là đồng ý lời mời; \"I love to\" là nói sở thích.",
     "seeAlso": [
       "like"
+    ],
+    "synonyms": [
+      "adore"
+    ],
+    "antonyms": [
+      "hate"
     ]
   },
   {
     "id": "383015cd-793b-4c62-86db-e51651271d48",
     "word": "sit",
     "pronunciation": "/sɪt/",
+    "meaning": "ngồi",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4491,13 +5060,19 @@
     "note": "sit down — ngồi xuống\nsit up — ngồi thẳng dậy\nsit next to — ngồi cạnh\nsit for an exam — dự thi (Anh-Anh)\nMời ai ngồi lịch sự: \"Please have a seat\".",
     "seeAlso": [
       "stand"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "stand"
     ]
   },
   {
     "id": "d0ad382a-4abb-4ed3-9a95-46fbb7a2e0a0",
     "word": "stand",
     "pronunciation": "/stænd/",
+    "meaning": "đứng; chịu đựng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4534,13 +5109,19 @@
       "can't stand",
       "stand for",
       "stand out"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "sit"
     ]
   },
   {
     "id": "5d2124f1-e091-4bf9-9c47-6da3fda64efb",
     "word": "carry",
     "pronunciation": "/ˈkæri/",
+    "meaning": "mang, xách, bế",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4571,13 +5152,17 @@
       "bring",
       "carry on",
       "carry out"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "151e5f02-6032-453d-9ee2-5e63f5d119b8",
     "word": "hold",
     "pronunciation": "/hoʊld/",
+    "meaning": "cầm, giữ; tổ chức; chứa được",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4620,13 +5205,17 @@
       "keep",
       "carry",
       "hold on"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "03b7ef91-2665-4dca-9743-12e0b7905020",
     "word": "push",
     "pronunciation": "/pʊʃ/",
+    "meaning": "đẩy; bấm (nút); thúc ép",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4667,13 +5256,19 @@
     "note": "push a button — bấm nút (cũng nói press a button)\npush someone to + V — thúc ép ai làm gì\npush back — hoãn lại; phản đối\npush yourself — cố ép bản thân\nCửa ghi PUSH là đẩy vào, PULL là kéo ra.",
     "seeAlso": [
       "pull"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "pull"
     ]
   },
   {
     "id": "f7a2cb43-54d3-45b5-9d24-3fc15ff38632",
     "word": "pull",
     "pronunciation": "/pʊl/",
+    "meaning": "kéo",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4702,13 +5297,19 @@
     "seeAlso": [
       "push",
       "pull over"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "push"
     ]
   },
   {
     "id": "7412cd40-8de2-4de4-993c-7cdd33b60dcb",
     "word": "throw",
     "pronunciation": "/θroʊ/",
+    "meaning": "ném, quăng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4739,13 +5340,21 @@
       "catch",
       "throw away",
       "throw up"
+    ],
+    "synonyms": [
+      "toss"
+    ],
+    "antonyms": [
+      "catch"
     ]
   },
   {
     "id": "4f80123f-9e1e-4901-b1a5-327ba13d2614",
     "word": "fall",
     "pronunciation": "/fɔːl/",
+    "meaning": "ngã, rơi; giảm; mùa thu",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4794,13 +5403,21 @@
       "jump",
       "fall asleep",
       "fall in love"
+    ],
+    "synonyms": [
+      "drop"
+    ],
+    "antonyms": [
+      "rise"
     ]
   },
   {
     "id": "082be2bd-f436-4808-8c40-dd3b022036f3",
     "word": "jump",
     "pronunciation": "/dʒʌmp/",
+    "meaning": "nhảy; cú nhảy",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4838,13 +5455,19 @@
     "note": "jump over — nhảy qua\njump into — nhảy vào; lao vào làm\njump to conclusions — vội kết luận\njump the queue — chen hàng\njump là nhảy bật lên; dance là nhảy múa.",
     "seeAlso": [
       "fall"
-    ]
+    ],
+    "synonyms": [
+      "leap"
+    ],
+    "antonyms": []
   },
   {
     "id": "1844ed52-7d7f-4fdc-acb1-5283ce3a5b52",
     "word": "touch",
     "pronunciation": "/tʌtʃ/",
+    "meaning": "chạm vào; làm xúc động",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4893,13 +5516,17 @@
       }
     ],
     "note": "keep in touch — giữ liên lạc\nget in touch with — liên lạc với\nlose touch — mất liên lạc\ntouch on — đề cập sơ qua\n\"Keep in touch!\" là lời chào khi chia tay lâu ngày.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "db766ad7-a184-4bc9-8015-596addd9ae58",
     "word": "point",
     "pronunciation": "/pɔɪnt/",
+    "meaning": "chỉ tay; ý, mục đích",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4935,13 +5562,17 @@
     },
     "related": [],
     "note": "point at — chỉ vào\npoint to — chỉ về phía; cho thấy\npoint out — chỉ ra\nWhat's the point? — làm thế để làm gì\nThat's not the point — vấn đề không phải ở đó (point)\non the point of + V-ing — sắp sửa làm gì\n\"I see your point\" là tôi hiểu ý bạn.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "86590807-69f4-4386-bf6f-f624e3d49d4c",
     "word": "pass",
     "pronunciation": "/pæs/",
+    "meaning": "đưa cho; đi ngang qua; đậu (kỳ thi)",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -4994,13 +5625,19 @@
       "fail",
       "pass away",
       "pass out"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "fail"
     ]
   },
   {
     "id": "cf8e7ccd-96fc-446a-9f03-05b153974ddf",
     "word": "return",
     "pronunciation": "/rɪˈtɜːrn/",
+    "meaning": "quay lại; trả lại",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5044,13 +5681,20 @@
     "note": "return to — quay lại nơi nào, việc gì\nreturn something to — trả cái gì cho\nreturn a call — gọi lại\nin return for — để đáp lại\nMany happy returns — chúc mừng sinh nhật (returns)\nKhông nói \"return back\" vì return đã có nghĩa \"lại\".",
     "seeAlso": [
       "come back"
-    ]
+    ],
+    "synonyms": [
+      "come back",
+      "give back"
+    ],
+    "antonyms": []
   },
   {
     "id": "1c83a69d-b461-4145-b177-dfcfad4e55a8",
     "word": "reach",
     "pronunciation": "/riːtʃ/",
+    "meaning": "đến được; với tay lấy; liên lạc",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5091,13 +5735,17 @@
     "note": "reach for — với tay lấy\nreach out to — chủ động liên hệ\nreach an agreement — đạt được thỏa thuận\nout of reach — ngoài tầm với\nreach đi thẳng với nơi đến, không cần at hay to: \"reach the station\".",
     "seeAlso": [
       "arrive"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "746ec9e6-7387-46c0-8fd1-b63a9be59407",
     "word": "cut",
     "pronunciation": "/kʌt/",
+    "meaning": "cắt; cắt giảm; vết cắt",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5140,13 +5788,17 @@
     "note": "cut off — cắt đứt, ngắt\ncut down on — bớt, giảm (đường, thuốc lá)\ncut out — cắt ra; bỏ hẳn\ncut in — chen ngang\nĐi cắt tóc thì nói \"get a haircut\".\ncut ba dạng giống nhau: cut, cut, cut. Nói \"I had my hair cut\" khi nhờ thợ cắt.",
     "seeAlso": [
       "cut down on"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "000705d3-2f95-4b44-b8b3-a05e2249dedb",
     "word": "fill",
     "pronunciation": "/fɪl/",
+    "meaning": "đổ đầy; điền",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5182,13 +5834,19 @@
     "seeAlso": [
       "empty",
       "fill in"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "empty"
     ]
   },
   {
     "id": "aebb8e7a-465b-4790-9985-86fb8e2afd08",
     "word": "clean",
     "pronunciation": "/kliːn/",
+    "meaning": "dọn dẹp, làm sạch; sạch sẽ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5224,13 +5882,19 @@
     },
     "related": [],
     "note": "clean up — dọn dẹp\nclean out — dọn sạch bên trong\ndo the cleaning — làm việc dọn dẹp\nkeep something clean — giữ cái gì sạch sẽ\nclean là lau dọn cho sạch; wash là rửa bằng nước; tidy là xếp cho gọn.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "dirty"
+    ]
   },
   {
     "id": "6324cfc3-081f-4060-a100-9ad423e3849b",
     "word": "cook",
     "pronunciation": "/kʊk/",
+    "meaning": "nấu ăn; đầu bếp",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5266,13 +5930,17 @@
     },
     "related": [],
     "note": "cook for — nấu cho ai\ndo the cooking — lo việc nấu nướng\nhome cooking — món nhà nấu\ncook là người nấu; cooker là cái bếp, nồi (không phải người).",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "5add4192-1398-4559-8cdd-72390a6e6637",
     "word": "draw",
     "pronunciation": "/drɔː/",
+    "meaning": "vẽ; thu hút; trận hòa",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5322,13 +5990,17 @@
       }
     ],
     "note": "draw a picture — vẽ tranh\ndraw attention to — thu hút chú ý đến\ndraw a conclusion — rút ra kết luận\ndraw the curtains — kéo rèm\ndraw là vẽ nét bằng bút; paint là vẽ bằng màu, sơn.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "787fb458-12f9-4521-9dc3-f94b47aa6d70",
     "word": "enjoy",
     "pronunciation": "/ɪnˈdʒɔɪ/",
+    "meaning": "thích thú, tận hưởng",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5364,13 +6036,21 @@
     "seeAlso": [
       "like",
       "love"
+    ],
+    "synonyms": [
+      "like"
+    ],
+    "antonyms": [
+      "dislike"
     ]
   },
   {
     "id": "52761d8e-517f-4002-aa35-c774250d3e09",
     "word": "laugh",
     "pronunciation": "/læf/",
+    "meaning": "cười thành tiếng; tiếng cười",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5408,13 +6088,19 @@
     "note": "laugh at — cười (điều gì); cười nhạo\nlaugh out loud — cười to (viết tắt LOL)\nburst out laughing — phá lên cười\nhave a good laugh — được một trận cười\n\"Don't laugh at me\" là đừng cười nhạo tôi.",
     "seeAlso": [
       "smile"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "cry"
     ]
   },
   {
     "id": "b96e030c-a7cd-47de-9f15-935d37064355",
     "word": "smile",
     "pronunciation": "/smaɪl/",
+    "meaning": "mỉm cười; nụ cười",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5451,13 +6137,19 @@
     "note": "smile at — mỉm cười với\nwith a smile — với nụ cười\nsmile là cười mỉm không thành tiếng; laugh là cười thành tiếng.",
     "seeAlso": [
       "laugh"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "frown"
     ]
   },
   {
     "id": "0ada4e95-84a2-46de-953c-adbad53bfad3",
     "word": "worry",
     "pronunciation": "/ˈwɜːri/",
+    "meaning": "lo lắng; mối lo",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5492,13 +6184,21 @@
     },
     "related": [],
     "note": "worry about — lo lắng về\nbe worried about — đang lo về\nDon't worry about it — đừng bận tâm, không sao đâu\nNo worries — không có gì (thân mật)\n\"I'm worried\" tả cảm giác lúc này; \"I worry\" tả thói hay lo.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "concern"
+    ],
+    "antonyms": [
+      "relax"
+    ]
   },
   {
     "id": "aeaf50c4-311a-4afc-adc8-6abbbdafd921",
     "word": "wish",
     "pronunciation": "/wɪʃ/",
+    "meaning": "ước; chúc",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5542,13 +6242,19 @@
     "note": "I wish I + quá khứ đơn — ước gì (trái với hiện tại)\nI wish I had + phân từ — ước gì đã (tiếc chuyện đã qua)\nwish someone something — chúc ai điều gì\nBest wishes — lời chúc tốt đẹp (cuối thư; wishes)\nSau wish (ước) lùi thì: \"I wish I knew\", không nói \"I wish I know\".\nChúc người khác dùng wish + danh từ; mong điều có thể xảy ra dùng hope.",
     "seeAlso": [
       "hope"
-    ]
+    ],
+    "synonyms": [
+      "hope"
+    ],
+    "antonyms": []
   },
   {
     "id": "d3d0024a-b3ee-4a74-9b3c-086d8013c700",
     "word": "invite",
     "pronunciation": "/ɪnˈvaɪt/",
+    "meaning": "mời",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5581,13 +6287,17 @@
       }
     ],
     "note": "invite someone to + nơi, sự kiện — mời ai đến\ninvite someone to + V — mời ai làm gì\ninvite someone over — mời ai qua nhà\nThanks for inviting me — cảm ơn vì đã mời (inviting)\nLời mời là invitation; khi nói thân mật có người gọi là invite.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "17d3781f-f8eb-4312-a066-d36ae1730edf",
     "word": "join",
     "pronunciation": "/dʒɔɪn/",
+    "meaning": "tham gia, gia nhập; nối lại",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5626,13 +6336,21 @@
     },
     "related": [],
     "note": "join a club — vào câu lạc bộ\njoin us — tham gia cùng chúng tôi\njoin in — cùng tham gia vào\njoin vs take part in — join đi với nhóm, người; take part in đi với hoạt động (join)\nKhông nói \"join to\": nói \"join the team\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "connect"
+    ],
+    "antonyms": [
+      "leave"
+    ]
   },
   {
     "id": "89c7872f-71ff-4964-91c9-1e18d557f322",
     "word": "realize",
     "pronunciation": "/ˈriːəlaɪz/",
+    "meaning": "nhận ra; thực hiện (ước mơ)",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5660,13 +6378,17 @@
     "note": "realize that — nhận ra rằng\nI didn't realize — tôi không để ý, tôi không biết\nrealize a dream — thực hiện được ước mơ\nrealize là vỡ ra, hiểu ra; notice là để mắt thấy.\nAnh-Anh thường viết realise.",
     "seeAlso": [
       "notice"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "2f6b6b50-21b0-499e-aeb3-50cee1e3f39d",
     "word": "notice",
     "pronunciation": "/ˈnoʊtɪs/",
+    "meaning": "để ý thấy; thông báo",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5703,13 +6425,21 @@
     "note": "notice someone + V-ing — để ý thấy ai đang làm gì\ntake notice of — chú ý đến\ngive notice — báo trước (nghỉ việc, chuyển nhà)\non short notice — báo gấp\nnotice là tình cờ để ý thấy; realize là hiểu ra trong đầu.",
     "seeAlso": [
       "realize"
+    ],
+    "synonyms": [
+      "observe"
+    ],
+    "antonyms": [
+      "ignore"
     ]
   },
   {
     "id": "862248df-88fb-4592-b983-eaf810026f32",
     "word": "prefer",
     "pronunciation": "/prɪˈfɜːr/",
+    "meaning": "thích hơn",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5744,13 +6474,19 @@
     "note": "prefer A to B — thích A hơn B\nprefer to + V — thích làm gì hơn\nprefer + V-ing — thích việc gì hơn\nwould prefer — muốn hơn (lịch sự): \"I'd prefer to stay.\"\n\"would rather + V\" cũng có nghĩa như \"would prefer to\".\nSo sánh hai thứ dùng to, không dùng than: \"prefer tea to coffee\".",
     "seeAlso": [
       "like"
-    ]
+    ],
+    "synonyms": [
+      "favor"
+    ],
+    "antonyms": []
   },
   {
     "id": "ee921ae2-df91-4ba4-929f-2d5f49eab1e3",
     "word": "belong",
     "pronunciation": "/bɪˈlɔːŋ/",
+    "meaning": "thuộc về; hòa nhập",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5790,13 +6526,17 @@
       }
     ],
     "note": "belong to — thuộc về ai; là thành viên của\nbelong in — nên nằm ở đâu\nI feel like I belong here — tôi thấy mình thuộc về nơi này (belong)\nKhông dùng dạng đang diễn ra: nói \"It belongs to me\", không nói \"It is belonging to me\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "650be4b9-0193-406a-ad68-decbe040a3a1",
     "word": "look",
     "pronunciation": "/lʊk/",
+    "meaning": "nhìn; trông có vẻ",
     "topic": "daily",
+    "group": "Everyday verbs",
     "images": [],
     "senses": [
       {
@@ -5847,13 +6587,17 @@
       "look up",
       "look into",
       "look out"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "4d3ae3ac-6a68-4dff-87a5-b05fe82dc7cf",
     "word": "check",
     "pronunciation": "/tʃek/",
+    "meaning": "kiểm tra; hóa đơn",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -5893,13 +6637,19 @@
     "seeAlso": [
       "check in",
       "check out"
-    ]
+    ],
+    "synonyms": [
+      "examine"
+    ],
+    "antonyms": []
   },
   {
     "id": "b1a9dac0-00f1-480f-b5b3-36f5f2f9d8e3",
     "word": "fix",
     "pronunciation": "/fɪks/",
+    "meaning": "sửa chữa; ấn định",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -5941,13 +6691,21 @@
     },
     "related": [],
     "note": "fix a bug — sửa lỗi phần mềm\nfix an error — sửa lỗi\nquick fix — cách chữa tạm\nfix up — sửa sang; thu xếp\nNgười Mỹ cũng dùng fix cho nấu nhanh: \"I'll fix you a sandwich\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "repair"
+    ],
+    "antonyms": [
+      "break"
+    ]
   },
   {
     "id": "2dbb32a2-a44d-48a0-9eac-e77b1926c4c2",
     "word": "change",
     "pronunciation": "/tʃeɪndʒ/",
+    "meaning": "thay đổi; thay (đồ); tiền thối",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -5993,13 +6751,17 @@
     "note": "change to — đổi sang\nchange into — biến thành; thay đồ khác\nchange your mind — đổi ý\nmake a change — tạo sự thay đổi\nfor a change — để đổi gió\nchange (tiền thối, tiền lẻ) không đếm được.",
     "seeAlso": [
       "update"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "8a19982d-ce32-410d-be29-5d801299c0f6",
     "word": "update",
     "pronunciation": "/ˌʌpˈdeɪt/",
+    "meaning": "cập nhật; bản cập nhật",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6035,13 +6797,17 @@
     },
     "related": [],
     "note": "keep someone updated — cập nhật tình hình cho ai (updated)\nupdate someone on — báo cho ai về tiến độ\nan update on — tin mới về\nĐộng từ nhấn âm sau /ʌpˈdeɪt/, danh từ nhấn âm đầu /ˈʌpdeɪt/.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "1c850e30-d7e4-43e8-b0f8-4248fe2c936d",
     "word": "create",
     "pronunciation": "/kriˈeɪt/",
+    "meaning": "tạo ra",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6082,13 +6848,21 @@
     "note": "create an account — tạo tài khoản\ncreate a file — tạo tệp\ncreate problems — gây rắc rối\ncreate là tạo ra cái mới (trang trọng); make dùng rộng hơn trong đời thường.",
     "seeAlso": [
       "make"
+    ],
+    "synonyms": [
+      "make"
+    ],
+    "antonyms": [
+      "delete"
     ]
   },
   {
     "id": "39544f37-0c88-40d4-988e-8ef3434c9644",
     "word": "delete",
     "pronunciation": "/dɪˈliːt/",
+    "meaning": "xóa",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6116,13 +6890,21 @@
     "note": "delete a file — xóa tệp\ndelete from — xóa khỏi\naccidentally deleted — lỡ tay xóa (deleted)\ndelete dùng cho dữ liệu, chữ viết; remove là gỡ, lấy ra nói chung.",
     "seeAlso": [
       "remove"
+    ],
+    "synonyms": [
+      "remove"
+    ],
+    "antonyms": [
+      "create"
     ]
   },
   {
     "id": "b5996849-b98d-4c5c-a34f-ac2c1ec0ecda",
     "word": "add",
     "pronunciation": "/æd/",
+    "meaning": "thêm vào; cộng",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6176,13 +6958,19 @@
     "note": "add something to — thêm cái gì vào\nadd up — cộng lại; nghe hợp lý (\"It doesn't add up.\")\nadd to + danh từ — làm tăng thêm\nMuốn nói \"ngoài ra\" thì dùng \"in addition\".\nNói \"add A to B\", không dùng into trong đa số trường hợp.",
     "seeAlso": [
       "remove"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "remove"
     ]
   },
   {
     "id": "b61d7c06-cb5d-4161-95a8-dc3898904325",
     "word": "remove",
     "pronunciation": "/rɪˈmuːv/",
+    "meaning": "gỡ bỏ, loại bỏ",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6218,13 +7006,21 @@
     "seeAlso": [
       "add",
       "delete"
+    ],
+    "synonyms": [
+      "delete"
+    ],
+    "antonyms": [
+      "add"
     ]
   },
   {
     "id": "a274087b-f0e8-4c1d-b450-ea91f2757543",
     "word": "build",
     "pronunciation": "/bɪld/",
+    "meaning": "xây dựng; bản dựng",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6267,13 +7063,21 @@
     },
     "related": [],
     "note": "build up — tích lũy, gây dựng dần\nbuild on — phát triển tiếp dựa trên\nbe built with — được làm bằng (công nghệ, vật liệu)\nbuild trust — xây dựng lòng tin\nTrong IT, \"a build\" là một bản đóng gói phần mềm.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "construct"
+    ],
+    "antonyms": [
+      "destroy"
+    ]
   },
   {
     "id": "2ab6ba7d-5947-4682-af80-f195d9ef4aa8",
     "word": "test",
     "pronunciation": "/test/",
+    "meaning": "kiểm thử, thử nghiệm; bài kiểm tra",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6312,13 +7116,17 @@
     "seeAlso": [
       "check",
       "review"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "485dc124-e6bb-486b-9db5-8c4fab9faaa2",
     "word": "deploy",
     "pronunciation": "/dɪˈplɔɪ/",
+    "meaning": "triển khai",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6359,13 +7167,17 @@
     "note": "deploy to production — đưa lên môi trường thật\ndeploy a new version — triển khai bản mới\ndeploy là đưa phần mềm lên máy chủ để chạy; release là công bố cho người dùng.",
     "seeAlso": [
       "release"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "1d64bd93-cd62-4456-824e-cd5b684ee97f",
     "word": "release",
     "pronunciation": "/rɪˈliːs/",
+    "meaning": "phát hành; thả ra",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6409,13 +7221,20 @@
     "note": "release date — ngày phát hành\nrelease a statement — ra thông cáo\npress release — thông cáo báo chí\nnew release — sản phẩm mới ra mắt",
     "seeAlso": [
       "deploy"
-    ]
+    ],
+    "synonyms": [
+      "publish",
+      "free"
+    ],
+    "antonyms": []
   },
   {
     "id": "44988918-5650-474f-920f-e5d74b6bf86b",
     "word": "review",
     "pronunciation": "/rɪˈvjuː/",
+    "meaning": "xem xét lại; đánh giá",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6454,13 +7273,19 @@
     "seeAlso": [
       "check",
       "test"
-    ]
+    ],
+    "synonyms": [
+      "check"
+    ],
+    "antonyms": []
   },
   {
     "id": "6b421549-4dff-4103-a260-ff844dd8c7e8",
     "word": "share",
     "pronunciation": "/ʃer/",
+    "meaning": "chia sẻ; phần chia",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6503,13 +7328,17 @@
     },
     "related": [],
     "note": "share something with — chia sẻ cái gì với ai\nshare a link — gửi đường dẫn\nshare your screen — chia sẻ màn hình\nfair share — phần công bằng\nshare the cost — chia tiền",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "03d33304-6ed0-4659-9a29-06ff6024beee",
     "word": "discuss",
     "pronunciation": "/dɪˈskʌs/",
+    "meaning": "thảo luận",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6544,13 +7373,19 @@
     "note": "discuss something with — bàn việc gì với ai\n\"under discussion\" là đang được bàn.\nKhông có about sau discuss: nói \"discuss the plan\", không nói \"discuss about the plan\".",
     "seeAlso": [
       "talk"
-    ]
+    ],
+    "synonyms": [
+      "talk about"
+    ],
+    "antonyms": []
   },
   {
     "id": "f1cfbca3-1f1c-4696-b59c-a2364d95753a",
     "word": "decide",
     "pronunciation": "/dɪˈsaɪd/",
+    "meaning": "quyết định",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6586,13 +7421,19 @@
     "seeAlso": [
       "choose",
       "plan"
-    ]
+    ],
+    "synonyms": [
+      "make up your mind"
+    ],
+    "antonyms": []
   },
   {
     "id": "8d7e66dd-7fe2-4a25-a746-e05b3537164c",
     "word": "plan",
     "pronunciation": "/plæn/",
+    "meaning": "lên kế hoạch; kế hoạch",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6632,13 +7473,17 @@
     "seeAlso": [
       "decide",
       "prepare"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "2fadd0d2-2d84-461c-a5bf-d501f565c79b",
     "word": "prepare",
     "pronunciation": "/prɪˈper/",
+    "meaning": "chuẩn bị",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6674,13 +7519,19 @@
     "seeAlso": [
       "get ready",
       "plan"
-    ]
+    ],
+    "synonyms": [
+      "get ready"
+    ],
+    "antonyms": []
   },
   {
     "id": "8f34b1de-12bb-43ae-a7dc-de7d74c29eb0",
     "word": "report",
     "pronunciation": "/rɪˈpɔːrt/",
+    "meaning": "báo cáo, tường thuật; bản báo cáo",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6715,13 +7566,17 @@
     },
     "related": [],
     "note": "report to — báo cáo cho ai; làm việc dưới quyền ai\nreport on — đưa tin, báo cáo về\nwrite a report — viết báo cáo\nbug report — báo lỗi\n\"I report to Mai\" là Mai là sếp trực tiếp của tôi.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "eca4eb74-6f11-4c06-bb02-78a305d877f9",
     "word": "explain",
     "pronunciation": "/ɪkˈspleɪn/",
+    "meaning": "giải thích",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6757,13 +7612,19 @@
     "seeAlso": [
       "describe",
       "show"
-    ]
+    ],
+    "synonyms": [
+      "clarify"
+    ],
+    "antonyms": []
   },
   {
     "id": "0389348d-8447-4f99-aa15-e4305ddbd19c",
     "word": "show",
     "pronunciation": "/ʃoʊ/",
+    "meaning": "cho xem, chỉ cho; chương trình",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6804,13 +7665,19 @@
       "explain",
       "show up",
       "show off"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "hide"
     ]
   },
   {
     "id": "eb4ce59b-1a99-427a-9dc5-44d30b45795b",
     "word": "improve",
     "pronunciation": "/ɪmˈpruːv/",
+    "meaning": "cải thiện",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6845,13 +7712,21 @@
     "note": "improve on — làm tốt hơn (kết quả trước đó)\nimprove your skills — nâng cao kỹ năng\nNói \"improve my English\", không cần \"more\" đi kèm.",
     "seeAlso": [
       "increase"
+    ],
+    "synonyms": [
+      "get better"
+    ],
+    "antonyms": [
+      "get worse"
     ]
   },
   {
     "id": "cd7adb31-9969-4783-8875-3e8188c158b7",
     "word": "support",
     "pronunciation": "/səˈpɔːrt/",
+    "meaning": "hỗ trợ, ủng hộ",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6899,13 +7774,22 @@
     "note": "tech support — hỗ trợ kỹ thuật\ncustomer support — chăm sóc khách hàng\nin support of — ủng hộ\nsupport a team — cổ vũ một đội\nsupport không có nghĩa \"chịu đựng\"; nói \"I can't stand it\".",
     "seeAlso": [
       "help"
+    ],
+    "synonyms": [
+      "help",
+      "back"
+    ],
+    "antonyms": [
+      "oppose"
     ]
   },
   {
     "id": "73776bb5-af25-4a5b-9ef5-6fa9401aad60",
     "word": "manage",
     "pronunciation": "/ˈmænɪdʒ/",
+    "meaning": "quản lý; xoay xở được",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -6953,13 +7837,21 @@
     "note": "manage to + V — xoay xở làm được việc gì\nmanage time — quản lý thời gian\nCan you manage? — bạn làm nổi không\n\"I managed to do it\" nhấn vào việc đã làm được dù khó.",
     "seeAlso": [
       "handle"
+    ],
+    "synonyms": [
+      "run"
+    ],
+    "antonyms": [
+      "fail"
     ]
   },
   {
     "id": "21c47cb2-def7-495c-9a0e-045b58b48c78",
     "word": "handle",
     "pronunciation": "/ˈhændəl/",
+    "meaning": "xử lý; tay cầm",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7004,13 +7896,19 @@
     "seeAlso": [
       "deal with",
       "manage"
-    ]
+    ],
+    "synonyms": [
+      "deal with"
+    ],
+    "antonyms": []
   },
   {
     "id": "d5ec19b7-c006-4814-a0d1-4881da1119ec",
     "word": "solve",
     "pronunciation": "/sɑːlv/",
+    "meaning": "giải quyết",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7046,13 +7944,17 @@
     "seeAlso": [
       "fix",
       "figure out"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "fc1eae43-b259-4105-9123-d07995375a5a",
     "word": "set up",
     "pronunciation": "/set ʌp/",
+    "meaning": "thiết lập, cài đặt; thành lập",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7085,13 +7987,19 @@
     "note": "set up an account — lập tài khoản\nset up a meeting — xếp lịch họp\nset something up — cài đặt, sắp đặt cái gì\nĐại từ đứng giữa: nói \"set it up\".\nDanh từ viết liền là setup (\"the setup of the server\").",
     "seeAlso": [
       "create"
-    ]
+    ],
+    "synonyms": [
+      "install"
+    ],
+    "antonyms": []
   },
   {
     "id": "89684ef9-a9c2-4269-b018-1765b95d3b95",
     "word": "log in",
     "pronunciation": "/lɔːɡ ɪn/",
+    "meaning": "đăng nhập",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7119,13 +8027,21 @@
     "note": "log in to — đăng nhập vào\nCũng viết \"log into\" (into viết liền).\nCũng nói \"sign in\".\nDanh từ và tính từ viết liền là login (\"your login details\").",
     "seeAlso": [
       "log out"
+    ],
+    "synonyms": [
+      "sign in"
+    ],
+    "antonyms": [
+      "log out"
     ]
   },
   {
     "id": "747ced1b-613e-447a-b90c-202bdc0e464f",
     "word": "log out",
     "pronunciation": "/lɔːɡ aʊt/",
+    "meaning": "đăng xuất",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7153,13 +8069,21 @@
     "note": "log out of — đăng xuất khỏi\nlog someone out — làm ai bị đăng xuất\nCũng nói \"sign out\".\nDùng of, không dùng from: \"log out of the system\".",
     "seeAlso": [
       "log in"
+    ],
+    "synonyms": [
+      "sign out"
+    ],
+    "antonyms": [
+      "log in"
     ]
   },
   {
     "id": "1c40afc3-f5ac-42ec-8987-b41a2547a668",
     "word": "upload",
     "pronunciation": "/ˌʌpˈloʊd/",
+    "meaning": "tải lên",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7197,13 +8121,19 @@
     "note": "upload something to — tải cái gì lên đâu\nupload là tải lên; download là tải xuống.",
     "seeAlso": [
       "download"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "download"
     ]
   },
   {
     "id": "615cefa2-3319-45cc-bfd1-2b3d4fd11bd7",
     "word": "download",
     "pronunciation": "/ˌdaʊnˈloʊd/",
+    "meaning": "tải xuống",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7241,13 +8171,19 @@
     "note": "download something from — tải cái gì từ đâu\ndownload là tải xuống; upload là tải lên.",
     "seeAlso": [
       "upload"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "upload"
     ]
   },
   {
     "id": "24cb8c9b-f2f4-49db-b919-61e1cf5635c6",
     "word": "save",
     "pronunciation": "/seɪv/",
+    "meaning": "lưu; tiết kiệm; cứu",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7296,13 +8232,22 @@
     "seeAlso": [
       "keep",
       "save up"
+    ],
+    "synonyms": [
+      "rescue"
+    ],
+    "antonyms": [
+      "waste",
+      "delete"
     ]
   },
   {
     "id": "72412eb1-c0f0-41bc-916f-bfad3fecc6e6",
     "word": "load",
     "pronunciation": "/loʊd/",
+    "meaning": "tải (trang, dữ liệu); chất hàng; khối lượng",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7344,13 +8289,19 @@
     },
     "related": [],
     "note": "load up — chất đầy\nloads of — rất nhiều (thân mật, loads)\nwork load — khối lượng công việc (load)\nload là nạp dữ liệu để hiện ra; download là chép về máy.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "unload"
+    ]
   },
   {
     "id": "4771bbd3-9e05-4d5d-999c-0e732e90f052",
     "word": "run",
     "pronunciation": "/rʌn/",
+    "meaning": "chạy; vận hành; điều hành",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7404,13 +8355,17 @@
       "run out of",
       "walk",
       "run into"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "b02c5b17-adbd-49f8-99e7-9c446278f937",
     "word": "stop",
     "pronunciation": "/stɑːp/",
+    "meaning": "dừng lại; trạm dừng",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7449,13 +8404,20 @@
     "seeAlso": [
       "start",
       "stop by"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "start",
+      "continue"
     ]
   },
   {
     "id": "4c0e115f-5a24-4765-a8bf-2719c8e693a8",
     "word": "fail",
     "pronunciation": "/feɪl/",
+    "meaning": "thất bại; hỏng; trượt",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7503,13 +8465,20 @@
     "note": "fail to + V — không làm được, không làm việc cần làm\nfail an exam — thi trượt\nwithout fail — chắc chắn, không sót lần nào\nNói \"fail the exam\", không nói \"fail in the exam\" trong văn nói hằng ngày.",
     "seeAlso": [
       "pass"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "succeed",
+      "pass"
     ]
   },
   {
     "id": "941ca866-4297-468b-b25c-5c077e8e40e1",
     "word": "break",
     "pronunciation": "/breɪk/",
+    "meaning": "làm vỡ, làm hỏng; giờ nghỉ",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7556,13 +8525,21 @@
       "break down",
       "break up",
       "break into"
+    ],
+    "synonyms": [
+      "damage"
+    ],
+    "antonyms": [
+      "fix"
     ]
   },
   {
     "id": "f668eaef-e18c-4892-aa1c-fc9032398aee",
     "word": "offer",
     "pronunciation": "/ˈɔːfər/",
+    "meaning": "đề nghị, mời; ưu đãi",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7600,13 +8577,21 @@
     "note": "offer to + V — đề nghị được làm gì cho ai\noffer someone something — mời, đề nghị ai cái gì\nmake an offer — đưa ra đề nghị, trả giá\njob offer — lời mời làm việc\non offer — đang giảm giá, đang được cung cấp\noffer là mình sẵn lòng làm; suggest là gợi ý ai đó làm.",
     "seeAlso": [
       "suggest"
+    ],
+    "synonyms": [
+      "provide"
+    ],
+    "antonyms": [
+      "refuse"
     ]
   },
   {
     "id": "66efefc5-bafd-426d-8310-19cb1e534a75",
     "word": "consider",
     "pronunciation": "/kənˈsɪdər/",
+    "meaning": "cân nhắc; coi là",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7653,13 +8638,21 @@
     "note": "consider + V-ing — cân nhắc việc làm gì\nconsider someone as — coi ai là\nall things considered — xét mọi mặt (considered)\nSau consider dùng V-ing, không dùng to V: \"consider changing\".",
     "seeAlso": [
       "think"
+    ],
+    "synonyms": [
+      "think about"
+    ],
+    "antonyms": [
+      "ignore"
     ]
   },
   {
     "id": "ded7ea60-bb77-4eb1-a4b1-e837a7b836de",
     "word": "allow",
     "pronunciation": "/əˈlaʊ/",
+    "meaning": "cho phép",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7691,13 +8684,22 @@
     },
     "related": [],
     "note": "allow someone to + V — cho phép ai làm gì\nallow + V-ing — cho phép việc gì (\"We don't allow smoking.\")\nbe allowed to + V — được phép làm gì\nallow for — tính đến, trừ hao\nPhải có người trước to V: \"allow me to go\", không nói \"allow to go\".\nlet cùng nghĩa nhưng không có to: \"let me go\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "let",
+      "permit"
+    ],
+    "antonyms": [
+      "forbid"
+    ]
   },
   {
     "id": "5010efc8-b06a-4c44-a470-78f6e969b487",
     "word": "include",
     "pronunciation": "/ɪnˈkluːd/",
+    "meaning": "bao gồm",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7732,13 +8734,21 @@
     "note": "including — kể cả, bao gồm cả\ninclude something in — đưa cái gì vào\nbe included in — nằm trong\nIs breakfast included? — giá có gồm bữa sáng chưa (included)",
     "seeAlso": [
       "add"
+    ],
+    "synonyms": [
+      "contain"
+    ],
+    "antonyms": [
+      "exclude"
     ]
   },
   {
     "id": "f4b32ce0-0cf2-452f-9597-1f1132407d83",
     "word": "lead",
     "pronunciation": "/liːd/",
+    "meaning": "dẫn dắt; dẫn đến",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7795,13 +8805,19 @@
     "note": "lead to — dẫn đến\nlead a team — dẫn dắt nhóm\ntake the lead — đứng ra chủ trì\nlead the way — đi trước dẫn đường\nDanh từ lead (chì) đọc /led/.",
     "seeAlso": [
       "manage"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "follow"
     ]
   },
   {
     "id": "724e536c-29b8-4758-a769-2f041156aa5e",
     "word": "agree",
     "pronunciation": "/əˈɡriː/",
+    "meaning": "đồng ý",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7846,13 +8862,21 @@
       }
     ],
     "note": "agree with — đồng tình với ai, ý kiến nào\nagree to + V — đồng ý làm gì\nagree on — thống nhất về\nI couldn't agree more — tôi hoàn toàn đồng ý (agree)\nagree là động từ: nói \"I agree\", không nói \"I am agree\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "accept"
+    ],
+    "antonyms": [
+      "disagree"
+    ]
   },
   {
     "id": "247ddfe5-06e8-46cd-b6b2-57bfa523b7fe",
     "word": "suggest",
     "pronunciation": "/səˈdʒest/",
+    "meaning": "đề xuất, gợi ý; cho thấy",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7894,13 +8918,19 @@
     "note": "suggest + V-ing — đề xuất làm gì\nsuggest that someone + V — đề nghị ai nên làm gì (\"I suggest that he go.\")\nsuggest something to — gợi ý cái gì cho ai\nKhông nói \"suggest someone to do\"; nói \"suggest that someone do\".",
     "seeAlso": [
       "offer"
-    ]
+    ],
+    "synonyms": [
+      "propose"
+    ],
+    "antonyms": []
   },
   {
     "id": "da35a771-1a9a-4ed0-aedf-ac461a5628ca",
     "word": "increase",
     "pronunciation": "/ɪnˈkriːs/",
+    "meaning": "tăng; sự tăng",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7937,13 +8967,21 @@
     "note": "increase by + con số — tăng thêm bao nhiêu\nincrease to + con số — tăng lên mức nào\nan increase in — sự tăng về\non the increase — đang tăng\nĐộng từ nhấn âm sau, danh từ nhấn âm đầu /ˈɪnkriːs/.",
     "seeAlso": [
       "decrease"
+    ],
+    "synonyms": [
+      "rise"
+    ],
+    "antonyms": [
+      "decrease"
     ]
   },
   {
     "id": "d13c9532-a2bd-4610-b874-1fb2f7c2332a",
     "word": "decrease",
     "pronunciation": "/dɪˈkriːs/",
+    "meaning": "giảm; sự giảm",
     "topic": "work",
+    "group": "Work and IT",
     "images": [],
     "senses": [
       {
@@ -7980,13 +9018,21 @@
     "note": "decrease by + con số — giảm đi bao nhiêu\ndecrease to + con số — giảm xuống mức nào\na decrease in — sự giảm về\nKhi nói chuyện thường dùng go down thay cho decrease.",
     "seeAlso": [
       "increase"
+    ],
+    "synonyms": [
+      "reduce"
+    ],
+    "antonyms": [
+      "increase"
     ]
   },
   {
     "id": "159b64b0-02ad-4a96-b15f-17bfe865fd34",
     "word": "travel",
     "pronunciation": "/ˈtrævəl/",
+    "meaning": "đi du lịch, đi lại; việc đi lại",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8026,13 +9072,17 @@
       }
     ],
     "note": "travel to — đi đến đâu\ntravel by — đi bằng phương tiện gì\ntravel around — đi vòng quanh\nAnh-Anh viết travelled, travelling (hai chữ l).\n\"travel\" không đếm được; một chuyến đi là \"a trip\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "1de4793b-6ad6-4e59-85dc-4ad330b2f281",
     "word": "visit",
     "pronunciation": "/ˈvɪzɪt/",
+    "meaning": "thăm, ghé thăm; chuyến thăm",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8074,13 +9124,17 @@
       }
     ],
     "note": "visit a website — vào một trang web\npay a visit to — ghé thăm\non a visit — đang đi thăm\nKhông nói \"visit to someone\" khi là động từ: \"visit my friend\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "b28669b0-3cc6-4c23-a255-49d621a1c858",
     "word": "book",
     "pronunciation": "/bʊk/",
+    "meaning": "đặt trước; quyển sách",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8122,13 +9176,21 @@
       }
     ],
     "note": "book a ticket — đặt vé\nbook a table — đặt bàn\nbe fully booked — đã kín chỗ\nbook in advance — đặt trước\n\"make a booking\" và \"make a reservation\" cùng nghĩa với book.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "reserve"
+    ],
+    "antonyms": [
+      "cancel"
+    ]
   },
   {
     "id": "90f1dc9a-e340-400c-8d16-24d70f896876",
     "word": "cancel",
     "pronunciation": "/ˈkænsəl/",
+    "meaning": "hủy",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8161,13 +9223,22 @@
       }
     ],
     "note": "cancel a subscription — hủy gói đăng ký\ncancel an order — hủy đơn\n\"call off\" cũng có nghĩa là hủy; riêng cancel thì không thêm off.\nAnh-Anh viết cancelled, cancelling.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "call off"
+    ],
+    "antonyms": [
+      "confirm",
+      "book"
+    ]
   },
   {
     "id": "17bbcf16-a417-4cf9-b80a-5543b4d23b77",
     "word": "check in",
     "pronunciation": "/tʃek ɪn/",
+    "meaning": "làm thủ tục nhận phòng, lên máy bay",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8195,13 +9266,19 @@
     "note": "check in at — làm thủ tục ở đâu\ncheck in for — làm thủ tục cho chuyến bay\ncheck in on — hỏi thăm xem ai có ổn không\nDanh từ viết là check-in (\"the check-in desk\").",
     "seeAlso": [
       "check out"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "check out"
     ]
   },
   {
     "id": "de3016f0-9ff0-4d7d-84e5-1865194d0dcf",
     "word": "check out",
     "pronunciation": "/tʃek aʊt/",
+    "meaning": "trả phòng; xem thử",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8235,13 +9312,19 @@
     "note": "check out of — trả phòng khỏi\nCheck this out — xem cái này đi\nDanh từ viết là checkout, cũng là quầy tính tiền ở siêu thị.",
     "seeAlso": [
       "check in"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "check in"
     ]
   },
   {
     "id": "68d501c2-e6ad-4b73-ace7-bd22cb1fd00d",
     "word": "order",
     "pronunciation": "/ˈɔːrdər/",
+    "meaning": "gọi món, đặt hàng; ra lệnh; trật tự",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8287,13 +9370,17 @@
     "seeAlso": [
       "in order to",
       "out of order"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "f3bb4642-e719-4266-94d6-3d0ab54f12a9",
     "word": "choose",
     "pronunciation": "/tʃuːz/",
+    "meaning": "chọn",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8329,13 +9416,20 @@
     "note": "choose between — chọn giữa\nchoose to + V — chọn cách làm gì\nchoose from — chọn trong số\npick and choose — kén chọn (choose)\nKhi nói chuyện hay dùng pick thay cho choose.",
     "seeAlso": [
       "decide"
-    ]
+    ],
+    "synonyms": [
+      "select",
+      "pick"
+    ],
+    "antonyms": []
   },
   {
     "id": "794e06ca-7d93-413a-9c3b-faa361bb5a22",
     "word": "lose",
     "pronunciation": "/luːz/",
+    "meaning": "làm mất; thua; giảm (cân)",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8384,13 +9478,20 @@
     "seeAlso": [
       "win",
       "find"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "find",
+      "win"
     ]
   },
   {
     "id": "f2392c49-991f-4508-aa3c-3dcef2b571f1",
     "word": "miss",
     "pronunciation": "/mɪs/",
+    "meaning": "lỡ (xe); nhớ ai; trượt",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8432,13 +9533,19 @@
     "seeAlso": [
       "catch",
       "miss out"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "catch"
     ]
   },
   {
     "id": "8ddb8ed8-84d4-4dfd-aa1f-4d3469a7b707",
     "word": "catch",
     "pronunciation": "/kætʃ/",
+    "meaning": "bắt lấy; kịp (xe); mắc (bệnh)",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8490,13 +9597,19 @@
       "miss",
       "throw",
       "catch up"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "miss"
     ]
   },
   {
     "id": "7d4264f6-f12f-4dd8-b9ca-5de0588931d6",
     "word": "drive",
     "pronunciation": "/draɪv/",
+    "meaning": "lái xe; chuyến đi ô tô",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8540,13 +9653,17 @@
       }
     ],
     "note": "drive someone home — chở ai về\ngo for a drive — lái xe đi dạo\ndrive someone crazy — làm ai phát điên\nĐi xe máy, xe đạp dùng ride, không dùng drive.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "25deeb5a-82dd-4bc5-9ef7-9f61cc49e834",
     "word": "walk",
     "pronunciation": "/wɔːk/",
+    "meaning": "đi bộ; cuộc dạo bộ",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8584,13 +9701,17 @@
     "note": "go for a walk — đi dạo\nwalk the dog — dắt chó đi dạo\nwalk away — bỏ đi\nIt's a ten-minute walk — đi bộ mất mười phút (walk)\n\"go on foot\" cũng là đi bộ.",
     "seeAlso": [
       "run"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "4dacbff0-02a6-4065-9b81-c391c987878f",
     "word": "turn",
     "pronunciation": "/tɜːrn/",
+    "meaning": "rẽ, quay; trở nên; lượt",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8637,13 +9758,17 @@
       "turn off",
       "turn down",
       "turn out"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "d8f4e120-364b-47a2-b68f-b10695bb532b",
     "word": "cross",
     "pronunciation": "/krɔːs/",
+    "meaning": "băng qua; dấu gạch chéo",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8686,13 +9811,17 @@
       }
     ],
     "note": "cross the road — qua đường\ncross out — gạch bỏ\ncross your mind — thoáng nghĩ đến\ncross your fingers — cầu may\nQua đường là \"cross the street\"; across là giới từ: \"walk across the street\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "16932fc1-e94a-44c6-86e1-800cc01359b6",
     "word": "follow",
     "pronunciation": "/ˈfɑːloʊ/",
+    "meaning": "đi theo; tuân theo; theo kịp ý",
     "topic": "travel",
+    "group": "Travel",
     "images": [],
     "senses": [
       {
@@ -8740,13 +9869,21 @@
     "note": "follow up — theo dõi tiếp, hỏi lại\nfollow the rules — làm theo quy định\nas follows — như sau\nfollow someone on — theo dõi ai trên mạng\nDo you follow me? — bạn hiểu ý tôi không",
     "seeAlso": [
       "follow up"
+    ],
+    "synonyms": [
+      "obey"
+    ],
+    "antonyms": [
+      "lead"
     ]
   },
   {
     "id": "ea375dad-4736-423c-b77f-ccab89a669a9",
     "word": "repeat",
     "pronunciation": "/rɪˈpiːt/",
+    "meaning": "lặp lại, nhắc lại",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -8789,13 +9926,19 @@
       }
     ],
     "note": "repeat after — đọc theo\nrepeat yourself — nói đi nói lại\nKhông nói \"repeat again\" vì repeat đã có nghĩa \"lại\".\nKhi không nghe rõ, nói \"Sorry?\" hoặc \"Could you say that again?\" cũng tự nhiên.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "say again"
+    ],
+    "antonyms": []
   },
   {
     "id": "55b3cc84-176d-4dbc-802e-bffe278db717",
     "word": "describe",
     "pronunciation": "/dɪˈskraɪb/",
+    "meaning": "mô tả",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -8830,13 +9973,17 @@
     "note": "describe something to — tả cái gì cho ai\ndescribe someone as — mô tả ai là\nKhông có about sau describe: nói \"describe the room\".",
     "seeAlso": [
       "explain"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "49815921-fc71-40f9-8f8f-c7435e4bd212",
     "word": "introduce",
     "pronunciation": "/ˌɪntrəˈduːs/",
+    "meaning": "giới thiệu",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -8875,13 +10022,17 @@
       }
     ],
     "note": "introduce yourself — tự giới thiệu\nintroduce someone to — giới thiệu ai với ai\nGiới thiệu thân mật, người ta hay nói \"This is my friend Lan\".\nNói \"introduce her to him\", không nói \"introduce him her\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "9a1569d9-bb8c-4ab4-8a9a-90ede681b13d",
     "word": "compare",
     "pronunciation": "/kəmˈper/",
+    "meaning": "so sánh",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -8914,13 +10065,17 @@
       }
     ],
     "note": "compare with — so sánh với\ncompare to — so với; ví như\ncompared to — nếu so với\nbeyond compare — không gì sánh được\nĐầu câu hay dùng: \"Compared to last year, …\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "8ea2ae0b-bdbe-4768-b3a5-a5424b10e82a",
     "word": "depend",
     "pronunciation": "/dɪˈpend/",
+    "meaning": "phụ thuộc, tùy vào",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -8965,13 +10120,19 @@
       }
     ],
     "note": "depend on — phụ thuộc vào; tin cậy vào\nit depends — còn tùy\ndepending on — tùy theo\nYou can depend on me — bạn cứ tin ở tôi\ndepend đi với on, không dùng of hay from.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "rely"
+    ],
+    "antonyms": []
   },
   {
     "id": "e0c19c3c-4124-4a39-ad2e-83514407cee5",
     "word": "matter",
     "pronunciation": "/ˈmætər/",
+    "meaning": "quan trọng; vấn đề",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -9007,13 +10168,19 @@
     },
     "related": [],
     "note": "It doesn't matter — không sao, không quan trọng\nWhat's the matter? — có chuyện gì thế\nno matter what — dù thế nào đi nữa\nas a matter of fact — thực ra thì\nmatter to — quan trọng đối với\nĐộng từ matter thường có chủ ngữ là it hoặc sự việc.",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "issue"
+    ],
+    "antonyms": []
   },
   {
     "id": "a04d10df-58db-49e3-8755-2e68eac1c009",
     "word": "exist",
     "pronunciation": "/ɪɡˈzɪst/",
+    "meaning": "tồn tại",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -9046,13 +10213,19 @@
       }
     ],
     "note": "exist in — có ở đâu\ncease to exist — không còn tồn tại\nKhông dùng dạng đang diễn ra: nói \"It exists\", không nói \"It is existing\".\nTính từ existing nghĩa là hiện có: \"existing users\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "be"
+    ],
+    "antonyms": []
   },
   {
     "id": "061873ef-f169-4c52-b421-8752027aaa05",
     "word": "sound",
     "pronunciation": "/saʊnd/",
+    "meaning": "nghe có vẻ; âm thanh",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -9088,13 +10261,17 @@
     },
     "related": [],
     "note": "sound like — nghe giống như\nSounds good — nghe được đấy (đồng ý)\nsound + tính từ — nghe có vẻ thế nào\nturn the sound down — vặn nhỏ tiếng (sound)\nSau sound dùng tính từ, không dùng trạng từ: \"sounds nice\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "e82aaeca-3df4-440c-b8e1-981a340fc1b9",
     "word": "guess",
     "pronunciation": "/ɡes/",
+    "meaning": "đoán; sự phỏng đoán",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -9130,13 +10307,17 @@
     },
     "related": [],
     "note": "I guess — tôi đoán vậy, chắc là (Mỹ)\nI guess so — chắc vậy\nGuess what! — đoán xem chuyện gì nào\ntake a guess — thử đoán",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "f99cc41e-8982-4209-9aa5-92ee31343b72",
     "word": "mind",
     "pronunciation": "/maɪnd/",
+    "meaning": "phiền, ngại; để ý; tâm trí",
     "topic": "greetings",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -9178,13 +10359,19 @@
     },
     "related": [],
     "note": "Do you mind + V-ing — phiền bạn làm gì được không\nWould you mind + V-ing — bạn làm ơn … được không (lịch sự)\nI don't mind — tôi không phiền, sao cũng được\nNever mind — thôi không sao\nmake up your mind — quyết định đi\n\"Do you mind?\" đồng ý giúp thì trả lời \"No, not at all\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [
+      "care"
+    ],
+    "antonyms": []
   },
   {
     "id": "36925a79-c847-4e31-8168-0976c5ad00c6",
     "word": "figure out",
     "pronunciation": "/ˈfɪɡjər aʊt/",
+    "meaning": "tìm ra, hiểu ra",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9213,13 +10400,19 @@
     "seeAlso": [
       "find out",
       "solve"
-    ]
+    ],
+    "synonyms": [
+      "work out"
+    ],
+    "antonyms": []
   },
   {
     "id": "47cc8ce0-4730-478f-8cec-b12691cd8125",
     "word": "find out",
     "pronunciation": "/faɪnd aʊt/",
+    "meaning": "phát hiện, biết được",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9248,13 +10441,19 @@
     "seeAlso": [
       "find",
       "figure out"
-    ]
+    ],
+    "synonyms": [
+      "discover"
+    ],
+    "antonyms": []
   },
   {
     "id": "f9e0df03-417d-4489-b558-4a6ce1841599",
     "word": "come up with",
     "pronunciation": "/kʌm ʌp wɪð/",
+    "meaning": "nghĩ ra, nảy ra ý",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9282,13 +10481,19 @@
     "note": "come up with an idea — nghĩ ra ý tưởng\ncome up with an excuse — nghĩ ra cái cớ\nCụm này không tách được: nói \"come up with it\".",
     "seeAlso": [
       "think"
-    ]
+    ],
+    "synonyms": [
+      "think of"
+    ],
+    "antonyms": []
   },
   {
     "id": "8a9553a1-41fb-4743-939e-f41e59a4f960",
     "word": "deal with",
     "pronunciation": "/diːl wɪð/",
+    "meaning": "xử lý, đối phó",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9316,13 +10521,21 @@
     "note": "deal with stress — đối phó với căng thẳng\ndeal with customers — làm việc với khách\ndeal là \"thỏa thuận\" khi là danh từ: \"It's a deal\" là chốt nhé.\nQuá khứ đọc là /delt/.",
     "seeAlso": [
       "handle"
+    ],
+    "synonyms": [
+      "handle"
+    ],
+    "antonyms": [
+      "avoid"
     ]
   },
   {
     "id": "92f1e885-a460-41cb-88e3-62a33d85a92b",
     "word": "look forward to",
     "pronunciation": "/lʊk ˈfɔːrwərd tuː/",
+    "meaning": "mong chờ",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9348,13 +10561,19 @@
     },
     "related": [],
     "note": "look forward to + V-ing — mong được làm gì\nI look forward to hearing from you — mong sớm nhận được hồi âm (cuối email)\nto ở đây là giới từ, nên sau nó là V-ing hoặc danh từ: \"look forward to meeting you\".",
-    "seeAlso": []
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "dread"
+    ]
   },
   {
     "id": "e8f84bb1-2085-4348-8984-d58dcd172064",
     "word": "get used to",
     "pronunciation": "/ɡet ˈjuːst tuː/",
+    "meaning": "dần quen với",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9383,13 +10602,17 @@
     "note": "get used to + V-ing — dần quen làm gì\n\"be used to + V-ing\" là đã quen làm gì rồi.\nget used to là đang dần quen; be used to là đã quen; used to + V là từng làm.",
     "seeAlso": [
       "use"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "b22c5087-3a42-4404-b86c-f816e46b76b1",
     "word": "run out of",
     "pronunciation": "/rʌn aʊt ʌv/",
+    "meaning": "hết, cạn",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9417,13 +10640,17 @@
     "note": "run out of time — hết giờ\nrun out of money — hết tiền\nrun out of battery — hết pin\nKhi chủ ngữ là thứ bị hết thì bỏ of: \"Time is running out\".",
     "seeAlso": [
       "run"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "ed5db0d5-28a9-4aea-abc2-ea5f9816e4eb",
     "word": "take care of",
     "pronunciation": "/teɪk ker ʌv/",
+    "meaning": "chăm sóc; lo liệu",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9458,13 +10685,21 @@
     "note": "take good care of — chăm sóc chu đáo\ntake care of yourself — giữ gìn sức khỏe\nI'll take care of it — để tôi lo\n\"Take care\" đứng một mình là lời chào tạm biệt.",
     "seeAlso": [
       "look"
+    ],
+    "synonyms": [
+      "look after"
+    ],
+    "antonyms": [
+      "neglect"
     ]
   },
   {
     "id": "e3ab6cf3-f037-4ae0-9791-cbeefa4a665a",
     "word": "make sure",
     "pronunciation": "/meɪk ʃʊr/",
+    "meaning": "đảm bảo, kiểm tra cho chắc",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9493,13 +10728,20 @@
     "seeAlso": [
       "check",
       "make"
-    ]
+    ],
+    "synonyms": [
+      "ensure",
+      "check"
+    ],
+    "antonyms": []
   },
   {
     "id": "89199af7-1df4-4d78-bffb-4f43b3185d40",
     "word": "pick up",
     "pronunciation": "/pɪk ʌp/",
+    "meaning": "nhặt lên; đón; học lóm",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9540,13 +10782,19 @@
     "note": "pick up the phone — nhấc máy\npick someone up — đón ai\npick something up — nhặt lên, lấy hàng\nĐại từ đứng giữa: nói \"pick me up\", không nói \"pick up me\".",
     "seeAlso": [
       "drop off"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "drop off"
     ]
   },
   {
     "id": "cc6867df-be13-47c7-a1ad-9705b80f18fd",
     "word": "drop off",
     "pronunciation": "/drɑːp ɔːf/",
+    "meaning": "đưa đến, giao; ngủ gật",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9581,13 +10829,19 @@
     "note": "drop someone off — cho ai xuống\ndrop something off — gửi, giao cái gì tại đâu\ndrop off là thả xuống; pick up là đón.",
     "seeAlso": [
       "pick up"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "pick up"
     ]
   },
   {
     "id": "ac5f60ff-b033-44da-a7e3-7f743474c0db",
     "word": "turn on",
     "pronunciation": "/tɜːrn ɑːn/",
+    "meaning": "bật",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9615,13 +10869,21 @@
     "note": "turn something on — bật cái gì\nĐại từ đứng giữa: nói \"turn it on\".\nBật đèn, máy dùng turn on hoặc switch on, không dùng open.",
     "seeAlso": [
       "turn off"
+    ],
+    "synonyms": [
+      "switch on"
+    ],
+    "antonyms": [
+      "turn off"
     ]
   },
   {
     "id": "5bbfa57a-ecf9-428f-bb90-b0ba151ad950",
     "word": "turn off",
     "pronunciation": "/tɜːrn ɔːf/",
+    "meaning": "tắt",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9649,13 +10911,21 @@
     "note": "turn something off — tắt cái gì\nĐại từ đứng giữa: nói \"turn it off\".\nTắt đèn, máy dùng turn off hoặc switch off, không dùng close.",
     "seeAlso": [
       "turn on"
+    ],
+    "synonyms": [
+      "switch off"
+    ],
+    "antonyms": [
+      "turn on"
     ]
   },
   {
     "id": "c5adf2ab-8453-47ec-a89e-5afada3a2afc",
     "word": "put on",
     "pronunciation": "/pʊt ɑːn/",
+    "meaning": "mặc vào; tăng cân",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9690,13 +10960,19 @@
     "seeAlso": [
       "take off",
       "put"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "take off"
     ]
   },
   {
     "id": "5925df2d-da06-47a3-ba65-d6081b8a9dab",
     "word": "take off",
     "pronunciation": "/teɪk ɔːf/",
+    "meaning": "cởi ra; cất cánh; nghỉ",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9739,13 +11015,20 @@
     "seeAlso": [
       "put on",
       "take"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "put on",
+      "land"
     ]
   },
   {
     "id": "3f793964-021e-4ddb-84be-f906d568d3c8",
     "word": "go out",
     "pronunciation": "/ɡoʊ aʊt/",
+    "meaning": "đi chơi; tắt (lửa, đèn); hẹn hò",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9787,13 +11070,17 @@
     "note": "go out for — ra ngoài để ăn, uống gì\ngo out with — hẹn hò với ai\nNgười lớn rủ đi chơi nói \"go out\" hoặc \"hang out\", không nói \"go to play\".",
     "seeAlso": [
       "go"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "b2fd4d1b-dcf5-4075-b0de-7f41ab7a2ca4",
     "word": "come back",
     "pronunciation": "/kʌm bæk/",
+    "meaning": "quay lại, trở về",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9822,13 +11109,21 @@
     "seeAlso": [
       "come",
       "return"
+    ],
+    "synonyms": [
+      "return"
+    ],
+    "antonyms": [
+      "go away"
     ]
   },
   {
     "id": "49b1f0b9-e81c-4461-b8de-eeeb86d8ba43",
     "word": "get ready",
     "pronunciation": "/ɡet ˈredi/",
+    "meaning": "chuẩn bị sẵn sàng",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9858,13 +11153,19 @@
     "seeAlso": [
       "prepare",
       "get"
-    ]
+    ],
+    "synonyms": [
+      "prepare"
+    ],
+    "antonyms": []
   },
   {
     "id": "849887a7-735a-4af6-baa4-465b665d3c5e",
     "word": "give up",
     "pronunciation": "/ɡɪv ʌp/",
+    "meaning": "bỏ cuộc; từ bỏ",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9900,13 +11201,21 @@
     "seeAlso": [
       "give",
       "stop"
+    ],
+    "synonyms": [
+      "quit"
+    ],
+    "antonyms": [
+      "carry on"
     ]
   },
   {
     "id": "b22f6571-51bf-4086-8f7b-c954345ad15a",
     "word": "look after",
     "pronunciation": "/lʊk ˈæftər/",
+    "meaning": "chăm sóc, trông nom",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9935,13 +11244,21 @@
     "seeAlso": [
       "look",
       "take care of"
+    ],
+    "synonyms": [
+      "take care of"
+    ],
+    "antonyms": [
+      "neglect"
     ]
   },
   {
     "id": "ee4584fa-1d09-48a6-9431-50555ab13fbc",
     "word": "look up",
     "pronunciation": "/lʊk ʌp/",
+    "meaning": "tra cứu",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -9970,13 +11287,19 @@
     "seeAlso": [
       "look",
       "find out"
-    ]
+    ],
+    "synonyms": [
+      "search"
+    ],
+    "antonyms": []
   },
   {
     "id": "8775a10d-789a-491d-bdba-01853add8c04",
     "word": "look into",
     "pronunciation": "/lʊk ˈɪntuː/",
+    "meaning": "xem xét, tìm hiểu kỹ",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10004,13 +11327,21 @@
     "note": "look into — xem xét, tìm hiểu kỹ\nI'll look into it — để tôi xem lại chuyện đó",
     "seeAlso": [
       "look"
+    ],
+    "synonyms": [
+      "investigate"
+    ],
+    "antonyms": [
+      "ignore"
     ]
   },
   {
     "id": "7442bbc2-f50f-44ab-b849-e4268623e1d2",
     "word": "look out",
     "pronunciation": "/lʊk aʊt/",
+    "meaning": "coi chừng",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10039,13 +11370,19 @@
     "seeAlso": [
       "look",
       "watch out"
-    ]
+    ],
+    "synonyms": [
+      "watch out"
+    ],
+    "antonyms": []
   },
   {
     "id": "88e7e483-b6b5-42b7-ac38-768546a2a2ad",
     "word": "give in",
     "pronunciation": "/ɡɪv ɪn/",
+    "meaning": "nhượng bộ, chịu thua",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10075,13 +11412,21 @@
     "seeAlso": [
       "give",
       "give up"
+    ],
+    "synonyms": [
+      "surrender"
+    ],
+    "antonyms": [
+      "resist"
     ]
   },
   {
     "id": "ed6eb3a8-eb27-4f41-a12d-75718317570b",
     "word": "take part in",
     "pronunciation": "/teɪk pɑːrt ɪn/",
+    "meaning": "tham gia",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10111,13 +11456,20 @@
     "seeAlso": [
       "take",
       "join"
-    ]
+    ],
+    "synonyms": [
+      "join",
+      "participate in"
+    ],
+    "antonyms": []
   },
   {
     "id": "03557581-21b4-4280-82de-160b3ab7b90a",
     "word": "take turns",
     "pronunciation": "/teɪk tɝːnz/",
+    "meaning": "thay phiên nhau",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10147,13 +11499,17 @@
     "seeAlso": [
       "take",
       "turn"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "1bceb0ca-c87f-41e5-b1e1-a613432ca5d4",
     "word": "get on",
     "pronunciation": "/ɡet ɑːn/",
+    "meaning": "lên (xe buýt, tàu, máy bay)",
     "topic": "travel",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10182,13 +11538,21 @@
     "note": "get on — lên (xe buýt, tàu, máy bay)\nLên ô tô con thì dùng get in.",
     "seeAlso": [
       "get"
+    ],
+    "synonyms": [
+      "board"
+    ],
+    "antonyms": [
+      "get off"
     ]
   },
   {
     "id": "5b92c9ab-c586-4af3-9dc0-10a05bbee60c",
     "word": "get off",
     "pronunciation": "/ɡet ɔːf/",
+    "meaning": "xuống (xe buýt, tàu, máy bay)",
     "topic": "travel",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10217,13 +11581,19 @@
     "note": "get off — xuống (xe buýt, tàu, máy bay)\nget off work — tan làm",
     "seeAlso": [
       "get"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "get on"
     ]
   },
   {
     "id": "d589c112-98b7-4c58-b841-05c363e7b0dc",
     "word": "get along with",
     "pronunciation": "/ɡet əˈlɔːŋ wɪð/",
+    "meaning": "hòa thuận với, hợp với",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10252,13 +11622,19 @@
     "note": "get along with — hòa thuận, hợp với ai",
     "seeAlso": [
       "get"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "argue with"
     ]
   },
   {
     "id": "61bf4eb4-2656-4e54-9c68-f8e6c2373512",
     "word": "get lost",
     "pronunciation": "/ɡet lɔːst/",
+    "meaning": "bị lạc đường",
     "topic": "travel",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10288,13 +11664,19 @@
     "seeAlso": [
       "get",
       "lose"
-    ]
+    ],
+    "synonyms": [
+      "lose your way"
+    ],
+    "antonyms": []
   },
   {
     "id": "384a44c0-fac4-49b6-8d1b-ae5649152ca3",
     "word": "be about to",
     "pronunciation": "/bi əˈbaʊt tuː/",
+    "meaning": "sắp sửa",
     "topic": "daily",
+    "group": "Modal verbs",
     "images": [],
     "senses": [
       {
@@ -10326,13 +11708,17 @@
     "seeAlso": [
       "be",
       "be going to"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "e6fc59ca-4261-4fc9-9201-b68a939292f6",
     "word": "be going to",
     "pronunciation": "/bi ˈɡoʊɪŋ tuː/",
+    "meaning": "sẽ, định",
     "topic": "daily",
+    "group": "Modal verbs",
     "images": [],
     "senses": [
       {
@@ -10364,13 +11750,17 @@
     "seeAlso": [
       "be",
       "go"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "c8f77be7-eb72-46ab-be5a-d4f4704fcce6",
     "word": "be used to",
     "pronunciation": "/bi ˈjuːst tuː/",
+    "meaning": "đã quen với",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10404,13 +11794,19 @@
       "be",
       "get used to",
       "used to"
-    ]
+    ],
+    "synonyms": [
+      "be familiar with"
+    ],
+    "antonyms": []
   },
   {
     "id": "27e724d5-e9f7-4847-8c0d-8c7648d5d60e",
     "word": "used to",
     "pronunciation": "/ˈjuːst tuː/",
+    "meaning": "đã từng, hồi trước hay",
     "topic": "daily",
+    "group": "Modal verbs",
     "images": [],
     "senses": [
       {
@@ -10429,13 +11825,17 @@
     "seeAlso": [
       "use",
       "be used to"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "999eef39-d1de-4c97-91ca-bbe7c14bd111",
     "word": "have to",
     "pronunciation": "/ˈhæf tuː/",
+    "meaning": "phải, buộc phải",
     "topic": "daily",
+    "group": "Modal verbs",
     "images": [],
     "senses": [
       {
@@ -10464,13 +11864,20 @@
     "seeAlso": [
       "have",
       "need"
-    ]
+    ],
+    "synonyms": [
+      "must",
+      "need to"
+    ],
+    "antonyms": []
   },
   {
     "id": "05d519c1-117d-43c6-b23f-6ff3ba2786f4",
     "word": "had better",
     "pronunciation": "/hæd ˈbetər/",
+    "meaning": "nên (kẻo có chuyện)",
     "topic": "daily",
+    "group": "Modal verbs",
     "images": [],
     "senses": [
       {
@@ -10488,13 +11895,19 @@
     "note": "had better + V — nên làm gì (không thì có chuyện)\nNói tắt: you'd better. Sau had better dùng V nguyên mẫu, không có to.",
     "seeAlso": [
       "have"
-    ]
+    ],
+    "synonyms": [
+      "should"
+    ],
+    "antonyms": []
   },
   {
     "id": "cf2f13b2-feb1-4d8d-aa33-cdd37ba1c2b2",
     "word": "come over",
     "pronunciation": "/kʌm ˈoʊvər/",
+    "meaning": "ghé qua nhà chơi",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10524,13 +11937,19 @@
     "seeAlso": [
       "come",
       "visit"
-    ]
+    ],
+    "synonyms": [
+      "visit"
+    ],
+    "antonyms": []
   },
   {
     "id": "d1d22e1f-211a-48f4-8c74-8f12dfccbb8c",
     "word": "go on",
     "pronunciation": "/ɡoʊ ɑːn/",
+    "meaning": "tiếp tục; diễn ra",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10566,13 +11985,22 @@
     "seeAlso": [
       "go",
       "continue"
+    ],
+    "synonyms": [
+      "continue",
+      "happen"
+    ],
+    "antonyms": [
+      "stop"
     ]
   },
   {
     "id": "c865de15-3340-4cff-a18c-1120b8fc51d7",
     "word": "keep up with",
     "pronunciation": "/kiːp ʌp wɪð/",
+    "meaning": "theo kịp",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10600,13 +12028,19 @@
     "note": "keep up with — theo kịp, bắt kịp",
     "seeAlso": [
       "keep"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "fall behind"
     ]
   },
   {
     "id": "ef94f252-5e8d-4d8b-ade7-5f96481216a8",
     "word": "keep in mind",
     "pronunciation": "/kiːp ɪn maɪnd/",
+    "meaning": "ghi nhớ, lưu ý",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10635,13 +12069,21 @@
     "seeAlso": [
       "keep",
       "remember"
+    ],
+    "synonyms": [
+      "remember"
+    ],
+    "antonyms": [
+      "forget"
     ]
   },
   {
     "id": "72333c87-defc-401e-9369-d82d8cc55487",
     "word": "keep in touch",
     "pronunciation": "/kiːp ɪn tʌtʃ/",
+    "meaning": "giữ liên lạc",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10670,13 +12112,21 @@
     "seeAlso": [
       "keep",
       "touch"
+    ],
+    "synonyms": [
+      "stay in touch"
+    ],
+    "antonyms": [
+      "lose touch"
     ]
   },
   {
     "id": "82585af9-cf30-4c22-ad91-c5e0879046d4",
     "word": "eat out",
     "pronunciation": "/iːt aʊt/",
+    "meaning": "đi ăn ngoài",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10705,13 +12155,17 @@
     "note": "eat out — đi ăn ngoài, ăn tiệm",
     "seeAlso": [
       "eat"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "bb34ca46-250c-4a05-bf3a-2490766d290f",
     "word": "sleep in",
     "pronunciation": "/sliːp ɪn/",
+    "meaning": "ngủ nướng",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10739,13 +12193,17 @@
     "note": "sleep in — ngủ nướng\nKhác với oversleep là ngủ quên ngoài ý muốn.",
     "seeAlso": [
       "sleep"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "59ce4a20-7716-4275-87e4-20cba8092e98",
     "word": "pay attention to",
     "pronunciation": "/peɪ əˈtenʃn tuː/",
+    "meaning": "chú ý đến",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10773,13 +12231,21 @@
     "note": "pay attention to — chú ý, để tâm đến",
     "seeAlso": [
       "pay"
+    ],
+    "synonyms": [
+      "focus on"
+    ],
+    "antonyms": [
+      "ignore"
     ]
   },
   {
     "id": "72d63937-2a41-457a-a0b0-d4e8f7c8b55c",
     "word": "sell out",
     "pronunciation": "/sel aʊt/",
+    "meaning": "bán hết",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10807,13 +12273,17 @@
     "note": "be sold out — đã bán hết",
     "seeAlso": [
       "sell"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "00843ea5-a17a-48d1-a231-66aa519c21de",
     "word": "start over",
     "pronunciation": "/stɑːrt ˈoʊvər/",
+    "meaning": "làm lại từ đầu",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10841,13 +12311,19 @@
     "note": "start over — làm lại từ đầu",
     "seeAlso": [
       "start"
-    ]
+    ],
+    "synonyms": [
+      "start again"
+    ],
+    "antonyms": []
   },
   {
     "id": "e230db11-0539-4c22-8683-2f58caf57cd4",
     "word": "speak up",
     "pronunciation": "/spiːk ʌp/",
+    "meaning": "nói to lên; lên tiếng",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10882,13 +12358,17 @@
     "note": "speak up — nói to lên; lên tiếng",
     "seeAlso": [
       "speak"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "5b8ce37f-3efc-4547-8518-a88de13005fa",
     "word": "ask out",
     "pronunciation": "/æsk aʊt/",
+    "meaning": "rủ đi chơi, hẹn hò",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10917,13 +12397,17 @@
     "seeAlso": [
       "ask",
       "invite"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "8896007b-55a3-43dd-b28e-1ca7f228972a",
     "word": "watch out",
     "pronunciation": "/wɑːtʃ aʊt/",
+    "meaning": "coi chừng, cẩn thận",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10952,13 +12436,20 @@
     "seeAlso": [
       "watch",
       "look out"
-    ]
+    ],
+    "synonyms": [
+      "look out",
+      "be careful"
+    ],
+    "antonyms": []
   },
   {
     "id": "5e2a28ba-8ce7-4fb6-8259-42150f1b7339",
     "word": "call off",
     "pronunciation": "/kɔːl ɔːf/",
+    "meaning": "hủy (việc đã định)",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -10987,13 +12478,19 @@
     "seeAlso": [
       "call",
       "cancel"
-    ]
+    ],
+    "synonyms": [
+      "cancel"
+    ],
+    "antonyms": []
   },
   {
     "id": "bb2bb844-a7f9-47c1-896a-53262cd3c9ed",
     "word": "call for",
     "pronunciation": "/kɔːl fɔːr/",
+    "meaning": "đòi hỏi; kêu gọi",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11027,13 +12524,20 @@
     "note": "call for — đòi hỏi; kêu gọi\nThis calls for a celebration — chuyện này phải ăn mừng",
     "seeAlso": [
       "call"
-    ]
+    ],
+    "synonyms": [
+      "require",
+      "demand"
+    ],
+    "antonyms": []
   },
   {
     "id": "c2a20f9a-f458-4a6f-8772-9433e796c261",
     "word": "call it a day",
     "pronunciation": "/kɔːl ɪt ə deɪ/",
+    "meaning": "nghỉ tay, làm đến đây thôi",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11061,13 +12565,19 @@
     "note": "call it a day — nghỉ tay, làm đến đây thôi",
     "seeAlso": [
       "call"
-    ]
+    ],
+    "synonyms": [
+      "stop working"
+    ],
+    "antonyms": []
   },
   {
     "id": "e74f1602-9ca2-489c-8514-0f90b403d4a2",
     "word": "try on",
     "pronunciation": "/traɪ ɑːn/",
+    "meaning": "mặc thử, đi thử",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11096,13 +12606,17 @@
     "seeAlso": [
       "try",
       "put on"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "38679da4-ce57-4f33-9d3e-0086945be23f",
     "word": "put off",
     "pronunciation": "/pʊt ɔːf/",
+    "meaning": "hoãn lại, lần lữa",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11131,13 +12645,20 @@
     "seeAlso": [
       "put",
       "call off"
-    ]
+    ],
+    "synonyms": [
+      "postpone",
+      "delay"
+    ],
+    "antonyms": []
   },
   {
     "id": "b754ae54-797c-4564-a0ee-f91f52d01663",
     "word": "put away",
     "pronunciation": "/pʊt əˈweɪ/",
+    "meaning": "cất đi, dọn vào chỗ",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11165,13 +12686,19 @@
     "note": "put away — cất đi, dọn vào chỗ",
     "seeAlso": [
       "put"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "take out"
     ]
   },
   {
     "id": "e838af51-87d8-4596-9392-db40d390234a",
     "word": "put up with",
     "pronunciation": "/pʊt ʌp wɪð/",
+    "meaning": "chịu đựng",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11200,13 +12727,20 @@
     "seeAlso": [
       "put",
       "can't stand"
-    ]
+    ],
+    "synonyms": [
+      "tolerate",
+      "stand"
+    ],
+    "antonyms": []
   },
   {
     "id": "6c912005-f521-4ebb-a22f-edb087cb22e1",
     "word": "bring up",
     "pronunciation": "/brɪŋ ʌp/",
+    "meaning": "nhắc đến; nuôi dạy",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11240,13 +12774,20 @@
     "note": "bring up — nhắc đến; nuôi dạy",
     "seeAlso": [
       "bring"
-    ]
+    ],
+    "synonyms": [
+      "mention",
+      "raise"
+    ],
+    "antonyms": []
   },
   {
     "id": "75c43a21-bc04-4943-8ab3-7c7152bdeade",
     "word": "bring about",
     "pronunciation": "/brɪŋ əˈbaʊt/",
+    "meaning": "gây ra, mang lại",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11274,13 +12815,21 @@
     "note": "bring about — gây ra, mang lại (thay đổi)",
     "seeAlso": [
       "bring"
+    ],
+    "synonyms": [
+      "cause"
+    ],
+    "antonyms": [
+      "prevent"
     ]
   },
   {
     "id": "df91a77d-7f7c-4082-91eb-3594bfa22888",
     "word": "leave out",
     "pronunciation": "/liːv aʊt/",
+    "meaning": "bỏ sót, bỏ qua",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11308,13 +12857,21 @@
     "note": "leave out — bỏ sót, bỏ qua\nfeel left out — thấy bị bỏ rơi, lạc lõng",
     "seeAlso": [
       "leave"
+    ],
+    "synonyms": [
+      "omit"
+    ],
+    "antonyms": [
+      "include"
     ]
   },
   {
     "id": "9eff9391-7c34-43a9-b83d-6a886ddb1ae7",
     "word": "stay up",
     "pronunciation": "/steɪ ʌp/",
+    "meaning": "thức khuya",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11343,13 +12900,19 @@
     "seeAlso": [
       "stay",
       "sleep"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "go to bed"
     ]
   },
   {
     "id": "6a20b92c-146e-49dc-a38d-a9dd9595620a",
     "word": "work out",
     "pronunciation": "/wɝːk aʊt/",
+    "meaning": "tập thể dục; ổn thỏa; tính ra",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11390,13 +12953,20 @@
     "seeAlso": [
       "work",
       "figure out"
-    ]
+    ],
+    "synonyms": [
+      "exercise",
+      "figure out"
+    ],
+    "antonyms": []
   },
   {
     "id": "e744189b-40e8-4127-b515-67de6f46f589",
     "word": "learn by heart",
     "pronunciation": "/lɝːn baɪ hɑːrt/",
+    "meaning": "học thuộc lòng",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11425,13 +12995,19 @@
     "seeAlso": [
       "learn",
       "remember"
-    ]
+    ],
+    "synonyms": [
+      "memorize"
+    ],
+    "antonyms": []
   },
   {
     "id": "1981ca88-4c03-49e3-abd9-1c2ee5f2a4fc",
     "word": "show up",
     "pronunciation": "/ʃoʊ ʌp/",
+    "meaning": "đến, có mặt",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11461,13 +13037,19 @@
     "seeAlso": [
       "show",
       "arrive"
-    ]
+    ],
+    "synonyms": [
+      "arrive"
+    ],
+    "antonyms": []
   },
   {
     "id": "f193d5bd-7057-4744-b213-0d3a11210b66",
     "word": "show off",
     "pronunciation": "/ʃoʊ ɔːf/",
+    "meaning": "khoe khoang",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11496,13 +13078,19 @@
     "note": "show off — khoe khoang, thể hiện",
     "seeAlso": [
       "show"
-    ]
+    ],
+    "synonyms": [
+      "brag"
+    ],
+    "antonyms": []
   },
   {
     "id": "e04a5f0f-7363-44a2-9119-03a23ebf709c",
     "word": "move on",
     "pronunciation": "/muːv ɑːn/",
+    "meaning": "bỏ qua chuyện cũ; chuyển sang việc khác",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11536,13 +13124,17 @@
     "note": "move on — bỏ qua chuyện cũ; chuyển sang việc khác",
     "seeAlso": [
       "move"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "e8254ec5-b629-4a3d-9ea8-3da3600beb7e",
     "word": "grow up",
     "pronunciation": "/ɡroʊ ʌp/",
+    "meaning": "lớn lên, trưởng thành",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11572,13 +13164,17 @@
     "seeAlso": [
       "grow",
       "bring up"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "76ade86b-8e98-4ace-8eb5-dba60f9c0f0e",
     "word": "fall asleep",
     "pronunciation": "/fɔːl əˈsliːp/",
+    "meaning": "ngủ thiếp đi",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11608,13 +13204,21 @@
     "seeAlso": [
       "fall",
       "sleep"
+    ],
+    "synonyms": [
+      "drop off"
+    ],
+    "antonyms": [
+      "wake up"
     ]
   },
   {
     "id": "d0a7b37d-e257-49ca-bfc6-243288f3cb52",
     "word": "fall in love",
     "pronunciation": "/fɔːl ɪn lʌv/",
+    "meaning": "phải lòng, yêu",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11644,13 +13248,17 @@
     "seeAlso": [
       "fall",
       "love"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "89002533-3bd1-4dd1-860d-65a256d66267",
     "word": "can't stand",
     "pronunciation": "/kænt stænd/",
+    "meaning": "không chịu nổi, rất ghét",
     "topic": "daily",
+    "group": "Feelings and personality",
     "images": [],
     "senses": [
       {
@@ -11669,13 +13277,21 @@
     "seeAlso": [
       "stand",
       "put up with"
+    ],
+    "synonyms": [
+      "hate"
+    ],
+    "antonyms": [
+      "love"
     ]
   },
   {
     "id": "4f38398f-802f-4e2b-8030-54784b2b19b0",
     "word": "stand for",
     "pronunciation": "/stænd fɔːr/",
+    "meaning": "viết tắt của; tượng trưng cho",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11703,13 +13319,19 @@
     "note": "stand for — viết tắt của, tượng trưng cho",
     "seeAlso": [
       "stand"
-    ]
+    ],
+    "synonyms": [
+      "represent"
+    ],
+    "antonyms": []
   },
   {
     "id": "b620703d-3a57-4d52-84ca-e2b19c87f6b1",
     "word": "stand out",
     "pronunciation": "/stænd aʊt/",
+    "meaning": "nổi bật",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11737,13 +13359,19 @@
     "note": "stand out — nổi bật",
     "seeAlso": [
       "stand"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "blend in"
     ]
   },
   {
     "id": "6f719044-f15a-44e3-8472-2fd49ce955b7",
     "word": "carry on",
     "pronunciation": "/ˈkæri ɑːn/",
+    "meaning": "tiếp tục",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11772,13 +13400,23 @@
     "seeAlso": [
       "carry",
       "go on"
+    ],
+    "synonyms": [
+      "continue",
+      "go on"
+    ],
+    "antonyms": [
+      "stop",
+      "give up"
     ]
   },
   {
     "id": "2ed1487f-7e05-485f-aaa3-cbc131c76964",
     "word": "carry out",
     "pronunciation": "/ˈkæri aʊt/",
+    "meaning": "thực hiện, tiến hành",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11806,13 +13444,20 @@
     "note": "carry out — thực hiện, tiến hành",
     "seeAlso": [
       "carry"
-    ]
+    ],
+    "synonyms": [
+      "perform",
+      "conduct"
+    ],
+    "antonyms": []
   },
   {
     "id": "9e8f16c1-cb58-4f6c-9ff3-5b8de70d5cb0",
     "word": "hold on",
     "pronunciation": "/hoʊld ɑːn/",
+    "meaning": "chờ chút; giữ chặt",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11847,13 +13492,21 @@
     "seeAlso": [
       "hold",
       "wait"
+    ],
+    "synonyms": [
+      "wait"
+    ],
+    "antonyms": [
+      "let go"
     ]
   },
   {
     "id": "4d5c67a5-4f0e-4ffa-bd08-54daa4cf7ac0",
     "word": "pull over",
     "pronunciation": "/pʊl ˈoʊvər/",
+    "meaning": "tấp xe vào lề",
     "topic": "travel",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11881,13 +13534,17 @@
     "note": "pull over — tấp xe vào lề",
     "seeAlso": [
       "pull"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "5b77860c-e361-45fd-aa28-f2ed12f1fcf6",
     "word": "throw away",
     "pronunciation": "/θroʊ əˈweɪ/",
+    "meaning": "vứt đi; bỏ phí",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11916,13 +13573,21 @@
     "note": "throw away — vứt đi; bỏ phí",
     "seeAlso": [
       "throw"
+    ],
+    "synonyms": [
+      "discard"
+    ],
+    "antonyms": [
+      "keep"
     ]
   },
   {
     "id": "47d8ba95-805e-4cea-8abd-f1101eb9cf37",
     "word": "throw up",
     "pronunciation": "/θroʊ ʌp/",
+    "meaning": "nôn, ói",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11951,13 +13616,19 @@
     "note": "throw up — nôn, ói",
     "seeAlso": [
       "throw"
-    ]
+    ],
+    "synonyms": [
+      "vomit"
+    ],
+    "antonyms": []
   },
   {
     "id": "5f74a68b-d2fb-4ae1-ac2b-f8ab57619845",
     "word": "pass away",
     "pronunciation": "/pæs əˈweɪ/",
+    "meaning": "qua đời",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -11985,13 +13656,19 @@
     "note": "pass away — qua đời\nĐây là cách nói nhẹ nhàng, lịch sự hơn die.",
     "seeAlso": [
       "pass"
-    ]
+    ],
+    "synonyms": [
+      "die"
+    ],
+    "antonyms": []
   },
   {
     "id": "5e59affa-bc77-4063-a84b-ebd3bd62c31c",
     "word": "pass out",
     "pronunciation": "/pæs aʊt/",
+    "meaning": "ngất xỉu",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12019,13 +13696,19 @@
     "note": "pass out — ngất xỉu",
     "seeAlso": [
       "pass"
-    ]
+    ],
+    "synonyms": [
+      "faint"
+    ],
+    "antonyms": []
   },
   {
     "id": "30523c3d-dac0-47fa-b6a1-92811dba2c9b",
     "word": "cut down on",
     "pronunciation": "/kʌt daʊn ɑːn/",
+    "meaning": "cắt giảm, bớt",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12053,13 +13736,19 @@
     "note": "cut down on — cắt giảm, bớt lại",
     "seeAlso": [
       "cut"
-    ]
+    ],
+    "synonyms": [
+      "reduce"
+    ],
+    "antonyms": []
   },
   {
     "id": "fedef9de-9a22-4fe3-a11e-e9923107778d",
     "word": "fill in",
     "pronunciation": "/fɪl ɪn/",
+    "meaning": "điền (đơn, chỗ trống)",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12087,13 +13776,20 @@
     "note": "fill in — điền (đơn, chỗ trống)\nNgười Mỹ cũng hay nói \"fill out\" khi điền đơn.",
     "seeAlso": [
       "fill"
-    ]
+    ],
+    "synonyms": [
+      "fill out",
+      "complete"
+    ],
+    "antonyms": []
   },
   {
     "id": "03d0f971-2264-4c9b-8b27-a1d2ea2f9b4a",
     "word": "turn down",
     "pronunciation": "/tɝːn daʊn/",
+    "meaning": "từ chối; vặn nhỏ",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12128,13 +13824,23 @@
     "seeAlso": [
       "turn",
       "turn on"
+    ],
+    "synonyms": [
+      "refuse",
+      "reject"
+    ],
+    "antonyms": [
+      "accept",
+      "turn up"
     ]
   },
   {
     "id": "8c2e2243-7825-4b02-8543-27a8d00fdcc3",
     "word": "turn out",
     "pronunciation": "/tɝːn aʊt/",
+    "meaning": "hóa ra, kết quả là",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12162,13 +13868,17 @@
     "note": "turn out — hóa ra, kết quả là\nit turns out that … — hóa ra là",
     "seeAlso": [
       "turn"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "6d2bd2f0-e30a-4833-bc7c-fc0751bff4ea",
     "word": "follow up",
     "pronunciation": "/ˈfɑːloʊ ʌp/",
+    "meaning": "liên hệ lại, theo dõi tiếp",
     "topic": "work",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12196,13 +13906,17 @@
     "note": "follow up — liên hệ lại, theo dõi tiếp\nfollow up on — bám theo một việc đến cùng",
     "seeAlso": [
       "follow"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "74f95121-242c-48cb-a30e-4bbf6c7c0150",
     "word": "catch up",
     "pronunciation": "/kætʃ ʌp/",
+    "meaning": "đuổi kịp; gặp nhau hàn huyên",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12237,13 +13951,19 @@
     "seeAlso": [
       "catch",
       "keep up with"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "fall behind"
     ]
   },
   {
     "id": "adb60427-d702-4ccb-8d95-3ffc1c9ccce6",
     "word": "run into",
     "pronunciation": "/rʌn ˈɪntuː/",
+    "meaning": "tình cờ gặp; vấp phải",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12279,13 +13999,19 @@
     "seeAlso": [
       "run",
       "meet"
-    ]
+    ],
+    "synonyms": [
+      "come across"
+    ],
+    "antonyms": []
   },
   {
     "id": "f5450b43-1192-4136-b3c8-d646e5691d36",
     "word": "stop by",
     "pronunciation": "/stɑːp baɪ/",
+    "meaning": "ghé qua một lát",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12314,13 +14040,19 @@
     "seeAlso": [
       "stop",
       "come over"
-    ]
+    ],
+    "synonyms": [
+      "drop by"
+    ],
+    "antonyms": []
   },
   {
     "id": "e95718ed-f1dd-4060-abf6-ce10b115c962",
     "word": "break down",
     "pronunciation": "/breɪk daʊn/",
+    "meaning": "bị hỏng; suy sụp",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12355,13 +14087,19 @@
     "note": "break down — hỏng (máy, xe); suy sụp",
     "seeAlso": [
       "break"
-    ]
+    ],
+    "synonyms": [
+      "stop working"
+    ],
+    "antonyms": []
   },
   {
     "id": "aa8a8351-53e1-4f53-b158-a86b9390829c",
     "word": "break up",
     "pronunciation": "/breɪk ʌp/",
+    "meaning": "chia tay",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12390,13 +14128,21 @@
     "note": "break up with — chia tay với",
     "seeAlso": [
       "break"
+    ],
+    "synonyms": [
+      "split up"
+    ],
+    "antonyms": [
+      "get together"
     ]
   },
   {
     "id": "6243c48d-aa1b-4624-824f-b2467639cd82",
     "word": "break into",
     "pronunciation": "/breɪk ˈɪntuː/",
+    "meaning": "đột nhập",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12425,13 +14171,19 @@
     "note": "break into — đột nhập",
     "seeAlso": [
       "break"
-    ]
+    ],
+    "synonyms": [
+      "burgle"
+    ],
+    "antonyms": []
   },
   {
     "id": "743cf461-fc5c-4305-9abf-9e327d29dc98",
     "word": "miss out",
     "pronunciation": "/mɪs aʊt/",
+    "meaning": "bỏ lỡ",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12459,13 +14211,17 @@
     "note": "miss out on — bỏ lỡ",
     "seeAlso": [
       "miss"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "bd14271b-c2c0-4771-a56b-8ea4492c31bd",
     "word": "save up",
     "pronunciation": "/seɪv ʌp/",
+    "meaning": "để dành tiền",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12494,13 +14250,17 @@
     "seeAlso": [
       "save",
       "spend"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "e19dade7-5295-4853-8028-7b9b7f8012a7",
     "word": "hear from",
     "pronunciation": "/hɪr frɑːm/",
+    "meaning": "nhận được tin của ai",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12529,13 +14289,17 @@
     "seeAlso": [
       "hear",
       "keep in touch"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "02219917-5ad9-4f81-b1fe-60c1c7d62b01",
     "word": "make sense",
     "pronunciation": "/meɪk sens/",
+    "meaning": "hợp lý, dễ hiểu",
     "topic": "daily",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -12564,13 +14328,19 @@
     "seeAlso": [
       "make",
       "understand"
-    ]
+    ],
+    "synonyms": [
+      "be logical"
+    ],
+    "antonyms": []
   },
   {
     "id": "cf6af89c-7bf2-414a-bef2-600862ec1d98",
     "word": "make up your mind",
     "pronunciation": "/meɪk ʌp jʊr maɪnd/",
+    "meaning": "quyết định",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12599,13 +14369,19 @@
     "seeAlso": [
       "make",
       "decide"
-    ]
+    ],
+    "synonyms": [
+      "decide"
+    ],
+    "antonyms": []
   },
   {
     "id": "4f0b7144-ca0d-4efe-bfbc-91b83785ad03",
     "word": "feel free",
     "pronunciation": "/fiːl friː/",
+    "meaning": "cứ tự nhiên",
     "topic": "daily",
+    "group": "Communication",
     "images": [],
     "senses": [
       {
@@ -12633,13 +14409,17 @@
     "note": "feel free to + V — cứ tự nhiên làm gì",
     "seeAlso": [
       "feel"
-    ]
+    ],
+    "synonyms": [],
+    "antonyms": []
   },
   {
     "id": "2e37a5be-0590-4372-9d88-33f90a259b9a",
     "word": "can't wait",
     "pronunciation": "/kænt weɪt/",
+    "meaning": "háo hức, mong quá",
     "topic": "daily",
+    "group": "Feelings and personality",
     "images": [],
     "senses": [
       {
@@ -12658,13 +14438,21 @@
     "seeAlso": [
       "wait",
       "look forward to"
+    ],
+    "synonyms": [
+      "look forward to"
+    ],
+    "antonyms": [
+      "dread"
     ]
   },
   {
     "id": "7f2a4a0e-f6f5-44bb-83c8-ea94ee8df351",
     "word": "in order to",
     "pronunciation": "/ɪn ˈɔːrdər tuː/",
+    "meaning": "để, nhằm",
     "topic": "work",
+    "group": "Linking words",
     "images": [],
     "senses": [
       {
@@ -12682,13 +14470,19 @@
     "note": "in order to + V — để, nhằm làm gì\nNói thường ngày chỉ cần to + V.",
     "seeAlso": [
       "order"
-    ]
+    ],
+    "synonyms": [
+      "so as to"
+    ],
+    "antonyms": []
   },
   {
     "id": "83609974-e2c8-42b4-b35f-f427f4526710",
     "word": "out of order",
     "pronunciation": "/aʊt əv ˈɔːrdər/",
+    "meaning": "đang hỏng (máy công cộng)",
     "topic": "daily",
+    "group": "Describing things",
     "images": [],
     "senses": [
       {
@@ -12707,13 +14501,21 @@
     "seeAlso": [
       "order",
       "break down"
+    ],
+    "synonyms": [
+      "broken"
+    ],
+    "antonyms": [
+      "working"
     ]
   },
   {
     "id": "92ea5a59-d983-47ec-a2c2-ec4572bd0a8f",
     "word": "tell apart",
     "pronunciation": "/tel əˈpɑːrt/",
+    "meaning": "phân biệt được",
     "topic": "daily",
+    "group": "Phrasal verbs",
     "images": [],
     "senses": [
       {
@@ -12741,6 +14543,12 @@
     "note": "tell them apart — phân biệt được chúng",
     "seeAlso": [
       "tell"
+    ],
+    "synonyms": [
+      "distinguish"
+    ],
+    "antonyms": [
+      "confuse"
     ]
   }
 ]

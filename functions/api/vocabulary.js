@@ -35,6 +35,10 @@ function toClientItem(row) {
     word: row.word,
     definition: row.definition,
     pronunciation: row.pronunciation,
+    meaning: row.meaning_vi || '',
+    group: row.group_name || '',
+    synonyms: parseJson(row.synonyms, []),
+    antonyms: parseJson(row.antonyms, []),
     example: normalizeExamples(row.example).join('\n'),
     examples: normalizeExamples(row.example),
     topic: row.topic,
@@ -63,6 +67,7 @@ export async function onRequestGet({ env, request }) {
   const result = await env.DB.prepare(`
     SELECT entry.id, entry.word, entry.definition, entry.pronunciation, entry.example, entry.topic, entry.image_key, entry.created_at, entry.usage_note, entry.source,
       entry.senses, entry.forms, entry.related, entry.note, entry.see_also, entry.images, entry.verb_parts, entry.captions,
+      entry.meaning_vi, entry.group_name, entry.synonyms, entry.antonyms,
       CASE WHEN entry.is_family_root = 1 OR EXISTS (
         SELECT 1 FROM word_relations AS root_relation
         WHERE root_relation.source_word_id = entry.id

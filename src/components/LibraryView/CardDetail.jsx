@@ -67,6 +67,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
             <IconButton label="Save this card" onClick={onToggleFavorite} aria-pressed={favorite}><Star className={favorite ? styles.favoriteIcon : undefined} size={20} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /></IconButton>
           </div>
           <h2>{card.english}</h2>
+          {card.meaning && <p className={styles.meaning} lang="vi">{card.meaning}</p>}
           <div className={styles.pronunciation}><span>{card.pronunciation || 'Press the speaker to listen'}</span><IconButton variant="iconOutline" label="Play pronunciation" onClick={onSpeak}><Volume2 size={16} aria-hidden="true" /></IconButton></div>
         </div>
       </div>
@@ -87,6 +88,9 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
             <p>{item.definition}</p>
             <p className={styles.derivedExample}>{item.example}</p>
           </li>)}</ul>
+        </Section>}
+        {(card.synonyms.length > 0 || card.antonyms.length > 0) && <Section title="SIMILAR AND OPPOSITE">
+          <dl className={styles.forms}>{[['Similar', card.synonyms], ['Opposite', card.antonyms]].filter(([, words]) => words.length).map(([label, words]) => <div key={label}><dt>{label}</dt><dd>{words.join(', ')}</dd></div>)}</dl>
         </Section>}
         {card.notes && <Section title="NOTE"><Note text={card.notes}/></Section>}
         {seeAlso.length > 0 && <Section title="SEE ALSO">

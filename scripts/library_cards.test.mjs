@@ -26,6 +26,10 @@ test('structured content reaches the app unchanged', () => {
     assert.deepEqual(actual.verbParts, expected.verbParts ?? null);
     assert.deepEqual(actual.related, expected.related);
     assert.equal(actual.notes, expected.note);
+    assert.equal(actual.meaning, expected.meaning);
+    assert.equal(actual.group, expected.group);
+    assert.deepEqual(actual.synonyms, expected.synonyms);
+    assert.deepEqual(actual.antonyms, expected.antonyms);
   });
 });
 
@@ -64,6 +68,10 @@ test('a phrase written in a note finds its card', () => {
   // A phrase with a card of its own wins over the same line in the base card.
   assert.equal(findCard(cards, 'get along with').english, 'get along with');
   assert.equal(findCard(cards, 'get home').english, 'get');
+});
+
+test('search finds a card by its Vietnamese meaning', () => {
+  assert.ok(found('chăm sóc').includes('look after'));
 });
 
 test('past and past participle are shown apart from the other forms', () => {

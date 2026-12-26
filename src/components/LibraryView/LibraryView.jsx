@@ -18,6 +18,7 @@ function CardTile({ card, favorite, match, onOpen }) {
       <div>
         <div className={styles.tileTop}><span className={styles.badges}>{card.partsOfSpeech.map((name) => <Badge key={name}>{name}</Badge>)}</span><Star className={styles.favoriteIcon} size={16} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /></div>
         <h3>{card.english}</h3>
+        {card.meaning && <p className={styles.tileMeaning} lang="vi">{card.meaning}</p>}
         <p>{card.senses[0]?.definition || card.definition}</p>
         {match && <span className={styles.match}>Includes: {match}</span>}
       </div>

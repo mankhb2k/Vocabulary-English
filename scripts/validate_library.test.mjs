@@ -7,6 +7,8 @@ const card = (overrides = {}) => ({
   id: 'id-1',
   word: 'empty',
   pronunciation: '/ˈempti/',
+  meaning: 'trống rỗng',
+  group: 'Describing things',
   topic: 'other',
   images: ['vocabulary/empty/a.webp'],
   senses: [{ pos: 'adjective', definition: 'having nothing inside.', examples: ['The box is empty.', 'An empty room.', 'The street was empty.'] }],
@@ -62,6 +64,9 @@ test('a word with its own card cannot also be a related word', () => {
 test('a slashed pronunciation is required, an image is not', () => {
   assert.deepEqual(validateLibrary([card({ images: [], topic: 'daily' })]), []);
   hasError([card({ pronunciation: 'EM-pee' })], 'phiên âm');
+  hasError([card({ meaning: '' })], 'thiếu meaning');
+  hasError([card({ group: 'Misc' })], 'group không hợp lệ');
+  hasError([card({ synonyms: ['vacant'], antonyms: ['vacant'] })], 'vừa đồng nghĩa vừa trái nghĩa');
 });
 
 test('a verb card states its past tense and past participle', () => {
