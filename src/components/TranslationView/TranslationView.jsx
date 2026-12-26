@@ -1,12 +1,20 @@
 import styles from './TranslationView.module.css';
 import { Badge, Button, Card, Dropdown, EmptyState, Field, IconButton, SearchInput, Select, Sheet, TextArea } from '../ui/index.js';
-import { Page } from '../layout/index.js';
+import { Page, PageHeader } from '../layout/index.js';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUp, Check, ChevronDown, ChevronLeft, ChevronRight, Copy, PanelRightClose, PanelRightOpen, Plus, Sparkles, Volume2, X } from 'lucide-react';
+import { ArrowLeftRight, Check, ChevronDown, ChevronLeft, ChevronRight, Copy, PanelRightClose, PanelRightOpen, Volume2, X } from 'lucide-react';
 import { apiJson } from '../../lib/vocabulary.js';
 import { HistorySidebar } from '../HistorySidebar/HistorySidebar.jsx';
 import { useSidebarOpen } from '../../hooks/useSidebarOpen.js';
 import { createTranslationSamples } from '../../mock/translation-samples.js';
+
+const MAX_LENGTH = 5000;
+const LANGUAGES = {
+  vi: { name: 'Tiếng Việt', speech: 'vi-VN', placeholder: 'Nhập câu tiếng Việt...' },
+  en: { name: 'English', speech: 'en-US', placeholder: 'Type in English...' },
+};
+const directionOf = (item) => (item?.direction === 'en-vi' ? 'en-vi' : 'vi-en');
+const sidesOf = (direction) => direction.split('-');
 
 const devSamples = import.meta.env.DEV ? createTranslationSamples() : [];
 const localDate = (date = new Date()) => new Date(date.getTime() - date.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
@@ -39,6 +47,9 @@ export function TranslationView({ active, onToast }) {
   const [source, setSource] = useState('');
   const [search, setSearch] = useState('');
   const [busy, setBusy] = useState(false);
+  const [direction, setDirection] = useState('vi-en');
+  const [result, setResult] = useState('');
+  const [translating, setTranslating] = useState(false);
   const [historyOpen, setHistoryOpen, docked] = useSidebarOpen();
   const [historyMode, setHistoryMode] = useState(false);
   const [date, setDate] = useState('all');
@@ -52,16 +63,14 @@ export function TranslationView({ active, onToast }) {
   const [hasMore, setHasMore] = useState(false);
   const [cursor, setCursor] = useState(null);
   const [loadingOlder, setLoadingOlder] = useState(false);
-  const previousPageHeight = useRef(null);
-  const shouldScrollToBottom = useRef(false);
   const paginationLock = useRef(false);
-  const lastPageScrollY = useRef(0);
   const requestId = useRef(0);
   const [copiedItemId, setCopiedItemId] = useState(null);
   const copiedTimer = useRef(null);
-  const textareaRef = useRef(null);
+  const translationId = useRef(0);
+  const [from, to] = sidesOf(direction);
 
-  const visibleItems = useMemo(() => items.filter((item) => !search || `${item.sourceText} ${item.translatedText}`.toLocaleLowerCase().includes(search.trim().toLocaleLowerCase())).sort((a, b) => asDate(a.createdAt) - asDate(b.createdAt)), [items, search]);
+  const visibleItems = useMemo(() => items.filter((item) => !search || `${item.sourceText} ${item.translatedText}`.toLocaleLowerCase().includes(search.trim().toLocaleLowerCase())).sort((a, b) => asDate(b.createdAt) - asDate(a.createdAt)), [items, search]);
   const filteredGroups = useMemo(() => groups.filter((group) => (!selectedDays.length || selectedDays.includes(group.day)) && (!search || `${group.latest_source || ''} ${group.latest_translation || ''}`.toLocaleLowerCase().includes(search.trim().toLocaleLowerCase()))), [groups, selectedDays, search]);
 
   const loadDays = useCallback(async () => {
@@ -75,10 +84,9 @@ export function TranslationView({ active, onToast }) {
   const loadAll = useCallback(async ({ reset = true } = {}) => {
     if (!reset && (loadingOlder || paginationLock.current || !hasMore || historyMode)) return;
     const id = reset ? ++requestId.current : requestId.current;
-    if (reset) { previousPageHeight.current = null; setItems(withDevSamples([])); setCursor(null); setHasMore(false); }
+    if (reset) { setItems(withDevSamples([])); setCursor(null); setHasMore(false); }
     else {
       paginationLock.current = true;
-      previousPageHeight.current = document.documentElement.scrollHeight;
       setLoadingOlder(true);
     }
     try {
@@ -118,7 +126,6 @@ export function TranslationView({ active, onToast }) {
 
   useEffect(() => {
     if (!active) return;
-    shouldScrollToBottom.current = true;
     if (historyMode && date !== 'all') loadDate(date);
     else loadAll({ reset: true });
   // The request helpers intentionally stay out of this dependency list: state
@@ -140,72 +147,54 @@ export function TranslationView({ active, onToast }) {
 
   useEffect(() => () => window.clearTimeout(copiedTimer.current), []);
 
-  useEffect(() => {
-    const textarea = textareaRef.current;
-    if (!textarea) return;
-    textarea.style.height = 'auto';
-    const maxHeight = Number.parseFloat(window.getComputedStyle(textarea).maxHeight) || 150;
-    const height = Math.min(textarea.scrollHeight, maxHeight);
-    textarea.style.height = `${height}px`;
-    textarea.style.overflowY = textarea.scrollHeight > maxHeight ? 'auto' : 'hidden';
-  }, [source]);
-
-  useEffect(() => {
-    if (loadingOlder) return;
-    if (previousPageHeight.current !== null) {
-      const addedHeight = document.documentElement.scrollHeight - previousPageHeight.current;
-      window.scrollTo(0, window.scrollY + addedHeight);
-      previousPageHeight.current = null;
-      return;
-    }
-    if (shouldScrollToBottom.current && items.length) {
-      window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
-      shouldScrollToBottom.current = false;
-    }
-  }, [items, loadingOlder]);
-
-  useEffect(() => {
-    if (!active || historyMode || !hasMore || loadingOlder) return undefined;
-    lastPageScrollY.current = window.scrollY;
-    const handlePageScroll = () => {
-      const currentY = window.scrollY;
-      const scrollingUp = currentY < lastPageScrollY.current;
-      lastPageScrollY.current = currentY;
-      if (scrollingUp && currentY < 120) loadAll({ reset: false });
-    };
-    window.addEventListener('scroll', handlePageScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handlePageScroll);
-  }, [active, historyMode, hasMore, loadingOlder, loadAll]);
-
-  const isNearBottom = () => document.documentElement.scrollHeight - window.scrollY - window.innerHeight < 400;
-
   const submit = async (event) => {
-    event.preventDefault(); const sourceText = source.trim(); if (!sourceText) return;
-    const pendingId = `pending-${crypto.randomUUID()}`;
-    const replacePending = (item) => setItems((current) => current.flatMap((entry) => (entry.id === pendingId ? (item ? [item] : []) : [entry])));
-    // Chat-style send: clear the input and show the bubble immediately.
-    setSearch(''); setSource('');
-    shouldScrollToBottom.current = true;
-    setItems((current) => [...current, { id: pendingId, sourceText, translatedText: '', createdAt: new Date().toISOString(), pending: true }]);
+    event?.preventDefault();
+    const sourceText = source.trim();
+    if (!sourceText || translating) return;
+    const id = ++translationId.current;
+    setTranslating(true); setResult('');
     try {
-      const payload = await apiJson('/api/translations', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sourceText }) });
-      shouldScrollToBottom.current = isNearBottom();
-      replacePending(payload.item || payload.translation);
+      const payload = await apiJson('/api/translations', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ sourceText, direction }) });
+      const item = payload.item;
+      // The text may have been edited while waiting; the history still gets the entry.
+      if (id === translationId.current) setResult(item.translatedText);
+      setSearch('');
+      setItems((current) => [...current.filter((entry) => entry.id !== item.id), item]);
+      // A new entry belongs to today, so leave an older day's list.
+      if (historyMode) { setHistoryMode(false); setDate('all'); }
       loadDays();
     } catch (error) {
-      shouldScrollToBottom.current = isNearBottom();
+      // `npm run dev` without the API still gets a result to lay the page out with.
       if (import.meta.env.DEV) {
-        replacePending({ id: crypto.randomUUID(), sourceText, translatedText: `Mock English translation for preview: ${sourceText}`, createdAt: new Date().toISOString(), isMock: true });
-      } else {
-        replacePending(null); setSource((current) => current || sourceText); onToast(error.message);
-      }
+        const item = { id: crypto.randomUUID(), sourceText, direction, translatedText: `Mock translation for preview: ${sourceText}`, createdAt: new Date().toISOString().replace('Z', ''), isMock: true };
+        if (id === translationId.current) setResult(item.translatedText);
+        setItems((current) => [...current, item]);
+      } else onToast(error.message);
+    } finally {
+      setTranslating(false);
     }
   };
 
-  const speak = (text) => {
+  const editSource = (value) => { translationId.current += 1; setSource(value); setResult(''); };
+  const swap = () => {
+    translationId.current += 1;
+    setDirection(`${to}-${from}`);
+    if (result) { setSource(result); setResult(source); }
+  };
+  const reuse = (item) => {
+    translationId.current += 1;
+    setDirection(directionOf(item)); setSource(item.sourceText); setResult(item.translatedText);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const speak = (text, language = 'en') => {
     if (!('speechSynthesis' in window)) return onToast('Speech playback is not supported in this browser.');
-    window.speechSynthesis.cancel(); const utterance = new SpeechSynthesisUtterance(text); utterance.lang = 'en-US';
-    const voice = voices.find((item) => item.voiceURI === voiceUri) || voices.find((item) => item.default) || voices[0]; if (voice) utterance.voice = voice;
+    window.speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(text); utterance.lang = LANGUAGES[language].speech;
+    const available = language === 'en' ? voices : window.speechSynthesis.getVoices().filter((voice) => voice.lang.toLowerCase().startsWith('vi'));
+    const voice = (language === 'en' && available.find((item) => item.voiceURI === voiceUri)) || available.find((item) => item.default) || available[0];
+    if (voice) utterance.voice = voice;
+    else if (language === 'vi') return onToast('This device has no Vietnamese voice.');
     window.speechSynthesis.speak(utterance);
   };
   const copy = async (text, message, itemId = null) => {
@@ -217,9 +206,9 @@ export function TranslationView({ active, onToast }) {
         copiedTimer.current = window.setTimeout(() => setCopiedItemId(null), 2000);
       }
       onToast(message);
-    } catch { onToast('Unable to copy this message.'); }
+    } catch { onToast('Unable to copy this text.'); }
   };
-  const openDay = (day) => { shouldScrollToBottom.current = true; setDate(day); setMonth(day.slice(0, 7)); setHistoryMode(true); if (!docked) setHistoryOpen(false); setCalendarOpen(false); };
+  const openDay = (day) => { setDate(day); setMonth(day.slice(0, 7)); setHistoryMode(true); if (!docked) setHistoryOpen(false); setCalendarOpen(false); };
   const changeMonth = (amount) => { const [year, monthValue] = month.split('-').map(Number); const next = new Date(year, monthValue - 1 + amount, 1); setMonth(`${next.getFullYear()}-${String(next.getMonth() + 1).padStart(2, '0')}`); };
   const yearNum = Number(month.slice(0, 4)); const monthNum = Number(month.slice(5, 7));
   const calendarCells = useMemo(() => { const first = new Date(yearNum, monthNum - 1, 1).getDay(); const count = new Date(yearNum, monthNum, 0).getDate(); return [...Array(first).fill(null), ...Array.from({ length: count }, (_, index) => `${month}-${String(index + 1).padStart(2, '0')}`)]; }, [month, yearNum, monthNum]);
@@ -251,19 +240,24 @@ export function TranslationView({ active, onToast }) {
           </div>
         </div>}
       </div>
-      <SearchInput label="Search Vietnamese and English messages" placeholder="Search history" value={search} onChange={(event) => setSearch(event.target.value)} />
+      <SearchInput label="Search translations" placeholder="Search history" value={search} onChange={(event) => setSearch(event.target.value)} />
     </div>
     <div className={styles.dayList} aria-live="polite">
       {filteredGroups.length ? filteredGroups.map((group) => <Card key={group.day} className={styles.dayItem} onClick={() => { setSearch(''); openDay(group.day); }}>
         <span className={styles.dayHeading}><strong>{asDate(`${group.day} 12:00:00`).toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' })}</strong><small>{group.count} translations</small></span>
         <span className={styles.dayPreview}><span>{group.latest_source}</span><span>{group.latest_translation}</span></span>
-      </Card>) : <EmptyState>{groups.length ? 'No chats match your search.' : 'No chats saved yet.'}</EmptyState>}
+      </Card>) : <EmptyState>{groups.length ? 'No translations match your search.' : 'No translations saved yet.'}</EmptyState>}
     </div>
   </>;
+
+  const copyButton = (value, key) => <IconButton onClick={() => copy(value, 'Copied.', key)} label={copiedItemId === key ? 'Copied' : 'Copy'} disabled={!value}>{copiedItemId === key ? <Check className={styles.copied} size={18} aria-hidden="true" /> : <Copy size={18} aria-hidden="true" />}</IconButton>;
+  const speakButton = (value, language) => <IconButton onClick={() => speak(value, language)} label={`Read ${LANGUAGES[language].name} aloud`} disabled={!value}><Volume2 size={18} aria-hidden="true" /></IconButton>;
 
   return <Page active={active} id="view-translate" className={styles.page}>
     <section className={`${styles.shell}${docked && historyOpen ? ` ${styles.withHistory}` : ''}`}>
       <div className={styles.main}>
+        <PageHeader eyebrow="TRANSLATE" title="Vietnamese and English" description="Translated by Google. Every translation is kept in your history." />
+
         <div className={styles.topActions}>
           <Dropdown
             panelClassName={styles.voicePanel}
@@ -271,7 +265,7 @@ export function TranslationView({ active, onToast }) {
             label="US English voice settings"
             open={voiceOpen}
             onOpenChange={setVoiceOpen}
-            trigger={<Button variant="secondary" className={styles.floating} aria-label="Choose US English voice" icon={<Volume2 size={19} aria-hidden="true" />}>US</Button>}
+            trigger={<Button variant="secondary" aria-label="Choose US English voice" icon={<Volume2 size={18} aria-hidden="true" />}>US voice</Button>}
           >
             <Field label="US English voice">
               <Select id="translation-voice-select" value={voiceUri} onChange={(event) => { setVoiceUri(event.target.value); if (event.target.value) localStorage.setItem('englishCardsUsVoice', event.target.value); else localStorage.removeItem('englishCardsUsVoice'); }}>
@@ -282,30 +276,59 @@ export function TranslationView({ active, onToast }) {
             <Button variant="primary" onClick={() => speak('This is a sample of the selected US English voice.')}>Preview voice</Button>
             <p>Voices available on this device</p>
           </Dropdown>
-          <IconButton variant="iconOutline" className={styles.floating} label={historyLabel} title={historyLabel} aria-controls="translation-history-panel" aria-expanded={historyOpen} onClick={() => setHistoryOpen((value) => !value)}><HistoryIcon size={21} aria-hidden="true" /></IconButton>
+          <IconButton variant="iconOutline" label={historyLabel} title={historyLabel} aria-controls="translation-history-panel" aria-expanded={historyOpen} onClick={() => setHistoryOpen((value) => !value)}><HistoryIcon size={21} aria-hidden="true" /></IconButton>
         </div>
 
-        <div className={styles.messages} id="translation-list" aria-live="polite">
-          {visibleItems.length ? visibleItems.map((item) => <article className={`${styles.turn}${item.pending ? ' is-pending' : ''}`} key={item.id}>
-            <div className={styles.userRow}><div className={styles.userBubble}>{item.sourceText}</div></div>
-            <div className={styles.userMeta}><time>{asDate(item.createdAt).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}</time><Button variant="subtle" size="small" onClick={() => copy(item.sourceText, 'Vietnamese message copied.')}>Copy</Button></div>
-            <div className={styles.aiRow}><span className={styles.aiMark} aria-hidden="true"><Sparkles size={14} /></span><span>English translation</span>{item.isMock && <Badge tone="warning">DEMO</Badge>}</div>
-            <div className={styles.aiBubble}>{item.pending ? <span className={styles.typing} role="status" aria-label="Translating"><span /><span /><span /></span> : item.translatedText}</div>
-            {!item.pending && <div className={styles.messageActions}>
-              <IconButton onClick={() => copy(item.translatedText, 'English translation copied.', item.id)} label={copiedItemId === item.id ? 'Translation copied' : 'Copy English translation'} title={copiedItemId === item.id ? 'Copied' : 'Copy English'}>{copiedItemId === item.id ? <Check className={styles.copied} size={20} aria-hidden="true" /> : <Copy size={20} aria-hidden="true" />}</IconButton>
-              <IconButton onClick={() => speak(item.translatedText)} label="Read English aloud" title="Read aloud"><Volume2 size={20} aria-hidden="true" /></IconButton>
-            </div>}
-          </article>) : <div className={styles.empty}><EmptyState>{busy ? 'Loading translations…' : 'Your translations will appear here. Send a Vietnamese sentence to get started.'}</EmptyState></div>}
-          {loadingOlder && <p className={styles.loadingOlder}>Loading older translations…</p>}
-        </div>
-
-        <div className={styles.composer}>
-          {historyMode && <Button variant="primary" className={styles.newTranslate} onClick={() => { setHistoryMode(false); setDate('all'); setSearch(''); setSource(''); }} icon={<Plus size={17} aria-hidden="true" />}>New Translate</Button>}
+        <Card className={styles.translator}>
           <form id="translation-form" onSubmit={submit}>
-            <label className="sr-only" htmlFor="translation-source">Vietnamese message</label>
-            <TextArea bare ref={textareaRef} className={styles.composerInput} id="translation-source" name="sourceText" lang="vi" rows="1" maxLength="8000" placeholder="Nhập câu tiếng Việt..." value={source} onChange={(event) => setSource(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }}/>
-            <IconButton variant="iconPrimary" type="submit" label="Send message" disabled={!source.trim()}><ArrowUp size={19} aria-hidden="true" /></IconButton>
+            <div className={styles.languages}>
+              <span>{LANGUAGES[from].name}</span>
+              <IconButton variant="iconOutline" label="Swap languages" onClick={swap}><ArrowLeftRight size={18} aria-hidden="true" /></IconButton>
+              <span>{LANGUAGES[to].name}</span>
+            </div>
+            <div className={styles.panes}>
+              <div className={styles.pane}>
+                <label className="sr-only" htmlFor="translation-source">Text in {LANGUAGES[from].name}</label>
+                <TextArea bare className={styles.sourceInput} id="translation-source" name="sourceText" lang={from} rows="4" maxLength={MAX_LENGTH} placeholder={LANGUAGES[from].placeholder} value={source} onChange={(event) => editSource(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) { event.preventDefault(); event.currentTarget.form?.requestSubmit(); } }}/>
+                <div className={styles.paneActions}>
+                  {speakButton(source.trim(), from)}
+                  <IconButton label="Clear text" onClick={() => editSource('')} disabled={!source}><X size={18} aria-hidden="true" /></IconButton>
+                  <span className={styles.counter}>{source.length}/{MAX_LENGTH}</span>
+                </div>
+              </div>
+              <div className={`${styles.pane} ${styles.resultPane}`}>
+                <div className={styles.result} lang={to} aria-live="polite">{translating ? <span className={styles.typing} role="status" aria-label="Translating"><span /><span /><span /></span> : result || <span className={styles.placeholder}>Translation</span>}</div>
+                <div className={styles.paneActions}>
+                  {speakButton(result, to)}
+                  {copyButton(result, 'result')}
+                </div>
+              </div>
+            </div>
+            <div className={styles.submitRow}><Button variant="primary" type="submit" loading={translating} disabled={!source.trim()}>Translate</Button></div>
           </form>
+        </Card>
+
+        <div className={styles.listHeading}>
+          <h2>{historyMode && date !== 'all' ? asDate(`${date} 12:00:00`).toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric' }) : 'Recent'}</h2>
+          {historyMode && <Button variant="secondary" size="small" onClick={() => { setHistoryMode(false); setDate('all'); setSearch(''); }}>Back to recent</Button>}
+        </div>
+        <div className={styles.list} id="translation-list">
+          {visibleItems.length ? visibleItems.map((item) => {
+            const [itemFrom, itemTo] = sidesOf(directionOf(item));
+            return <Card as="article" className={styles.entry} key={item.id}>
+              <button type="button" className={styles.entryText} onClick={() => reuse(item)}>
+                <span className={styles.entrySource} lang={itemFrom}>{item.sourceText}</span>
+                <span className={styles.entryResult} lang={itemTo}>{item.translatedText}</span>
+              </button>
+              <div className={styles.entryMeta}>
+                <span>{LANGUAGES[itemFrom].name} → {LANGUAGES[itemTo].name}</span>
+                <time>{asDate(item.createdAt).toLocaleString([], { day: '2-digit', month: '2-digit', hour: 'numeric', minute: '2-digit' })}</time>
+                {item.isMock && <Badge tone="warning">DEMO</Badge>}
+                <span className={styles.entryActions}>{speakButton(item.translatedText, itemTo)}{copyButton(item.translatedText, item.id)}</span>
+              </div>
+            </Card>;
+          }) : <EmptyState>{busy ? 'Loading translations…' : 'Your translations will appear here.'}</EmptyState>}
+          {hasMore && !historyMode && <Button variant="secondary" loading={loadingOlder} onClick={() => loadAll({ reset: false })}>Load older</Button>}
         </div>
       </div>
 

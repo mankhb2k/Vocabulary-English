@@ -1,17 +1,10 @@
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
-const MAX_SOURCE_LENGTH = 8000;
+const MAX_SOURCE_LENGTH = 5000;
 const MAX_HISTORY_ITEMS = 500;
 const DEFAULT_HISTORY_PAGE_SIZE = 30;
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: JSON_HEADERS });
-}
-
-function responseText(content) {
-  if (Array.isArray(content)) {
-    return content.map((part) => typeof part === 'string' ? part : part?.text ?? part?.content ?? '').join('').trim();
-  }
-  return String(content || '').trim();
 }
 
 function dateTimeForDatabase(value) {
@@ -24,27 +17,38 @@ function dateTimeForDatabase(value) {
   return new Date(timestamp).toISOString().slice(0, 19).replace('T', ' ');
 }
 
-function providerRequestBody(model, messages) {
-  const body = { model, messages };
-  if (/^gpt-5(?:[.-]|$)/i.test(model)) {
-    body.max_completion_tokens = 700;
-    body.reasoning_effort = 'minimal';
-  } else {
-    body.temperature = 0.2;
-    body.max_tokens = 700;
-  }
-  return body;
-}
+const TRANSLATE_URL = 'https://translation.googleapis.com/language/translate/v2';
+const DIRECTIONS = { 'vi-en': { source: 'vi', target: 'en' }, 'en-vi': { source: 'en', target: 'vi' } };
 
-const SYSTEM_PROMPT = `Translate Vietnamese into concise, natural English for informal developer-to-developer chat.
-Preserve the speaker's meaning, tone, technical terms, code identifiers, product names, and proper nouns. Keep the wording direct and conversational, not formal or overly polished.
-Return exactly one English translation. Do not add a preface, explanation, alternatives, quotation marks, or markdown.`;
+// The key goes in a header so it never appears in a URL or a log line.
+async function googleTranslate(key, text, direction) {
+  let response;
+  try {
+    response = await fetch(TRANSLATE_URL, {
+      method: 'POST',
+      headers: { 'x-goog-api-key': key, 'content-type': 'application/json' },
+      body: JSON.stringify({ q: text, ...DIRECTIONS[direction], format: 'text' }),
+    });
+  } catch {
+    return { error: 'Google Translate could not be reached.', status: 502 };
+  }
+  const payload = await response.json().catch(() => null);
+  if (!response.ok) {
+    const limited = response.status === 429 || /limit|quota/i.test(payload?.error?.message || '');
+    return limited
+      ? { error: 'The daily translation limit has been reached. Please try again tomorrow.', status: 429 }
+      : { error: 'Google Translate rejected the request.', status: 502 };
+  }
+  const translated = String(payload?.data?.translations?.[0]?.translatedText || '').trim();
+  return translated ? { translated } : { error: 'Google Translate returned an empty translation.', status: 502 };
+}
 
 function itemFromRow(row) {
   return {
     id: row.id,
     sourceText: row.source_text,
     translatedText: row.translated_text,
+    direction: row.direction || 'vi-en',
     createdAt: row.created_at,
   };
 }
@@ -97,7 +101,7 @@ export async function onRequestGet({ request, env }) {
     const to = dateTimeForDatabase(toParam);
     if (!from || !to || from >= to) return json({ error: 'The date range is invalid.' }, 400);
     const result = await env.DB.prepare(`
-      SELECT id, source_text, translated_text, created_at
+      SELECT id, source_text, translated_text, direction, created_at
       FROM translation_entries
       WHERE created_at >= ?1 AND created_at < ?2
       ORDER BY created_at DESC, rowid DESC
@@ -115,14 +119,14 @@ export async function onRequestGet({ request, env }) {
   const queryLimit = limit + 1;
   const result = before
     ? await env.DB.prepare(`
-        SELECT id, source_text, translated_text, created_at
+        SELECT id, source_text, translated_text, direction, created_at
         FROM translation_entries
         WHERE created_at < ?1 OR (created_at = ?1 AND id < ?2)
         ORDER BY created_at DESC, id DESC
         LIMIT ?3
       `).bind(cursorTime, beforeId, queryLimit).all()
     : await env.DB.prepare(`
-        SELECT id, source_text, translated_text, created_at
+        SELECT id, source_text, translated_text, direction, created_at
         FROM translation_entries
         ORDER BY created_at DESC, id DESC
         LIMIT ?1
@@ -140,8 +144,8 @@ export async function onRequestGet({ request, env }) {
 
 export async function onRequestPost({ request, env }) {
   if (!env.DB) return json({ error: 'The D1 database binding is not configured.' }, 503);
-  if (!env.AI_API_URL || !env.AI_API_KEY || !env.AI_MODEL) {
-    return json({ error: 'AI is not configured yet. Add AI_API_URL, AI_API_KEY, and AI_MODEL to the Cloudflare environment.' }, 503);
+  if (!env.GOOGLE_TRANSLATE_KEY) {
+    return json({ error: 'Translation is not configured yet. Add GOOGLE_TRANSLATE_KEY to the Cloudflare environment.' }, 503);
   }
 
   let body;
@@ -152,45 +156,19 @@ export async function onRequestPost({ request, env }) {
   }
 
   const sourceText = String(body?.sourceText || '').trim();
-  if (!sourceText) return json({ error: 'Enter a Vietnamese sentence to translate.' }, 400);
+  const direction = String(body?.direction || 'vi-en');
+  if (!Object.hasOwn(DIRECTIONS, direction)) return json({ error: 'The translation direction is invalid.' }, 400);
+  if (!sourceText) return json({ error: 'Enter some text to translate.' }, 400);
   if (sourceText.length > MAX_SOURCE_LENGTH) return json({ error: `Keep the source text under ${MAX_SOURCE_LENGTH} characters.` }, 400);
 
-  let upstream;
-  try {
-    upstream = await fetch(env.AI_API_URL, {
-      method: 'POST',
-      headers: {
-        authorization: `Bearer ${env.AI_API_KEY}`,
-        'content-type': 'application/json',
-      },
-      body: JSON.stringify(providerRequestBody(env.AI_MODEL, [
-        { role: 'system', content: SYSTEM_PROMPT },
-        { role: 'user', content: sourceText },
-      ])),
-    });
-  } catch {
-    return json({ error: 'The AI provider could not be reached.' }, 502);
-  }
-  if (!upstream.ok) return json({ error: 'The AI provider rejected the translation request.' }, 502);
+  const result = await googleTranslate(env.GOOGLE_TRANSLATE_KEY, sourceText, direction);
+  if (result.error) return json({ error: result.error }, result.status);
 
-  let upstreamPayload;
-  try {
-    upstreamPayload = await upstream.json();
-  } catch {
-    return json({ error: 'The AI provider returned an invalid response.' }, 502);
-  }
-
-  const translatedText = responseText(
-    upstreamPayload?.choices?.[0]?.message?.content ?? upstreamPayload?.output_text ?? upstreamPayload?.content,
-  ).replace(/^```(?:text|markdown)?\s*/i, '').replace(/\s*```$/, '').trim();
-  if (!translatedText) return json({ error: 'The AI returned an empty translation.' }, 502);
-
-  const id = crypto.randomUUID();
   const row = await env.DB.prepare(`
-    INSERT INTO translation_entries (id, source_text, translated_text)
-    VALUES (?1, ?2, ?3)
-    RETURNING id, source_text, translated_text, created_at
-  `).bind(id, sourceText, translatedText).first();
+    INSERT INTO translation_entries (id, source_text, translated_text, direction)
+    VALUES (?1, ?2, ?3, ?4)
+    RETURNING id, source_text, translated_text, direction, created_at
+  `).bind(crypto.randomUUID(), sourceText, result.translated, direction).first();
 
   return json({ item: itemFromRow(row) }, 201);
 }

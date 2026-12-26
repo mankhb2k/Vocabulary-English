@@ -1,8 +1,6 @@
-/* The chat fills the whole main area, so it cancels the page gutter. */
+/* The history sidebar is fixed on the right, so the page keeps clear of it. */
 .page {
   max-width: none;
-  margin: 0 calc(-1 * var(--content-gutter));
-  padding-top: 0;
 }
 .shell {
   --history-width: 0px;
@@ -12,22 +10,15 @@
   --history-width: 320px;
 }
 .main {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  min-height: calc(100dvh - var(--nav-height) - env(safe-area-inset-bottom));
+  width: min(100%, 960px);
+  margin: 0 auto;
 }
 .topActions {
-  position: fixed;
-  top: calc(env(safe-area-inset-top, 0px) + 12px);
-  right: calc(env(safe-area-inset-right, 0px) + var(--history-width) + 12px);
-  z-index: 30;
   display: flex;
   align-items: flex-start;
+  justify-content: flex-end;
   gap: var(--space-3);
-}
-.floating {
-  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-4);
 }
 .voicePanel {
   display: grid;
@@ -42,70 +33,80 @@
   color: var(--muted);
   font-size: var(--font-size-xs);
 }
-.messages {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-11);
-  width: min(100%, 900px);
-  margin: 0 auto;
-  padding: 78px var(--space-8) 100px;
+.translator {
+  container-type: inline-size;
+  overflow: hidden;
 }
-.turn {
-  display: flex;
-  flex-direction: column;
+.translator form {
+  margin: 0;
+}
+.languages {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
   gap: var(--space-3);
-  min-width: 0;
+  padding: var(--space-3) var(--space-5);
+  border-bottom: 1px solid var(--line);
+  font-weight: var(--font-weight-bold);
+  text-align: center;
 }
-.userRow {
+.panes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.pane {
   display: flex;
-  justify-content: flex-end;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--space-5) var(--space-7) var(--space-3);
 }
-.userBubble {
-  max-width: min(76%, 680px);
-  padding: var(--space-6) var(--space-8);
-  border-radius: 24px 24px 6px;
-  color: var(--color-on-primary-container);
-  background: var(--color-primary-container);
-  font-size: var(--font-size-lg);
+.resultPane {
+  border-top: 1px solid var(--line);
+  background: var(--paper-deep);
+}
+.sourceInput,
+.result {
+  flex: 1;
+  min-height: 112px;
+  font-size: var(--font-size-card-title);
   line-height: 1.55;
+}
+.sourceInput {
+  width: 100%;
+  padding: 0;
+  resize: vertical;
+}
+.result {
   overflow-wrap: anywhere;
   white-space: pre-wrap;
 }
-.userMeta {
+.placeholder {
+  color: var(--muted);
+}
+.paneActions {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: var(--space-3);
+  gap: var(--space-2);
+}
+.counter {
+  margin-left: auto;
   color: var(--muted);
   font-size: var(--font-size-xs);
 }
-.aiRow {
+.submitRow {
   display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  color: var(--color-accent-strong);
-  font-size: var(--font-size-xs);
-  font-weight: var(--font-weight-bold);
+  justify-content: flex-end;
+  padding: var(--space-4) var(--space-5);
+  border-top: 1px solid var(--line);
 }
-.aiMark {
-  display: grid;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  color: var(--color-text-inverse);
-  background: var(--color-primary);
-}
-.aiBubble {
-  max-width: 90%;
-  font-size: var(--font-size-lg);
-  line-height: 1.65;
-  overflow-wrap: anywhere;
-  white-space: pre-wrap;
-}
-.messageActions {
-  display: flex;
-  gap: var(--space-3);
+@container (min-width: 620px) {
+  .panes {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .resultPane {
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
 }
 .copied {
   color: var(--color-success);
@@ -141,51 +142,56 @@
     transform: translateY(-4px);
   }
 }
-.empty {
-  padding-bottom: 150px;
-}
-.loadingOlder {
-  margin: 0;
-  color: var(--muted);
-  font-size: var(--font-size-sm);
-  text-align: center;
-}
-.composer {
-  position: fixed;
-  z-index: 19;
-  bottom: calc(var(--nav-height) + env(safe-area-inset-bottom) + var(--space-9));
-  left: calc(var(--sidebar-width) + (100vw - var(--sidebar-width) - var(--history-width)) / 2);
-  display: flex;
-  flex-direction: column;
-  width: min(860px, calc(100vw - var(--sidebar-width) - var(--history-width) - 24px));
-  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-8);
-  border: 1px solid var(--line);
-  border-radius: 28px;
-  background: var(--white);
-  box-shadow: var(--shadow-md);
-  transform: translateX(-50%);
-}
-.composer:focus-within {
-  border-color: var(--color-primary);
-}
-.composer form {
+.listHeading {
   display: flex;
   align-items: center;
-  gap: var(--space-5);
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin: var(--space-11) 0 var(--space-4);
+}
+.listHeading h2 {
   margin: 0;
+  font-size: var(--font-size-card-title);
 }
-.newTranslate {
-  align-self: flex-start;
-  margin-bottom: var(--space-3);
+.list {
+  display: grid;
+  gap: var(--space-4);
 }
-.composerInput {
-  flex: 1;
-  min-width: 0;
-  min-height: var(--control-height);
-  max-height: 150px;
-  padding: var(--space-3) 0;
-  overflow-y: hidden;
-  resize: none;
+.entry {
+  padding: var(--space-5) var(--space-6) var(--space-3);
+}
+.entryText {
+  display: grid;
+  gap: var(--space-2);
+  width: 100%;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  background: none;
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  cursor: pointer;
+}
+.entrySource {
+  color: var(--muted);
+}
+.entryResult {
+  font-size: var(--font-size-lg);
+}
+.entryMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--font-size-xs);
+}
+.entryActions {
+  display: flex;
+  margin-left: auto;
 }
 .historySidebar {
   position: fixed;
@@ -324,22 +330,4 @@
 }
 .dayPreview span:last-child {
   color: var(--ink);
-}
-@media (max-width: 599px) {
-  .messages {
-    padding: var(--space-8) var(--space-6) 80px;
-    padding-top: 70px;
-  }
-  .userBubble {
-    max-width: 88%;
-  }
-  .aiBubble {
-    max-width: 100%;
-  }
-  .composer {
-    padding-left: var(--space-6);
-  }
-  .composerInput {
-    max-height: 120px;
-  }
 }
