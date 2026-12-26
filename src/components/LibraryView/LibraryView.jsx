@@ -27,7 +27,7 @@ function CardTile({ card, favorite, match, onOpen }) {
   </Card>;
 }
 
-export function LibraryView({ active, cardWord, onNavigate, onToast }) {
+export function LibraryView({ active, cardWord, onNavigate, onBack, onToast }) {
   const [cards, setCards] = useState([]);
   const [query, setQuery] = useState('');
   const [topic, setTopic] = useState('all');
@@ -103,6 +103,6 @@ export function LibraryView({ active, cardWord, onNavigate, onToast }) {
         {filtered.length ? <CardGrid>{filtered.slice(0, shown).map((card) => <CardTile key={card.id || card.english} card={card} favorite={isFavorite(card.english)} match={matchedWord(card, query)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
         {filtered.length > shown && <div className={styles.more}><Button variant="secondary" onClick={() => setShown(shown + PAGE_SIZE)}>Show more</Button></div>}
       </div>
-    </> : <CardDetail key={selected.id} card={selected} cards={cards} favorite={isFavorite(selected.english)} onBack={() => onNavigate('library')} onOpen={openCard} onSpeak={speak} onToggleFavorite={toggleFavorite}/>}
+    </> : <CardDetail key={selected.id} card={selected} cards={cards} favorite={isFavorite(selected.english)} onBack={onBack} onOpen={openCard} onSpeak={speak} onToggleFavorite={toggleFavorite}/>}
   </Page>;
 }

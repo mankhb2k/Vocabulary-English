@@ -21,18 +21,33 @@ export function App() {
   const toastTimer = useRef(null);
 
   useEffect(() => {
-    const onPopState = () => setRoute(readRoute());
+    window.history.scrollRestoration = 'manual';
+    const onPopState = (event) => {
+      setRoute(readRoute());
+      // Wait for the earlier page to be drawn before returning to where it was left.
+      const top = event.state?.scrollY || 0;
+      window.requestAnimationFrame(() => window.requestAnimationFrame(() => window.scrollTo(0, top)));
+    };
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   const navigate = useCallback((view, card = '') => {
     const hash = card ? `#library/${encodeURIComponent(card)}` : view === 'library' ? '' : `#${view}`;
-    const routeState = { app: 'english-cards', view, ...(card ? { card } : {}) };
+    // depth counts the steps taken inside the app, so Back knows it has somewhere to return to.
+    const depth = (window.history.state?.depth || 0) + 1;
+    const routeState = { app: 'english-cards', view, depth, ...(card ? { card } : {}) };
+    window.history.replaceState({ ...window.history.state, scrollY: window.scrollY }, '');
     window.history.pushState(routeState, '', `${window.location.pathname}${window.location.search}${hash}`);
     setRoute({ view, card });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
+
+  // A card opened straight from a link has no earlier step, so Back goes to the library.
+  const goBack = useCallback(() => {
+    if (window.history.state?.depth) window.history.back();
+    else navigate('library');
+  }, [navigate]);
 
   const notify = useCallback((message) => {
     setToast(message);
@@ -44,7 +59,7 @@ export function App() {
 
   return <>
     <AppShell navigation={<Sidebar view={route.view} onNavigate={navigate}/>}>
-      <LibraryView active={route.view === 'library'} cardWord={route.card} onNavigate={navigate} onToast={notify}/>
+      <LibraryView active={route.view === 'library'} cardWord={route.card} onNavigate={navigate} onBack={goBack} onToast={notify}/>
       <TranslationView active={route.view === 'translate'} onToast={notify}/>
       <NotesView active={route.view === 'notes'} onOpenCard={(card) => navigate('library', card)} onToast={notify}/>
       <HardWordsView active={route.view === 'hardwords'}/>
