@@ -19,6 +19,10 @@ export default defineConfig({
     emptyOutDir: true,
   },
   server: {
+    // Local dev has no Pages Functions, so use the deployed API (real D1 and R2 data).
+    proxy: {
+      '/api': { target: 'https://english-cards-54m.pages.dev', changeOrigin: true },
+    },
     fs: {
       allow: [projectRoot],
     },

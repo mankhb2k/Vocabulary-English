@@ -13,6 +13,7 @@ export function cardFromDatabase(item) {
     category: item.isFamilyRoot ? 'WORD FAMILY ROOT' : isUserCard ? 'MY VOCABULARY' : isFamilyCard ? 'WORD FAMILY' : 'CORE VOCABULARY',
     pronunciation: item.pronunciation || '',
     examples,
+    partsOfSpeech: partsOfSpeech(item.definition),
     imageUrl: item.imageUrl,
     familyId: item.familyRoot || '',
     isFamilyRoot: Boolean(item.isFamilyRoot),
@@ -37,6 +38,16 @@ export function definitionLines(value) {
       const match = line.match(labels);
       return match ? { label: `${match[1]}:`, text: match[2] } : { label: '', text: line };
     });
+}
+
+export const PARTS_OF_SPEECH = ['Noun', 'Verb', 'Adjective', 'Adverb', 'Pronoun', 'Preposition', 'Conjunction', 'Interjection', 'Determiner', 'Phrasal verb', 'Phrase'];
+
+// Reads the "Noun:" or "(Noun)" labels written inside a definition.
+export function partsOfSpeech(definition) {
+  const names = PARTS_OF_SPEECH.join('|');
+  const matches = String(definition || '').matchAll(new RegExp(`\\b(${names})\\s*:|\\((${names})\\)`, 'gi'));
+  const found = new Set([...matches].map((match) => (match[1] || match[2]).toLowerCase()));
+  return PARTS_OF_SPEECH.filter((name) => found.has(name.toLowerCase()));
 }
 
 export async function apiJson(url, options) {
