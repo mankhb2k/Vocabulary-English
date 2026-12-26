@@ -26,6 +26,14 @@ function topicName(topic) {
   return ({ greetings: 'Conversation', work: 'Work', travel: 'Travel', other: 'Other' })[topic] || 'Other';
 }
 
+function parseJson(value, fallback) {
+  try {
+    return JSON.parse(value) ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
 function toClientItem(row) {
   return {
     id: row.id,
@@ -37,6 +45,11 @@ function toClientItem(row) {
     topic: row.topic,
     topicName: topicName(row.topic),
     notes: row.usage_note || '',
+    senses: parseJson(row.senses, []),
+    forms: parseJson(row.forms, {}),
+    related: parseJson(row.related, []),
+    note: row.note || '',
+    seeAlso: parseJson(row.see_also, []),
     source: row.source || 'user',
     imageUrl: `/api/vocabulary-image?key=${encodeURIComponent(row.image_key || 'placeholder-1.png')}`,
     createdAt: row.created_at,
@@ -51,6 +64,7 @@ export async function onRequestGet({ env, request }) {
   const sourceFilter = scope === 'all' ? "entry.source IN ('user', 'system')" : "entry.source = 'user'";
   const result = await env.DB.prepare(`
     SELECT entry.id, entry.word, entry.definition, entry.pronunciation, entry.example, entry.topic, entry.image_key, entry.created_at, entry.usage_note, entry.source,
+      entry.senses, entry.forms, entry.related, entry.note, entry.see_also,
       CASE WHEN entry.is_family_root = 1 OR EXISTS (
         SELECT 1 FROM word_relations AS root_relation
         WHERE root_relation.source_word_id = entry.id

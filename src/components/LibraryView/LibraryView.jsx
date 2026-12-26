@@ -1,32 +1,30 @@
 import styles from './LibraryView.module.css';
-import { Badge, Button, Card, ChipGroup, EmptyState, IconButton, SearchInput, Select } from '../ui/index.js';
+import { Badge, Card, ChipGroup, EmptyState, IconButton, SearchInput, Select } from '../ui/index.js';
 import { CardGrid, Page, PageHeader, Toolbar, ToolbarGroup } from '../layout/index.js';
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, ArrowRight, Shuffle, Star, Volume2 } from 'lucide-react';
-import { apiJson, cardFromDatabase, definitionLines, exampleText, PARTS_OF_SPEECH, PLACEHOLDER_IMAGE, topicLabel, uniqueCards } from '../../lib/vocabulary.js';
+import { ArrowRight, Shuffle, Star } from 'lucide-react';
+import { CardDetail } from './CardDetail.jsx';
+import { apiJson, cardFromDatabase, matchedWord, matchesQuery, PARTS_OF_SPEECH, PLACEHOLDER_IMAGE, topicLabel, uniqueCards } from '../../lib/vocabulary.js';
 
 const topics = [['all', 'All'], ['greetings', 'Conversation'], ['work', 'Work'], ['travel', 'Travel']];
 
-function CardTile({ card, favorite, onOpen }) {
+function CardTile({ card, favorite, match, onOpen }) {
   const [image, setImage] = useState(card.imageUrl || PLACEHOLDER_IMAGE);
   return <Card as="article" className={styles.tile} onClick={onOpen} aria-label={`View details for ${card.english}`}>
     <img className={styles.tileImage} src={image} onError={() => setImage('/placeholder-1.png')} alt={`Illustration for ${card.english}`} loading="lazy"/>
     <div className={styles.tileBody}>
       <div>
-        <div className={styles.tileTop}><Badge>{card.category}</Badge><Star className={styles.favoriteIcon} size={16} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /></div>
+        <div className={styles.tileTop}><span className={styles.badges}>{card.partsOfSpeech.map((name) => <Badge key={name}>{name}</Badge>)}</span><Star className={styles.favoriteIcon} size={16} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /></div>
         <h3>{card.english}</h3>
-        <p>{card.definition}</p>
+        <p>{card.senses[0]?.definition || card.definition}</p>
+        {match && <span className={styles.match}>Includes: {match}</span>}
       </div>
       <div className={styles.tileFooter}><span>{topicLabel(card.topic)}</span><span className={styles.tileLink}>View details <ArrowRight size={14} aria-hidden="true" /></span></div>
     </div>
   </Card>;
 }
 
-function Definition({ value }) {
-  return <>{definitionLines(value).map((line, index) => <span className="definition-line" key={`${line.label}-${index}`}>{line.label && <strong>{line.label} </strong>}{line.text}</span>)}</>;
-}
-
-export function LibraryView({ active, cardWord, refreshKey, onNavigate, onEdit, onToast }) {
+export function LibraryView({ active, cardWord, refreshKey, onNavigate, onToast }) {
   const [cards, setCards] = useState([]);
   const [query, setQuery] = useState('');
   const [topic, setTopic] = useState('all');
@@ -34,9 +32,7 @@ export function LibraryView({ active, cardWord, refreshKey, onNavigate, onEdit, 
   const [sort, setSort] = useState('az');
   const [randomOrder, setRandomOrder] = useState([]);
   const [selected, setSelected] = useState(null);
-  const [related, setRelated] = useState([]);
   const [favorites, setFavorites] = useState(() => JSON.parse(localStorage.getItem('englishCardsFavorites') || '[]'));
-  const [detailImage, setDetailImage] = useState('');
 
   useEffect(() => {
     let cancelled = false;
@@ -47,7 +43,7 @@ export function LibraryView({ active, cardWord, refreshKey, onNavigate, onEdit, 
   }, [refreshKey]);
 
   const filtered = useMemo(() => {
-    let result = cards.filter((card) => (topic === 'all' || card.topic === topic) && (wordType === 'all' || card.partsOfSpeech.includes(wordType)) && (!query || `${card.english} ${card.definition}`.toLowerCase().includes(query.trim().toLowerCase())));
+    let result = cards.filter((card) => (topic === 'all' || card.topic === topic) && (wordType === 'all' || card.partsOfSpeech.includes(wordType)) && matchesQuery(card, query));
     if (sort === 'random') {
       const lookup = new Map(result.map((card) => [card.id || card.english.toLowerCase(), card]));
       result = randomOrder.map((id) => lookup.get(id)).filter(Boolean).concat(result.filter((card) => !randomOrder.includes(card.id || card.english.toLowerCase())));
@@ -63,19 +59,11 @@ export function LibraryView({ active, cardWord, refreshKey, onNavigate, onEdit, 
     setSelected(found || null);
   }, [cardWord, cards]);
 
-  useEffect(() => {
-    if (!selected) { setRelated([]); return; }
-    setDetailImage(selected.imageUrl || PLACEHOLDER_IMAGE);
-    let cancelled = false;
-    apiJson(`/api/word-relations?word=${encodeURIComponent(selected.english)}`).then((payload) => {
-      if (!cancelled) setRelated((payload.items || []).filter((item) => item.word !== selected.english));
-    }).catch(() => { if (!cancelled) setRelated([]); });
-    return () => { cancelled = true; };
-  }, [selected]);
-
   const openCard = (card) => { setSelected(card); onNavigate('library', card.english); };
+  // Stars are stored by word; ignore case so ones saved before words were lowercased still count.
+  const isFavorite = (word) => favorites.some((item) => item.toLowerCase() === word.toLowerCase());
   const toggleFavorite = () => {
-    const next = favorites.includes(selected.english) ? favorites.filter((word) => word !== selected.english) : [...favorites, selected.english];
+    const next = isFavorite(selected.english) ? favorites.filter((item) => item.toLowerCase() !== selected.english.toLowerCase()) : [...favorites, selected.english];
     setFavorites(next);
     localStorage.setItem('englishCardsFavorites', JSON.stringify(next));
   };
@@ -89,9 +77,6 @@ export function LibraryView({ active, cardWord, refreshKey, onNavigate, onEdit, 
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(selected.english); utterance.lang = 'en-US'; utterance.rate = 0.86; window.speechSynthesis.speak(utterance);
   };
-
-  const isFavorite = selected ? favorites.includes(selected.english) : false;
-  const examples = selected ? exampleText(selected) : [];
 
   return <Page active={active} id="view-library">
     {!selected ? <>
@@ -108,35 +93,8 @@ export function LibraryView({ active, cardWord, refreshKey, onNavigate, onEdit, 
         </ToolbarGroup>
       </Toolbar>
       <div className={styles.results}>
-        {filtered.length ? <CardGrid>{filtered.slice(0, 60).map((card) => <CardTile key={card.id || card.english} card={card} favorite={favorites.includes(card.english)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
+        {filtered.length ? <CardGrid>{filtered.slice(0, 60).map((card) => <CardTile key={card.id || card.english} card={card} favorite={isFavorite(card.english)} match={matchedWord(card, query)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
       </div>
-    </> : <section className={styles.detail} aria-live="polite">
-      <Button variant="ghost" size="small" icon={<ArrowLeft size={16} aria-hidden="true" />} onClick={() => onNavigate('library')}>Back</Button>
-      <Card as="article" className={styles.detailCard}>
-        <div className={styles.hero}>
-          <img className={styles.heroImage} src={detailImage || selected.imageUrl || PLACEHOLDER_IMAGE} onError={() => setDetailImage('/placeholder-1.png')} alt={`Illustration for ${selected.english}`}/>
-          <div className={styles.heading}>
-            <div className={styles.headingTop}>
-              <Badge>{selected.category || 'WORD'}</Badge>
-              <div className={styles.actions}>
-                <Button variant="secondary" size="small" onClick={() => onEdit(selected)}>Edit</Button>
-                <IconButton label="Save this card" onClick={toggleFavorite} aria-pressed={isFavorite}><Star className={isFavorite ? styles.favoriteIcon : undefined} size={20} fill={isFavorite ? 'currentColor' : 'none'} aria-hidden="true" /></IconButton>
-              </div>
-            </div>
-            <h2>{selected.english}</h2>
-            <div className={styles.pronunciation}><span>{selected.pronunciation || 'Press the speaker to listen'}</span><IconButton variant="iconOutline" label="Play pronunciation" onClick={speak}><Volume2 size={16} aria-hidden="true" /></IconButton></div>
-          </div>
-        </div>
-        <div className={styles.content}>
-          <section className={styles.section}><span className="section-label">ENGLISH DEFINITION</span><p className={styles.definition}><Definition value={selected.definition}/></p></section>
-          <section className={styles.section}><span className="section-label">EXAMPLES</span><ol className={styles.examples}>{(examples.length ? examples : ['Practise this word in a natural sentence.']).map((example, index) => <li key={index}>{example}</li>)}</ol></section>
-          {selected.notes && <section className={styles.section}><span className="section-label">USAGE NOTE</span><p className={styles.notes}>{selected.notes}</p></section>}
-          {(related.length > 0 || selected.isFamilyRoot || selected.familyId) && <section className={`${styles.section} ${styles.family}`}>
-            <div className={styles.familyHeading}><span className="section-label">WORD FAMILY</span><span className={styles.familyRoot}>{selected.isFamilyRoot ? 'This card is a family root' : selected.familyId ? `Root: ${selected.familyId}` : ''}</span></div>
-            <div className={styles.familyList}>{related.map((item) => <Button key={item.id || item.word} variant="secondary" size="small" onClick={() => { const card = cards.find((value) => value.english === item.word) || cardFromDatabase({ ...item, source: 'system' }); openCard(card); }}>{item.word}</Button>)}</div>
-          </section>}
-        </div>
-      </Card>
-    </section>}
+    </> : <CardDetail key={selected.id} card={selected} cards={cards} favorite={isFavorite(selected.english)} onBack={() => onNavigate('library')} onOpen={openCard} onSpeak={speak} onToggleFavorite={toggleFavorite}/>}
   </Page>;
 }

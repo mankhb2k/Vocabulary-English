@@ -17,7 +17,6 @@ function readRoute() {
 export function App() {
   const [route, setRoute] = useState(readRoute);
   const [toast, setToast] = useState('');
-  const [editingCard, setEditingCard] = useState(null);
   const [refreshKey, setRefreshKey] = useState(0);
   const toastTimer = useRef(null);
 
@@ -32,7 +31,6 @@ export function App() {
     const routeState = { app: 'english-cards', view, ...(card ? { card } : {}) };
     window.history.pushState(routeState, '', `${window.location.pathname}${window.location.search}${hash}`);
     setRoute({ view, card });
-    if (view !== 'add') setEditingCard(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
@@ -44,16 +42,11 @@ export function App() {
 
   useEffect(() => () => window.clearTimeout(toastTimer.current), []);
 
-  const editCard = useCallback((card) => {
-    setEditingCard(card);
-    navigate('add');
-  }, [navigate]);
-
   return <>
-    <AppShell navigation={<Sidebar view={route.view} onNavigate={(view) => { if (view === 'add') setEditingCard(null); navigate(view); }}/>}>
-      <LibraryView active={route.view === 'library'} cardWord={route.card} refreshKey={refreshKey} onNavigate={navigate} onEdit={editCard} onToast={notify}/>
+    <AppShell navigation={<Sidebar view={route.view} onNavigate={navigate}/>}>
+      <LibraryView active={route.view === 'library'} cardWord={route.card} refreshKey={refreshKey} onNavigate={navigate} onToast={notify}/>
       <TranslationView active={route.view === 'translate'} onToast={notify}/>
-      <AddView active={route.view === 'add'} editingCard={editingCard} onVocabularyChanged={() => setRefreshKey((value) => value + 1)} onSaved={() => { setEditingCard(null); setRefreshKey((value) => value + 1); navigate('library'); }} onToast={notify}/>
+      <AddView active={route.view === 'add'} onVocabularyChanged={() => setRefreshKey((value) => value + 1)} onSaved={() => { setRefreshKey((value) => value + 1); navigate('library'); }} onToast={notify}/>
       <HardWordsView active={route.view === 'hardwords'}/>
     </AppShell>
     <Toast message={toast}/>

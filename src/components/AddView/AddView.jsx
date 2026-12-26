@@ -12,7 +12,7 @@ function DefinitionPreview({ text }) {
   return <>{definitionLines(text).map((line, index) => <span className="definition-line" key={index}>{line.label && <strong>{line.label} </strong>}{line.text}</span>)}</>;
 }
 
-export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onToast }) {
+export function AddView({ active, onVocabularyChanged, onSaved, onToast }) {
   const formRef = useRef(null);
   const fileRef = useRef(null);
   const [form, setForm] = useState(emptyForm);
@@ -35,14 +35,8 @@ export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onT
   }, []);
 
   useEffect(() => {
-    if (!editingCard) {
-      if (active) { setForm(emptyForm); setFile(null); setDraft(null); setRootDraft(null); setFormStatus({ message: '', type: '' }); }
-      return;
-    }
-    setForm({ word: editingCard.english || '', definition: editingCard.definition || '', pronunciation: editingCard.pronunciation || '', topic: editingCard.topic || 'other', familyRoot: editingCard.familyId || '', isFamilyRoot: Boolean(editingCard.isFamilyRoot), example: exampleList(editingCard.examples?.length ? editingCard.examples : editingCard.example).map((item, index) => `${index + 1}. ${item}`).join('\n') });
-    setFile(null); setDraft(null); setRootDraft(null);
-    setFormStatus({ message: `Editing ${editingCard.english}. Save to create your personal version of this card.`, type: 'success' });
-  }, [editingCard, active]);
+    if (active) { setForm(emptyForm); setFile(null); setDraft(null); setRootDraft(null); setFormStatus({ message: '', type: '' }); }
+  }, [active]);
 
   const imageUrl = useMemo(() => file ? URL.createObjectURL(file) : '', [file]);
   useEffect(() => () => { if (imageUrl) URL.revokeObjectURL(imageUrl); }, [imageUrl]);
@@ -96,15 +90,12 @@ export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onT
   const submit = async (event) => {
     event.preventDefault();
     if (file && file.size > 5 * 1024 * 1024) { setFormStatus({ message: 'The image must be smaller than 5MB.', type: 'error' }); return; }
-    const isEditing = Boolean(editingCard);
     const formData = new FormData(formRef.current);
     if (file) formData.set('image', file);
-    if (editingCard?.id) formData.append('id', editingCard.id);
-    if (isEditing) { formData.append('replaceExisting', 'true'); formData.append('existingWord', editingCard.english || ''); }
-    setSaving(true); setFormStatus({ message: isEditing ? 'Updating the vocabulary…' : file ? 'Uploading the image and saving the vocabulary…' : 'Saving the vocabulary with the fallback image…', type: '' });
+    setSaving(true); setFormStatus({ message: file ? 'Uploading the image and saving the vocabulary…' : 'Saving the vocabulary with the fallback image…', type: '' });
     try {
-      await apiJson('/api/vocabulary', { method: editingCard?.id ? 'PUT' : 'POST', body: formData });
-      setForm(emptyForm); setFile(null); if (fileRef.current) fileRef.current.value = ''; setDraft(null); setRootDraft(null); setAiPrompt(''); setFormStatus({ message: isEditing ? 'Vocabulary updated successfully.' : 'New vocabulary saved successfully.', type: 'success' });
+      await apiJson('/api/vocabulary', { method: 'POST', body: formData });
+      setForm(emptyForm); setFile(null); if (fileRef.current) fileRef.current.value = ''; setDraft(null); setRootDraft(null); setAiPrompt(''); setFormStatus({ message: 'New vocabulary saved successfully.', type: 'success' });
       onSaved();
     } catch (error) { setFormStatus({ message: error.message, type: 'error' }); }
     finally { setSaving(false); }
@@ -146,7 +137,7 @@ export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onT
 
     <Card as="form" padded className={styles.form} ref={formRef} onSubmit={submit}>
       <div className={styles.cardHeading}>
-        <div><span className="section-label">VOCABULARY DETAILS</span><h2>{editingCard ? 'Edit vocabulary card' : 'Create a new card'}</h2></div>
+        <div><span className="section-label">VOCABULARY DETAILS</span><h2>Create a new card</h2></div>
         <span className={styles.requiredNote}>* required</span>
       </div>
       <div className={styles.formGrid}>
@@ -168,7 +159,7 @@ export function AddView({ active, editingCard, onVocabularyChanged, onSaved, onT
       {file && <div className={styles.preview}><img src={imageUrl} alt="Selected image preview"/><span title={file.name}>{file.name} · {(file.size / 1024 / 1024).toFixed(2)}MB</span><IconButton label="Remove selected image" onClick={() => { setFile(null); if (fileRef.current) fileRef.current.value = ''; }}><X size={16} aria-hidden="true" /></IconButton></div>}
       <div className={styles.actions}>
         <span className={styles.formStatus} data-tone={formStatus.type || undefined} role="status">{formStatus.type === 'success' && <CircleCheck size={16} aria-hidden="true" />}{formStatus.message}</span>
-        <Button variant="primary" type="submit" loading={saving} iconEnd={<ArrowRight size={16} aria-hidden="true" />}>{saving ? 'Saving…' : editingCard ? 'Update vocabulary' : 'Save vocabulary'}</Button>
+        <Button variant="primary" type="submit" loading={saving} iconEnd={<ArrowRight size={16} aria-hidden="true" />}>{saving ? 'Saving…' : 'Save vocabulary'}</Button>
       </div>
     </Card>
   </Page>;

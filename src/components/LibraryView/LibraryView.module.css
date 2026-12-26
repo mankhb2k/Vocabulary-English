@@ -55,6 +55,18 @@
   flex: 0 0 auto;
   color: var(--coral);
 }
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.match {
+  display: block;
+  margin-top: var(--space-4);
+  color: var(--navy);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
 .tile h3 {
   margin: var(--space-6) 0 var(--space-3);
   color: var(--navy);
@@ -129,7 +141,6 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: start;
-  gap: 0 var(--space-12);
   padding: 0 var(--space-9) var(--space-9);
 }
 .section {
@@ -167,17 +178,65 @@
   color: var(--coral);
   font-weight: var(--font-weight-extrabold);
 }
-.familyHeading {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-3);
+.senses {
+  display: grid;
+  gap: var(--space-9);
+  margin: 0;
+  padding-left: var(--space-9);
 }
-.familyRoot {
+.senses > li::marker {
+  color: var(--coral);
+  font-weight: var(--font-weight-extrabold);
+}
+.pos {
+  display: block;
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+  font-style: italic;
+}
+.senses .definition {
+  display: block;
+}
+.senses .examples {
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+.forms {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+}
+.forms dt {
   color: var(--muted);
   font-size: var(--font-size-sm);
 }
-.familyList {
+.forms dd {
+  margin: var(--space-1) 0 0;
+  font-weight: var(--font-weight-bold);
+}
+.derived {
+  display: grid;
+  gap: var(--space-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.derived p {
+  margin: var(--space-1) 0 0;
+  line-height: 1.55;
+}
+.derived strong {
+  color: var(--navy);
+  font-size: var(--font-size-lg);
+}
+.derived .pos {
+  display: inline;
+  margin-left: var(--space-3);
+}
+.derived .derivedExample {
+  color: var(--muted);
+}
+.links {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-3);
@@ -190,11 +249,10 @@
     padding: var(--space-12) var(--space-14);
   }
   .content {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
     padding: 0 var(--space-14) var(--space-12);
   }
-  .family {
-    grid-column: 1 / -1;
+  .forms {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 599px) {

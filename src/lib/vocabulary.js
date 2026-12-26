@@ -1,24 +1,46 @@
 export const PLACEHOLDER_IMAGE = '/api/vocabulary-image?key=placeholder-1.png';
 
+// Curated cards carry senses, forms and related words. Cards saved from Add word only
+// have the plain-text definition and examples.
 export function cardFromDatabase(item) {
-  const examples = exampleList(item.examples || item.example);
-  const isUserCard = item.source !== 'system';
-  const isFamilyCard = Boolean(item.familyRoot);
+  const senses = Array.isArray(item.senses) ? item.senses : [];
   return {
     id: item.id,
     english: item.word,
     definition: item.definition || 'A word added to your personal vocabulary.',
-    notes: item.notes || (isUserCard ? 'A custom card from your personal vocabulary.' : 'Listen to the pronunciation and practise the word in context.'),
+    notes: senses.length ? item.note || '' : item.notes || '',
     topic: item.topic || 'other',
-    category: item.isFamilyRoot ? 'WORD FAMILY ROOT' : isUserCard ? 'MY VOCABULARY' : isFamilyCard ? 'WORD FAMILY' : 'CORE VOCABULARY',
     pronunciation: item.pronunciation || '',
-    examples,
-    partsOfSpeech: partsOfSpeech(item.definition),
+    examples: exampleList(item.examples || item.example),
+    senses,
+    forms: item.forms || {},
+    related: item.related || [],
+    seeAlso: item.seeAlso || [],
+    partsOfSpeech: senses.length ? sensePartsOfSpeech(senses) : partsOfSpeech(item.definition),
     imageUrl: item.imageUrl,
-    familyId: item.familyRoot || '',
-    isFamilyRoot: Boolean(item.isFamilyRoot),
-    isCustom: isUserCard,
   };
+}
+
+function sensePartsOfSpeech(senses) {
+  const found = new Set(senses.map((sense) => sense.pos));
+  return PARTS_OF_SPEECH.filter((name) => found.has(name.toLowerCase()));
+}
+
+function otherWords(card) {
+  return [...Object.values(card.forms).flat(), ...card.related.map((item) => item.word)];
+}
+
+export function matchesQuery(card, query) {
+  const needle = query.trim().toLowerCase();
+  if (!needle) return true;
+  return [card.english, card.definition, ...otherWords(card)].some((value) => value.toLowerCase().includes(needle));
+}
+
+// The word form or derived word that made a card match, when its headword did not.
+export function matchedWord(card, query) {
+  const needle = query.trim().toLowerCase();
+  if (!needle || card.english.toLowerCase().includes(needle)) return '';
+  return otherWords(card).find((word) => word.toLowerCase().includes(needle)) || '';
 }
 
 export function exampleList(value) {

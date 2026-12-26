@@ -1,0 +1,71 @@
+import { useState } from 'react';
+import { ArrowLeft, Star, Volume2 } from 'lucide-react';
+import styles from './LibraryView.module.css';
+import { Badge, Button, Card, IconButton } from '../ui/index.js';
+import { definitionLines, PLACEHOLDER_IMAGE } from '../../lib/vocabulary.js';
+
+const formLabels = { verb: 'Verb forms', noun: 'Plural', adjective: 'Comparative and superlative', adverb: 'Comparative and superlative (adverb)' };
+
+function Section({ title, children }) {
+  return <section className={styles.section}><span className="section-label">{title}</span>{children}</section>;
+}
+
+function Examples({ items }) {
+  return <ul className={styles.examples}>{items.map((example, index) => <li key={index}>{example}</li>)}</ul>;
+}
+
+// Cards saved from Add word have no senses, only a plain definition and a list of examples.
+function PlainContent({ card }) {
+  return <>
+    <Section title="ENGLISH DEFINITION">
+      <p className={styles.definition}>{definitionLines(card.definition).map((line, index) => <span className="definition-line" key={`${line.label}-${index}`}>{line.label && <strong>{line.label} </strong>}{line.text}</span>)}</p>
+    </Section>
+    {card.examples.length > 0 && <Section title="EXAMPLES"><Examples items={card.examples}/></Section>}
+  </>;
+}
+
+export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onToggleFavorite }) {
+  const [image, setImage] = useState(card.imageUrl || PLACEHOLDER_IMAGE);
+  const forms = Object.keys(formLabels).filter((pos) => card.forms[pos]).map((pos) => [pos, card.forms[pos]]);
+  const seeAlso = card.seeAlso.map((word) => cards.find((item) => item.english.toLowerCase() === word.toLowerCase())).filter(Boolean);
+
+  return <section className={styles.detail} aria-live="polite">
+    <Button variant="ghost" size="small" icon={<ArrowLeft size={16} aria-hidden="true" />} onClick={onBack}>Back</Button>
+    <Card as="article" className={styles.detailCard}>
+      <div className={styles.hero}>
+        <img className={styles.heroImage} src={image} onError={() => setImage('/placeholder-1.png')} alt={`Illustration for ${card.english}`}/>
+        <div className={styles.heading}>
+          <div className={styles.headingTop}>
+            <span className={styles.badges}>{card.partsOfSpeech.map((name) => <Badge key={name}>{name}</Badge>)}</span>
+            <IconButton label="Save this card" onClick={onToggleFavorite} aria-pressed={favorite}><Star className={favorite ? styles.favoriteIcon : undefined} size={20} fill={favorite ? 'currentColor' : 'none'} aria-hidden="true" /></IconButton>
+          </div>
+          <h2>{card.english}</h2>
+          <div className={styles.pronunciation}><span>{card.pronunciation || 'Press the speaker to listen'}</span><IconButton variant="iconOutline" label="Play pronunciation" onClick={onSpeak}><Volume2 size={16} aria-hidden="true" /></IconButton></div>
+        </div>
+      </div>
+      <div className={styles.content}>
+        {card.senses.length ? <Section title="MEANINGS">
+          <ol className={styles.senses}>{card.senses.map((sense) => <li key={`${sense.pos}-${sense.definition}`}>
+            <span className={styles.pos}>{sense.pos}</span>
+            <span className={styles.definition}>{sense.definition}</span>
+            <Examples items={sense.examples}/>
+          </li>)}</ol>
+        </Section> : <PlainContent card={card}/>}
+        {forms.length > 0 && <Section title="WORD FORMS">
+          <dl className={styles.forms}>{forms.map(([pos, words]) => <div key={pos}><dt>{formLabels[pos]}</dt><dd>{words.join(', ')}</dd></div>)}</dl>
+        </Section>}
+        {card.related.length > 0 && <Section title="DERIVED WORDS">
+          <ul className={styles.derived}>{card.related.map((item) => <li key={item.word}>
+            <strong>{item.word}</strong><span className={styles.pos}>{item.pos}</span>
+            <p>{item.definition}</p>
+            <p className={styles.derivedExample}>{item.example}</p>
+          </li>)}</ul>
+        </Section>}
+        {card.notes && <Section title="USAGE NOTE"><p className={styles.notes}>{card.notes}</p></Section>}
+        {seeAlso.length > 0 && <Section title="SEE ALSO">
+          <div className={styles.links}>{seeAlso.map((item) => <Button key={item.id} variant="secondary" size="small" onClick={() => onOpen(item)}>{item.english}</Button>)}</div>
+        </Section>}
+      </div>
+    </Card>
+  </section>;
+}
