@@ -1,0 +1,204 @@
+#	verb	past	group	meaning	pattern
+1	be	was/were	Lõi	là/thì/ở	
+2	have	had	Lõi	có	
+3	do	did	Lõi	làm	
+4	get	got	Lõi	nhận/lấy/trở nên	
+5	make	made	Lõi	làm ra/tạo	
+6	take	took	Lõi	lấy/mất thời gian	
+7	go	went	Lõi	đi	
+8	come	came	Lõi	đến	
+9	see	saw	Lõi	thấy	
+10	know	knew	Lõi	biết	
+11	think	thought	Lõi	nghĩ	
+12	want	wanted	Lõi	muốn	to + V
+13	need	needed	Lõi	cần	to + V
+14	like	liked	Lõi	thích	to + V
+15	feel	felt	Lõi	cảm thấy	
+16	say	said	Lõi	nói rằng	
+17	tell	told	Lõi	bảo/kể	
+18	give	gave	Lõi	cho	
+19	find	found	Lõi	tìm thấy	
+20	keep	kept	Lõi	giữ	V-ing
+21	wake up	woke up	Hàng ngày	thức dậy	
+22	get up	got up	Hàng ngày	dậy	
+23	eat	ate	Hàng ngày	ăn	
+24	drink	drank	Hàng ngày	uống	
+25	sleep	slept	Hàng ngày	ngủ	
+26	buy	bought	Hàng ngày	mua	
+27	pay	paid	Hàng ngày	trả tiền	
+28	sell	sold	Hàng ngày	bán	
+29	open	opened	Hàng ngày	mở	
+30	close	closed	Hàng ngày	đóng	
+31	start	started	Hàng ngày	bắt đầu	
+32	finish	finished	Hàng ngày	kết thúc	V-ing
+33	wait	waited	Hàng ngày	đợi	
+34	meet	met	Hàng ngày	gặp	
+35	talk	talked	Hàng ngày	nói chuyện	
+36	speak	spoke	Hàng ngày	nói	
+37	ask	asked	Hàng ngày	hỏi	
+38	answer	answered	Hàng ngày	trả lời	
+39	listen	listened	Hàng ngày	nghe	
+40	watch	watched	Hàng ngày	xem	
+41	read	read	Hàng ngày	đọc	
+42	write	wrote	Hàng ngày	viết	
+43	call	called	Hàng ngày	gọi	
+44	send	sent	Hàng ngày	gửi	
+45	receive	received	Hàng ngày	nhận	
+46	help	helped	Hàng ngày	giúp	
+47	try	tried	Hàng ngày	thử/cố	to + V
+48	use	used	Hàng ngày	dùng	
+49	look for	looked for	Hàng ngày	tìm kiếm	
+50	put	put	Hàng ngày	đặt	
+51	bring	brought	Hàng ngày	mang đến	
+52	leave	left	Hàng ngày	rời đi	
+53	arrive	arrived	Hàng ngày	đến nơi	
+54	stay	stayed	Hàng ngày	ở lại	
+55	live	lived	Hàng ngày	sống	
+56	work	worked	Hàng ngày	làm việc	
+57	play	played	Hàng ngày	chơi	
+58	learn	learned	Hàng ngày	học	to + V
+59	teach	taught	Hàng ngày	dạy	
+60	remember	remembered	Hàng ngày	nhớ	to + V
+61	forget	forgot	Hàng ngày	quên	to + V
+62	understand	understood	Hàng ngày	hiểu	
+63	check	checked	Công việc / IT	kiểm tra	
+64	fix	fixed	Công việc / IT	sửa	
+65	change	changed	Công việc / IT	thay đổi	
+66	update	updated	Công việc / IT	cập nhật	
+67	create	created	Công việc / IT	tạo	
+68	delete	deleted	Công việc / IT	xóa	
+69	add	added	Công việc / IT	thêm	
+70	remove	removed	Công việc / IT	gỡ bỏ	
+71	build	built	Công việc / IT	xây/dựng	
+72	test	tested	Công việc / IT	kiểm thử	
+73	deploy	deployed	Công việc / IT	triển khai	
+74	release	released	Công việc / IT	phát hành	
+75	review	reviewed	Công việc / IT	xem lại	
+76	share	shared	Công việc / IT	chia sẻ	
+77	discuss	discussed	Công việc / IT	thảo luận	
+78	decide	decided	Công việc / IT	quyết định	to + V
+79	plan	planned	Công việc / IT	lên kế hoạch	to + V
+80	prepare	prepared	Công việc / IT	chuẩn bị	
+81	report	reported	Công việc / IT	báo cáo	
+82	explain	explained	Công việc / IT	giải thích	
+83	show	showed	Công việc / IT	cho xem	
+84	improve	improved	Công việc / IT	cải thiện	
+85	support	supported	Công việc / IT	hỗ trợ	
+86	manage	managed	Công việc / IT	quản lý	
+87	handle	handled	Công việc / IT	xử lý	
+88	solve	solved	Công việc / IT	giải quyết	
+89	set up	set up	Công việc / IT	thiết lập	
+90	log in	logged in	Công việc / IT	đăng nhập	
+91	log out	logged out	Công việc / IT	đăng xuất	
+92	upload	uploaded	Công việc / IT	tải lên	
+93	download	downloaded	Công việc / IT	tải xuống	
+94	save	saved	Công việc / IT	lưu	
+95	load	loaded	Công việc / IT	tải	
+96	run	ran	Công việc / IT	chạy	
+97	stop	stopped	Công việc / IT	dừng	V-ing
+98	fail	failed	Công việc / IT	thất bại	
+99	break	broke	Công việc / IT	hỏng/làm hỏng	
+100	travel	traveled	Du lịch	du lịch	
+101	visit	visited	Du lịch	thăm	
+102	book	booked	Du lịch	đặt trước	
+103	cancel	canceled	Du lịch	hủy	
+104	check in	checked in	Du lịch	nhận phòng	
+105	check out	checked out	Du lịch	trả phòng	
+106	order	ordered	Du lịch	gọi món/đặt	
+107	choose	chose	Du lịch	chọn	
+108	lose	lost	Du lịch	mất	
+109	miss	missed	Du lịch	lỡ	
+110	catch	caught	Du lịch	bắt kịp	
+111	drive	drove	Du lịch	lái	
+112	walk	walked	Du lịch	đi bộ	
+113	turn	turned	Du lịch	rẽ	
+114	cross	crossed	Du lịch	băng qua	
+115	follow	followed	Du lịch	đi theo	
+116	ask for	asked for	Du lịch	xin/yêu cầu	
+117	figure out	figured out	Động từ cụm	tìm ra/hiểu ra	
+118	find out	found out	Động từ cụm	phát hiện	
+119	come up with	came up with	Động từ cụm	nghĩ ra	
+120	deal with	dealt with	Động từ cụm	xử lý	
+121	look forward to	looked forward to	Động từ cụm	mong chờ	to + V-ing
+122	get used to	got used to	Động từ cụm	quen với	to + V-ing
+123	run out of	ran out of	Động từ cụm	hết sạch	
+124	take care of	took care of	Động từ cụm	lo liệu	
+125	make sure	made sure	Động từ cụm	đảm bảo	
+126	pick up	picked up	Động từ cụm	đón/nhặt	
+127	drop off	dropped off	Động từ cụm	thả/giao	
+128	turn on	turned on	Động từ cụm	bật	
+129	turn off	turned off	Động từ cụm	tắt	
+130	put on	put on	Động từ cụm	mặc vào	
+131	take off	took off	Động từ cụm	cởi ra	
+132	go out	went out	Động từ cụm	đi ra	
+133	come back	came back	Động từ cụm	quay lại	
+134	wait for	waited for	Động từ cụm	đợi	
+135	talk to	talked to	Động từ cụm	nói với	
+136	think about	thought about	Động từ cụm	nghĩ về	
+137	get ready	got ready	Động từ cụm	chuẩn bị	
+138	get home	got home	Động từ cụm	về nhà	
+139	give up	gave up	Động từ cụm	bỏ cuộc	
+140	hope	hoped	Hàng ngày	hy vọng	to + V
+141	believe	believed	Hàng ngày	tin rằng	
+142	happen	happened	Hàng ngày	xảy ra	
+143	seem	seemed	Hàng ngày	có vẻ	
+144	become	became	Hàng ngày	trở thành	
+145	mean	meant	Hàng ngày	có nghĩa là	
+146	hear	heard	Hàng ngày	nghe thấy	
+147	move	moved	Hàng ngày	di chuyển/chuyển	
+148	spend	spent	Hàng ngày	dành/thiêu (thời gian, tiền)	V-ing / on
+149	offer	offered	Công việc / IT	đề nghị/đưa ra	to + V
+150	consider	considered	Công việc / IT	cân nhắc	V-ing
+151	appear	appeared	Hàng ngày	xuất hiện/có vẻ	
+152	allow	allowed	Công việc / IT	cho phép	to + V
+153	include	included	Công việc / IT	bao gồm	
+154	continue	continued	Hàng ngày	tiếp tục	to + V / V-ing
+155	lead	led	Công việc / IT	dẫn dắt/dẫn đến	
+156	grow	grew	Hàng ngày	phát triển/lớn lên	
+157	win	won	Hàng ngày	thắng	
+158	love	loved	Hàng ngày	yêu/thích lắm	to + V / V-ing
+159	agree	agreed	Công việc / IT	đồng ý	to + V / with
+160	suggest	suggested	Công việc / IT	đề xuất	V-ing
+161	sit	sat	Hàng ngày	ngồi	
+162	stand	stood	Hàng ngày	đứng	
+163	carry	carried	Hàng ngày	mang/xách	
+164	hold	held	Hàng ngày	cầm/giữ	
+165	push	pushed	Hàng ngày	đẩy	
+166	pull	pulled	Hàng ngày	kéo	
+167	throw	threw	Hàng ngày	ném	
+168	fall	fell	Hàng ngày	ngã/rơi	
+169	jump	jumped	Hàng ngày	nhảy	
+170	touch	touched	Hàng ngày	chạm	
+171	point	pointed	Hàng ngày	chỉ	
+172	pass	passed	Hàng ngày	đưa qua/đi qua/đậu	
+173	return	returned	Hàng ngày	quay lại/trả lại	
+174	reach	reached	Hàng ngày	đến tới/với tới	
+175	cut	cut	Hàng ngày	cắt	
+176	fill	filled	Hàng ngày	đổ đầy/điền	
+177	clean	cleaned	Hàng ngày	dọn/làm sạch	
+178	cook	cooked	Hàng ngày	nấu	
+179	draw	drew	Hàng ngày	vẽ	
+180	enjoy	enjoyed	Hàng ngày	thích thú	V-ing
+181	laugh	laughed	Hàng ngày	cười	
+182	smile	smiled	Hàng ngày	cười mỉm	
+183	worry	worried	Hàng ngày	lo lắng	about
+184	wish	wished	Hàng ngày	ước	
+185	invite	invited	Hàng ngày	mời	
+186	join	joined	Hàng ngày	tham gia	
+187	realize	realized	Hàng ngày	nhận ra	
+188	notice	noticed	Hàng ngày	để ý thấy	
+189	prefer	preferred	Hàng ngày	thích hơn	to + V / V-ing
+190	repeat	repeated	Giao tiếp	lặp lại	
+191	describe	described	Giao tiếp	mô tả	
+192	introduce	introduced	Giao tiếp	giới thiệu	
+193	compare	compared	Giao tiếp	so sánh	
+194	increase	increased	Công việc / IT	tăng	
+195	decrease	decreased	Công việc / IT	giảm	
+196	depend	depended	Giao tiếp	phụ thuộc	on
+197	belong	belonged	Hàng ngày	thuộc về	to
+198	matter	mattered	Giao tiếp	quan trọng	
+199	exist	existed	Giao tiếp	tồn tại	
+200	look	looked	Hàng ngày	nhìn/trông có vẻ	
+201	sound	sounded	Giao tiếp	nghe có vẻ	
+202	guess	guessed	Giao tiếp	đoán	
+203	mind	minded	Giao tiếp	phiền/ngại	V-ing

@@ -9,12 +9,11 @@ function normalizeExamples(value) {
   return String(value || '')
     .split(/\r?\n/)
     .map((item) => item.replace(/^\s*(?:[-*]|\d+[.)])\s*/, '').trim())
-    .filter(Boolean)
-    .slice(0, 8);
+    .filter(Boolean);
 }
 
 function topicName(topic) {
-  return ({ greetings: 'Conversation', work: 'Work', travel: 'Travel', other: 'Other' })[topic] || 'Other';
+  return ({ daily: 'Daily', greetings: 'Conversation', work: 'Work', travel: 'Travel', other: 'Other' })[topic] || 'Other';
 }
 
 function parseJson(value, fallback) {
@@ -42,6 +41,7 @@ function toClientItem(row) {
     notes: row.usage_note || '',
     senses: parseJson(row.senses, []),
     forms: parseJson(row.forms, {}),
+    verbParts: parseJson(row.verb_parts, null),
     related: parseJson(row.related, []),
     note: row.note || '',
     seeAlso: parseJson(row.see_also, []),
@@ -60,7 +60,7 @@ export async function onRequestGet({ env, request }) {
   const sourceFilter = scope === 'all' ? "entry.source IN ('user', 'system')" : "entry.source = 'user'";
   const result = await env.DB.prepare(`
     SELECT entry.id, entry.word, entry.definition, entry.pronunciation, entry.example, entry.topic, entry.image_key, entry.created_at, entry.usage_note, entry.source,
-      entry.senses, entry.forms, entry.related, entry.note, entry.see_also, entry.images,
+      entry.senses, entry.forms, entry.related, entry.note, entry.see_also, entry.images, entry.verb_parts,
       CASE WHEN entry.is_family_root = 1 OR EXISTS (
         SELECT 1 FROM word_relations AS root_relation
         WHERE root_relation.source_word_id = entry.id
@@ -78,7 +78,6 @@ export async function onRequestGet({ env, request }) {
     WHERE ${sourceFilter}
       AND entry.word <> ''
     ORDER BY entry.created_at DESC
-    LIMIT 100
   `).all();
   return json({ items: (result.results || []).map(toClientItem) });
 }

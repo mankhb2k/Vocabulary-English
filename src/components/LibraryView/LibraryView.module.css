@@ -311,3 +311,9 @@
     justify-self: end;
   }
 }
+
+.more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-9);
+}

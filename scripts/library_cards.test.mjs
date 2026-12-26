@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { onRequestGet } from '../functions/api/vocabulary.js';
-import { cardFromDatabase, matchedWord, matchesQuery } from '../src/lib/vocabulary.js';
+import { cardFromDatabase, findCard, matchedWord, matchesQuery, verbRows } from '../src/lib/vocabulary.js';
 import { toRow } from './sync_library.mjs';
 
 const source = JSON.parse(readFileSync(new URL('../library/cards.json', import.meta.url), 'utf8'));
@@ -23,6 +23,7 @@ test('structured content reaches the app unchanged', () => {
     const actual = card(expected.word);
     assert.deepEqual(actual.senses, expected.senses);
     assert.deepEqual(actual.forms, expected.forms);
+    assert.deepEqual(actual.verbParts, expected.verbParts ?? null);
     assert.deepEqual(actual.related, expected.related);
     assert.equal(actual.notes, expected.note);
   });
@@ -31,7 +32,9 @@ test('structured content reaches the app unchanged', () => {
 test('every image reaches the app, cover first', () => {
   source.forEach((expected) => {
     const actual = card(expected.word);
-    const urls = expected.images.map((key) => `/api/vocabulary-image?key=${encodeURIComponent(key)}`);
+    // A card without a picture yet shows the placeholder.
+    const keys = expected.images.length ? expected.images : ['placeholder-1.png'];
+    const urls = keys.map((key) => `/api/vocabulary-image?key=${encodeURIComponent(key)}`);
     assert.deepEqual(actual.imageUrls, urls);
     assert.equal(actual.imageUrl, urls[0]);
   });
@@ -42,6 +45,19 @@ test('search finds a card by a word form or a derived word', () => {
   assert.ok(found('capability').includes('capable'));
   assert.equal(matchedWord(card('capable'), 'capability'), 'capability');
   assert.equal(matchedWord(card('capable'), 'capa'), '');
+});
+
+test('a phrase written in a note finds its card', () => {
+  assert.ok(found('get home').includes('get'));
+  assert.ok(found('think about').includes('think'));
+  assert.equal(findCard(cards, 'think about').english, 'think');
+  assert.equal(findCard(cards, 'get along with').english, 'get');
+  assert.equal(findCard(cards, 'get home').english, 'get');
+});
+
+test('past and past participle are shown apart from the other forms', () => {
+  assert.deepEqual(verbRows(card('take').forms.verb, card('take').verbParts), [['Past', ['took']], ['Past participle', ['taken']], ['Verb', ['takes', 'taking']]]);
+  assert.deepEqual(verbRows(card('be').forms.verb, card('be').verbParts), [['Past', ['was / were']], ['Past participle', ['been']], ['Verb', ['am', 'is', 'are', 'being']]]);
 });
 
 test('the part-of-speech filter ignores derived words', () => {

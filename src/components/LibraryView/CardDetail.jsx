@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { ArrowLeft, Star, Volume2 } from 'lucide-react';
 import styles from './LibraryView.module.css';
 import { Badge, Button, Card, IconButton } from '../ui/index.js';
-import { definitionLines, PLACEHOLDER_IMAGE } from '../../lib/vocabulary.js';
+import { definitionLines, PLACEHOLDER_IMAGE, verbRows } from '../../lib/vocabulary.js';
 
-const formLabels = { verb: 'Verb', noun: 'Plural', adjective: 'Comparative and superlative', adverb: 'Comparative and superlative (adverb)' };
+const formLabels = { noun: 'Plural', adjective: 'Comparative and superlative', adverb: 'Comparative and superlative (adverb)' };
 
 function Section({ title, children }) {
   return <section className={styles.section}><span className="section-label">{title}</span>{children}</section>;
@@ -49,7 +49,10 @@ function Gallery({ images, word }) {
 }
 
 export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onToggleFavorite }) {
-  const forms = Object.keys(formLabels).filter((pos) => card.forms[pos]).map((pos) => [pos, card.forms[pos]]);
+  const forms = [
+    ...(card.forms.verb ? verbRows(card.forms.verb, card.verbParts) : []),
+    ...Object.entries(formLabels).filter(([pos]) => card.forms[pos]).map(([pos, label]) => [label, card.forms[pos]]),
+  ];
   const seeAlso = card.seeAlso.map((word) => cards.find((item) => item.english.toLowerCase() === word.toLowerCase())).filter(Boolean);
 
   return <section className={styles.detail} aria-live="polite">
@@ -75,7 +78,7 @@ export function CardDetail({ card, cards, favorite, onBack, onOpen, onSpeak, onT
           </li>)}</ol>
         </Section> : <PlainContent card={card}/>}
         {forms.length > 0 && <Section title="WORD FORMS">
-          <dl className={styles.forms}>{forms.map(([pos, words]) => <div key={pos}><dt>{formLabels[pos]}</dt><dd>{words.join(', ')}</dd></div>)}</dl>
+          <dl className={styles.forms}>{forms.map(([label, words]) => <div key={label}><dt>{label}</dt><dd>{words.join(', ')}</dd></div>)}</dl>
         </Section>}
         {card.related.length > 0 && <Section title="DERIVED WORDS">
           <ul className={styles.derived}>{card.related.map((item) => <li key={item.word}>

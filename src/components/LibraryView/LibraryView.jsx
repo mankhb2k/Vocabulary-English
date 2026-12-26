@@ -1,12 +1,13 @@
 import styles from './LibraryView.module.css';
-import { Badge, Card, ChipGroup, EmptyState, IconButton, SearchInput, Select } from '../ui/index.js';
+import { Badge, Button, Card, ChipGroup, EmptyState, IconButton, SearchInput, Select } from '../ui/index.js';
 import { CardGrid, Page, PageHeader, Toolbar, ToolbarGroup } from '../layout/index.js';
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Shuffle, Star } from 'lucide-react';
 import { CardDetail } from './CardDetail.jsx';
 import { apiJson, cardFromDatabase, matchedWord, matchesQuery, PARTS_OF_SPEECH, PLACEHOLDER_IMAGE, topicLabel, uniqueCards } from '../../lib/vocabulary.js';
 
-const topics = [['all', 'All'], ['greetings', 'Conversation'], ['work', 'Work'], ['travel', 'Travel']];
+const topics = [['all', 'All'], ['daily', 'Daily'], ['greetings', 'Conversation'], ['work', 'Work'], ['travel', 'Travel']];
+const PAGE_SIZE = 60;
 
 function CardTile({ card, favorite, match, onOpen }) {
   const [image, setImage] = useState(card.imageUrl || PLACEHOLDER_IMAGE);
@@ -32,6 +33,7 @@ export function LibraryView({ active, cardWord, onNavigate, onToast }) {
   const [sort, setSort] = useState('az');
   const [randomOrder, setRandomOrder] = useState([]);
   const [selected, setSelected] = useState(null);
+  const [shown, setShown] = useState(PAGE_SIZE);
   const [favorites, setFavorites] = useState(() => JSON.parse(localStorage.getItem('englishCardsFavorites') || '[]'));
 
   useEffect(() => {
@@ -50,6 +52,9 @@ export function LibraryView({ active, cardWord, onNavigate, onToast }) {
     } else result.sort((a, b) => a.english.localeCompare(b.english, undefined, { sensitivity: 'base' }));
     return result;
   }, [cards, topic, wordType, query, sort, randomOrder]);
+
+  // A new search, filter or order starts again from the first page.
+  useEffect(() => { setShown(PAGE_SIZE); }, [topic, wordType, query, sort, randomOrder]);
 
   const wordTypes = useMemo(() => PARTS_OF_SPEECH.filter((name) => cards.some((card) => card.partsOfSpeech.includes(name))), [cards]);
 
@@ -93,7 +98,8 @@ export function LibraryView({ active, cardWord, onNavigate, onToast }) {
         </ToolbarGroup>
       </Toolbar>
       <div className={styles.results}>
-        {filtered.length ? <CardGrid>{filtered.slice(0, 60).map((card) => <CardTile key={card.id || card.english} card={card} favorite={isFavorite(card.english)} match={matchedWord(card, query)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
+        {filtered.length ? <CardGrid>{filtered.slice(0, shown).map((card) => <CardTile key={card.id || card.english} card={card} favorite={isFavorite(card.english)} match={matchedWord(card, query)} onOpen={() => openCard(card)}/>)}</CardGrid> : <EmptyState>No matching cards found.</EmptyState>}
+        {filtered.length > shown && <div className={styles.more}><Button variant="secondary" onClick={() => setShown(shown + PAGE_SIZE)}>Show more</Button></div>}
       </div>
     </> : <CardDetail key={selected.id} card={selected} cards={cards} favorite={isFavorite(selected.english)} onBack={() => onNavigate('library')} onOpen={openCard} onSpeak={speak} onToggleFavorite={toggleFavorite}/>}
   </Page>;

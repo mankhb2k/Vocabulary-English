@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { exampleList, partsOfSpeech } from '../src/lib/vocabulary.js';
+import { partsOfSpeech } from '../src/lib/vocabulary.js';
 import { toRow, toSql } from './sync_library.mjs';
 
 const cards = JSON.parse(readFileSync(new URL('../library/cards.json', import.meta.url), 'utf8'));
@@ -14,8 +14,10 @@ test('the current web app reads the same parts of speech as the card senses', ()
   });
 });
 
-test('no example is cut off by the limit of the current API', () => {
-  cards.forEach((card) => assert.ok(exampleList(toRow(card).example).length <= 8, card.word));
+test('a card without a picture is stored with an empty cover key', () => {
+  const row = toRow({ ...cards[0], images: [] });
+  assert.equal(row.image_key, '');
+  assert.equal(row.images, '[]');
 });
 
 test('quotes are escaped in the generated SQL', () => {

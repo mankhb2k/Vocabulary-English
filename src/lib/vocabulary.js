@@ -14,6 +14,7 @@ export function cardFromDatabase(item) {
     examples: exampleList(item.examples || item.example),
     senses,
     forms: item.forms || {},
+    verbParts: item.verbParts || null,
     related: item.related || [],
     seeAlso: item.seeAlso || [],
     partsOfSpeech: senses.length ? sensePartsOfSpeech(senses) : partsOfSpeech(item.definition),
@@ -27,8 +28,24 @@ function sensePartsOfSpeech(senses) {
   return PARTS_OF_SPEECH.filter((name) => found.has(name.toLowerCase()));
 }
 
+// The English side of each "phrase — meaning" note line, without its "+ V" or "sb/sth" slot.
+function notePhrases(card) {
+  return (card.notes || '').split('\n').filter((line) => line.includes(' — ')).map((line) => line.split(' — ')[0]
+    .split(/ \+ | \(| → | \/ |…/)[0]
+    .replace(/(\s+(sth|sb|something|someone))+\s*$/i, '')
+    .trim()).filter(Boolean);
+}
+
 function otherWords(card) {
-  return [...Object.values(card.forms).flat(), ...card.related.map((item) => item.word)];
+  return [...Object.values(card.forms).flat(), ...card.related.map((item) => item.word), ...notePhrases(card)];
+}
+
+// Past and past participle get their own rows; the verb row keeps the remaining forms.
+export function verbRows(forms, parts) {
+  if (!parts) return [['Verb', forms]];
+  const listed = `${parts.past} / ${parts.participle}`.split('/').map((value) => value.trim().toLowerCase());
+  const rest = forms.filter((form) => !listed.includes(form.toLowerCase()));
+  return [['Past', [parts.past]], ['Past participle', [parts.participle]], ...(rest.length ? [['Verb', rest]] : [])];
 }
 
 export function matchesQuery(card, query) {
@@ -95,7 +112,7 @@ export async function apiJson(url, options) {
 }
 
 export function topicLabel(topic) {
-  return ({ greetings: 'Conversation', work: 'Work', travel: 'Travel' })[topic] || 'Other';
+  return ({ daily: 'Daily', greetings: 'Conversation', work: 'Work', travel: 'Travel' })[topic] || 'Other';
 }
 
 export function uniqueCards(cards) {

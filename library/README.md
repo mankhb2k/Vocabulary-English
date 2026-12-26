@@ -9,10 +9,11 @@
 | `id` | Mã cố định của thẻ. Giữ nguyên khi sửa thẻ. |
 | `word` | Từ gốc, viết thường (trừ tên riêng). |
 | `pronunciation` | IPA giọng Mỹ, đặt giữa hai dấu `/`. |
-| `topic` | `greetings`, `work`, `travel` hoặc `other`. |
-| `images` | 1 đến 5 khóa ảnh trên R2. Ảnh đầu tiên là ảnh bìa. |
+| `topic` | `daily`, `greetings` (hiện là Conversation), `work`, `travel` hoặc `other`. |
+| `images` | Tối đa 5 khóa ảnh trên R2. Ảnh đầu tiên là ảnh bìa. Chưa có ảnh thì để `[]`, web hiện ảnh tạm. |
 | `senses` | Các nghĩa: `pos`, `definition`, `examples`. |
 | `forms` | Dạng biến đổi ngữ pháp, chia nhóm theo loại từ (xem bên dưới). Chỉ liệt kê. |
+| `verbParts` | Quá khứ và quá khứ phân từ, bắt buộc khi có `forms.verb` (xem bên dưới). |
 | `related` | Từ phái sinh: `word`, `pos`, `definition`, `example`. |
 | `note` | Cụm từ đi kèm và cách dùng trong câu (xem bên dưới). Có thể để trống. |
 | `seeAlso` | Các thẻ khác dễ nhầm hoặc liên quan. |
@@ -41,6 +42,8 @@
 | `noun` | Số nhiều | `empties` |
 | `adjective`, `adverb` | So sánh hơn, so sánh nhất | `emptier`, `emptiest` |
 
+Thẻ có nhóm `verb` phải ghi thêm `verbParts`, ví dụ `{ "past": "took", "participle": "taken" }`. Hai cách viết thì ngăn bằng ` / ` (`was / were`). Mỗi cách viết phải có trong `forms.verb` hoặc chính là từ gốc.
+
 Chỉ có nhóm khi thẻ có nghĩa thuộc loại từ đó. Một cách viết được xuất hiện ở hai nhóm. Từ không có biến đổi thì để `{}`.
 
 ## Note
@@ -53,6 +56,14 @@ capable of + V-ing — có khả năng làm gì
 
 - Bên trái dấu ` — ` là cụm tiếng Anh, phải chứa từ gốc hoặc một dạng trong `forms`. Bên phải là nghĩa tiếng Việt.
 - Lưu ý chung không phải cụm từ thì viết thành một dòng riêng, không có dấu ` — `.
+- Cụm bên trái được dùng để tìm kiếm: gõ *get home* sẽ ra thẻ `get`.
+
+Với động từ thông dụng, note là chỗ tóm lại cách dùng hằng ngày, theo thứ tự:
+
+1. Cách nói thường gặp của các dạng (nói tắt, *gonna*, *gotta*).
+2. Mẫu câu (`to + V`, `V-ing`, `someone + V`).
+3. Cụm đi kèm.
+4. Lỗi dễ sai và cách phân biệt với từ gần nghĩa.
 
 ## Khi nào chung thẻ, khi nào tách thẻ
 
@@ -64,6 +75,10 @@ Câu hỏi quyết định: **biết từ gốc thì có đoán được nghĩa 
 | Từ phái sinh, đoán được nghĩa | `related` | `capable` → `capability` |
 | Nghĩa đã đổi, không đoán được | Thẻ riêng | `hard` và `hardly`, `glass` và `glasses`, `build` và `building` |
 | Cùng cách viết, nhiều nghĩa | Một thẻ, nhiều `senses` | `sentence`: câu văn, bản án, kết án |
+| Động từ + giới từ, nghĩa vẫn đoán được | Một dòng trong `note` của động từ | *think about*, *get home* |
+| Cụm động từ nghĩa mới | Thẻ riêng | *give up*, *look for* |
+
+Cụm động từ tách được (*turn the light off*) vẫn được tính là chứa cụm *turn off*.
 
 Phân từ dùng như tính từ (`proposed`) nằm ở `forms`, trừ khi nghĩa đã đổi.
 
@@ -72,6 +87,7 @@ Phân từ dùng như tính từ (`proposed`) nằm ở `forms`, trừ khi nghĩ
 - Mỗi `sense` là một nghĩa, có một loại từ và ít nhất một ví dụ.
 - Chỉ ghi một loại từ khi **đúng cách viết đó** được dùng như vậy. `manual` không phải động từ.
 - Mỗi thẻ có ít nhất 3 ví dụ.
+- Danh sách động từ cần làm nằm ở `library/verbs.tsv`. Cột khung câu ví dụ trong sheet gốc không dùng, vì ghép máy ra câu sai.
 - Mỗi ví dụ phải chứa từ gốc hoặc một dạng trong `forms`. Ví dụ của từ phái sinh phải chứa từ phái sinh đó.
 - `definition` viết bằng tiếng Anh đơn giản, không mở đầu bằng "Noun:" hay "Verb:".
 - Ví dụ là câu tiếng Anh tự nhiên, không mở đầu bằng nhãn loại từ.
@@ -104,4 +120,6 @@ npx wrangler d1 execute english-cards-db --remote --command "SELECT word, senten
 
    Script chỉ thêm và cập nhật thẻ, không xóa. Không dùng `wrangler d1 migrations apply`: `0014`–`0019` đã được chạy tay mà không được ghi nhận, nên lệnh này sẽ chạy lại chúng.
 
-Validator bắt được lỗi cấu trúc: trùng từ, nghĩa thiếu ví dụ, ví dụ không chứa từ, thiếu ảnh. Nó **không** bắt được lỗi ngữ pháp hay định nghĩa sai, nên vẫn phải đọc duyệt.
+Muốn duyệt riêng vài thẻ thì ghi từ sau `--review`: `node scripts/validate_library.mjs --review be have do`.
+
+Validator bắt được lỗi cấu trúc: trùng từ, nghĩa thiếu ví dụ, ví dụ không chứa từ, thiếu quá khứ phân từ. Nó **không** bắt được lỗi ngữ pháp hay định nghĩa sai, nên vẫn phải đọc duyệt.

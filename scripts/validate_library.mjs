@@ -1,10 +1,10 @@
 // Kiểm tra library/cards.json theo chuẩn trong library/README.md.
-// Dùng: node scripts/validate_library.mjs [--review]
+// Dùng: node scripts/validate_library.mjs [--review [từ...]]
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const PARTS_OF_SPEECH = ['noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun', 'interjection', 'determiner'];
-const TOPICS = ['greetings', 'work', 'travel', 'other'];
+const TOPICS = ['daily', 'greetings', 'work', 'travel', 'other'];
 export const FORM_GROUPS = { verb: 'Động từ', noun: 'Danh từ số nhiều', adjective: 'So sánh (tính từ)', adverb: 'So sánh (trạng từ)' };
 export const MAX_IMAGES = 5;
 const POS_LABEL = new RegExp(`^\\s*\\(?(${PARTS_OF_SPEECH.join('|')})\\)?\\s*:`, 'i');
@@ -16,8 +16,14 @@ const escape = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // Mỗi từ là một thư mục trên R2: vocabulary/<slug>/...
 export const slug = (word) => word.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 
+// Cụm động từ tách được: "turn off" khớp cả "turn the light off" (chen tối đa 4 chữ sau động từ).
+function phrasePattern(phrase) {
+  const [first, ...rest] = phrase.split(' ').map(escape);
+  return rest.length ? `${first}(?:\\s+[a-z'’-]+){0,4}?\\s+${rest.join('\\s+')}` : first;
+}
+
 function containsAny(sentence, words) {
-  return words.some((word) => word && new RegExp(`(?<![a-z])${escape(word)}(?![a-z])`, 'i').test(sentence));
+  return words.some((word) => word && new RegExp(`(?<![a-z])${phrasePattern(word)}(?![a-z])`, 'i').test(sentence));
 }
 
 // Các đuôi thường gặp, đủ để nhận ra từ phái sinh trong câu ví dụ của nó.
@@ -52,7 +58,6 @@ export function validateLibrary(cards) {
     if (!/^\/[^/]+\/$/.test(text(card.pronunciation))) fail('phiên âm phải có dạng /.../');
     if (!TOPICS.includes(card.topic)) fail(`topic không hợp lệ: ${card.topic}`);
     const images = list(card.images).map(text);
-    if (!images.length) fail('thiếu ảnh');
     if (images.length > MAX_IMAGES) fail(`tối đa ${MAX_IMAGES} ảnh, đang có ${images.length}`);
     if (new Set(images).size !== images.length) fail('ảnh bị lặp');
     const folder = `vocabulary/${slug(word)}/`;
@@ -73,6 +78,19 @@ export function validateLibrary(cards) {
       if (new Set(group.map((form) => form.toLowerCase())).size !== group.length) fail(`${where}: bị lặp`);
       forms.push(...group);
     });
+
+    // Thẻ có dạng động từ phải ghi rõ quá khứ và quá khứ phân từ.
+    const parts = card.verbParts;
+    if (groups.verb && !parts) fail('thiếu verbParts (quá khứ và quá khứ phân từ)');
+    if (parts) {
+      if (!groups.verb) fail('verbParts: thẻ không có dạng động từ');
+      const known = [word, ...list(groups.verb)].map((form) => text(form).toLowerCase());
+      ['past', 'participle'].forEach((key) => {
+        const values = text(parts[key]).split('/').map((value) => value.trim().toLowerCase()).filter(Boolean);
+        if (!values.length) fail(`verbParts: thiếu ${key}`);
+        values.filter((value) => !known.includes(value)).forEach((value) => fail(`verbParts.${key}: "${value}" không có trong forms.verb`));
+      });
+    }
 
     if (!senses.length) fail('phải có ít nhất 1 nghĩa');
     let exampleCount = 0;
@@ -118,7 +136,8 @@ export function validateLibrary(cards) {
 
 export function renderReview(cards, imageBase) {
   const sections = cards.map((card) => {
-    const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', card.images.map((key) => `![${card.word}](${imageBase}${encodeURIComponent(key)})`).join('\n'), ''];
+    const images = card.images.map((key) => `![${card.word}](${imageBase}${encodeURIComponent(key)})`).join('\n') || '_Chưa có ảnh._';
+    const lines = [`## ${card.word}  ${card.pronunciation}`, '', `Chủ đề: ${card.topic}`, '', images, ''];
     card.senses.forEach((sense, index) => {
       lines.push(`${index + 1}. _${sense.pos}_: ${sense.definition}`);
       sense.examples.forEach((example) => lines.push(`   - ${example}`));
@@ -127,6 +146,7 @@ export function renderReview(cards, imageBase) {
     if (groups.length) {
       lines.push('', '**Dạng biến đổi:**');
       groups.forEach(([pos, values]) => lines.push(`- ${FORM_GROUPS[pos]}: ${values.join(', ')}`));
+      if (card.verbParts) lines.push(`- Quá khứ: ${card.verbParts.past}. Quá khứ phân từ: ${card.verbParts.participle}`);
     }
     if (card.related?.length) {
       lines.push('', '**Từ phái sinh:**');
@@ -148,9 +168,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     process.exit(1);
   }
   console.log(`Đạt: ${cards.length} thẻ, không có lỗi.`);
-  if (process.argv.includes('--review')) {
+  const bare = cards.filter((card) => !card.images.length).length;
+  if (bare) console.log(`${bare} thẻ chưa có ảnh.`);
+  const flag = process.argv.indexOf('--review');
+  if (flag >= 0) {
+    // Không ghi từ nào thì duyệt tất cả; có ghi thì chỉ duyệt các thẻ đó.
+    const wanted = process.argv.slice(flag + 1);
     const target = new URL('../library/REVIEW.md', import.meta.url);
-    writeFileSync(target, renderReview(cards, 'https://english-cards-54m.pages.dev/api/vocabulary-image?key='));
+    writeFileSync(target, renderReview(wanted.length ? cards.filter((card) => wanted.includes(card.word)) : cards, 'https://english-cards-54m.pages.dev/api/vocabulary-image?key='));
     console.log(`Đã tạo ${fileURLToPath(target)}`);
   }
 }

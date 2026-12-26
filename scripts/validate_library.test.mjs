@@ -34,7 +34,7 @@ test('every sense needs an example', () => {
 
 test('an example must contain the word or one of its forms as a whole word', () => {
   const senses = [{ pos: 'verb', definition: 'to remove everything.', examples: ['He emptied it.', 'Empty it now.', 'Its emptiness is obvious.'] }];
-  const errors = validateLibrary([card({ senses, forms: { verb: ['emptied'] } })]);
+  const errors = validateLibrary([card({ senses, forms: { verb: ['emptied'] }, verbParts: { past: 'emptied', participle: 'emptied' } })]);
   assert.equal(errors.length, 1);
   assert.match(errors[0], /Its emptiness is obvious/);
 });
@@ -59,9 +59,27 @@ test('a word with its own card cannot also be a related word', () => {
   hasError([card(), emptiness], 'đã có thẻ riêng');
 });
 
-test('an image and a slashed pronunciation are required', () => {
-  hasError([card({ images: [] })], 'thiếu ảnh');
+test('a slashed pronunciation is required, an image is not', () => {
+  assert.deepEqual(validateLibrary([card({ images: [], topic: 'daily' })]), []);
   hasError([card({ pronunciation: 'EM-pee' })], 'phiên âm');
+});
+
+test('a verb card states its past tense and past participle', () => {
+  const senses = [{ pos: 'verb', definition: 'to remove everything.', examples: ['Empty it.', 'He emptied it.', 'Empty the bin.'] }];
+  const verb = (verbParts) => card({ senses, forms: { verb: ['empties', 'emptied', 'emptying'] }, related: [], verbParts });
+  assert.deepEqual(validateLibrary([verb({ past: 'emptied', participle: 'emptied' })]), []);
+  hasError([verb(undefined)], 'thiếu verbParts');
+  hasError([verb({ past: 'emptied' })], 'thiếu participle');
+  hasError([verb({ past: 'empt', participle: 'emptied' })], 'không có trong forms.verb');
+});
+
+test('a separable phrasal verb may have its object in the middle', () => {
+  const phrasal = (example) => card({
+    word: 'turn off', images: [], related: [], forms: { verb: ['turns off', 'turned off'] }, verbParts: { past: 'turned off', participle: 'turned off' },
+    senses: [{ pos: 'verb', definition: 'to stop a machine.', examples: ['Turn off the light.', 'Turn the light off.', example] }],
+  });
+  assert.deepEqual(validateLibrary([phrasal('I turned it off.')]), []);
+  hasError([phrasal('Turn left. Then drive off.')], 'ví dụ không chứa');
 });
 
 test('a card holds at most five images, all in the folder of its word', () => {
