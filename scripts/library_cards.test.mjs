@@ -60,7 +60,9 @@ test('a phrase written in a note finds its card', () => {
   assert.ok(found('get home').includes('get'));
   assert.ok(found('think about').includes('think'));
   assert.equal(findCard(cards, 'think about').english, 'think');
-  assert.equal(findCard(cards, 'get along with').english, 'get');
+  assert.equal(findCard(cards, 'make a mistake').english, 'make');
+  // A phrase with a card of its own wins over the same line in the base card.
+  assert.equal(findCard(cards, 'get along with').english, 'get along with');
   assert.equal(findCard(cards, 'get home').english, 'get');
 });
 

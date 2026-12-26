@@ -768,7 +768,11 @@
     },
     "related": [],
     "note": "I am → I'm — nói tắt hằng ngày; tương tự you're, he's, she's, it's, we're, they're\nthere is / there are — có (một / nhiều) thứ gì ở đâu\nbe going to + V — sắp, định làm gì\nbe about to + V — sắp làm gì ngay bây giờ\nhave been to + nơi chốn — đã từng đến đâu\nbe good at + V-ing — giỏi làm gì\nbe interested in + V-ing — thích, quan tâm làm gì\nbe used to + V-ing — đã quen làm gì\nbe late for — trễ (giờ học, cuộc họp)\nHiện tại: am đi với I; is đi với he, she, it; are đi với you, we, they.\nQuá khứ: was đi với I, he, she, it; were đi với you, we, they. \"If I were you\" dùng were cho mọi ngôi.\nCâu hỏi và phủ định đảo hoặc thêm not ngay sau be, không dùng do: \"Are you ready?\", \"He isn't here.\"",
-    "seeAlso": [],
+    "seeAlso": [
+      "be about to",
+      "be going to",
+      "be used to"
+    ],
     "captions": {
       "vocabulary/be/90936dac9eeb.webp": "they are very good friends"
     }
@@ -828,7 +832,10 @@
     },
     "related": [],
     "note": "have to + V — phải làm gì\nhave got — có (rất hay gặp khi nói: \"I've got a question.\")\nI have → I've — nói tắt; tương tự he has → he's, I had → I'd\nhave breakfast / have lunch / have dinner — ăn sáng / trưa / tối\nhave a shower — tắm\nhave a look — xem thử\nhave a good time — vui vẻ\nhave something done — nhờ hoặc thuê người làm gì cho mình\nhad better + V — nên làm gì, nếu không sẽ có chuyện\nNghĩa \"sở hữu\" không dùng dạng đang diễn ra: nói \"I have a car\", không nói \"I am having a car\".",
-    "seeAlso": [],
+    "seeAlso": [
+      "have to",
+      "had better"
+    ],
     "captions": {
       "vocabulary/have/feb26da2625b.webp": "having lunch with the family"
     }
@@ -962,7 +969,11 @@
     "note": "get home — về đến nhà\nget to + nơi chốn — đến đâu\nget to + V — được làm gì, có cơ hội làm gì (\"I get to travel a lot.\")\nget + tính từ — trở nên (get tired, get better)\nI have got → I've got — tôi có; \"I've got to go\" nghĩa là tôi phải đi\ngot to → gotta — cách nói thân mật, chỉ dùng khi nói hoặc nhắn tin\ngot it — hiểu rồi\nget up — ngủ dậy\nget on / get off — lên / xuống xe buýt, tàu\nget in / get out of — vào / ra khỏi ô tô\nget along with — hòa hợp với ai\nget used to + V-ing — dần quen với\nget ready — chuẩn bị sẵn sàng\nNgười Mỹ dùng quá khứ phân từ gotten cho nghĩa \"nhận được, trở nên\"; \"have got\" nghĩa \"có\" thì vẫn là got.",
     "seeAlso": [
       "get used to",
-      "get ready"
+      "get ready",
+      "get on",
+      "get off",
+      "get along with",
+      "get lost"
     ],
     "captions": {
       "vocabulary/get/448dfd2d8f64.webp": "getting on the bus"
@@ -1023,7 +1034,9 @@
     ],
     "note": "make someone + V — bắt, khiến ai làm gì (\"Mom made me clean my room.\")\nmake someone + tính từ — làm ai thấy thế nào\nbe made of — làm bằng (vẫn nhận ra chất liệu)\nbe made from — làm từ (chất liệu đã biến đổi)\nmake a mistake — mắc lỗi\nmake a decision — đưa ra quyết định\nmake a phone call — gọi điện\nmake money — kiếm tiền\nmake friends — kết bạn\nmake sure — kiểm tra cho chắc, đảm bảo\nmake sense — hợp lý, dễ hiểu\nChủ động không có to (\"made me go\"), bị động thì có to (\"I was made to go\").\nmake là tạo ra một thứ (make a cake); do thường là làm một việc (do homework).",
     "seeAlso": [
-      "do"
+      "do",
+      "make sense",
+      "make up your mind"
     ],
     "captions": {
       "vocabulary/make/984a8e529cfa.webp": "making a birthday cake"
@@ -1086,7 +1099,9 @@
     "related": [],
     "note": "It takes (me) + thời gian + to V — mất bao lâu để làm gì\ntake a photo — chụp ảnh\ntake a shower — tắm\ntake a break — nghỉ giải lao\ntake a seat — mời ngồi\ntake notes — ghi chép\ntake an exam — dự thi\ntake off — cởi ra; máy bay cất cánh\ntake care — bảo trọng (lời chào tạm biệt)\ntake care of — chăm sóc, lo liệu\ntake part in — tham gia\ntake là mang đi khỏi chỗ người nói; bring là mang đến chỗ người nói.",
     "seeAlso": [
-      "give"
+      "give",
+      "take part in",
+      "take turns"
     ],
     "captions": {
       "vocabulary/take/63ea3f515354.webp": "taking a photo together"
@@ -1149,7 +1164,8 @@
     "related": [],
     "note": "go + V-ing — đi làm một hoạt động (go shopping, go swimming)\nbe going to + V — sắp, định làm gì\ngoing to → gonna — cách nói thân mật, chỉ dùng khi nói hoặc nhắn tin\ngo and + V — đi làm gì đó (\"Go and see.\")\ngo to bed — đi ngủ\ngo home — về nhà (không có to)\ngo on — tiếp tục; \"What's going on?\" là chuyện gì thế\ngo out — ra ngoài, đi chơi\ngo back — quay về\nto go — mang đi, khi gọi đồ ăn (\"One coffee to go.\")\nhave a go — thử một lần\n\"She has gone to Paris\" là đã đi và chưa về; \"She has been to Paris\" là đã từng đến.",
     "seeAlso": [
-      "come"
+      "come",
+      "go on"
     ],
     "captions": {
       "vocabulary/go/e0842441aaa6.webp": "going to work by motorbike"
@@ -1203,7 +1219,8 @@
     "related": [],
     "note": "I'm coming — tôi đến ngay đây\ncome from — đến từ (quê quán, nguồn gốc)\ncome back — quay lại\ncome in — mời vào\ncome on — nhanh lên; thôi nào\ncome over — ghé qua nhà\ncome true — thành sự thật\ncome up with — nghĩ ra\nhow come — sao lại thế (thân mật, giống \"why\")\ncome là đến chỗ người nói hoặc người nghe; go là đi ra xa: \"Can I come to your party?\"\nQuá khứ phân từ giống từ gốc: nói \"I have come\", không nói \"I have came\".",
     "seeAlso": [
-      "go"
+      "go",
+      "come over"
     ],
     "captions": {
       "vocabulary/come/54152a3c1832.webp": "come in, the door is open"
@@ -1629,7 +1646,9 @@
       }
     ],
     "note": "How do you feel? — bạn thấy trong người thế nào\nfeel like + V-ing — có hứng làm gì\nfeel like + danh từ — thèm; cảm giác như (\"I feel like pizza.\")\nfeel free to + V — cứ tự nhiên làm gì\nfeel better — thấy đỡ hơn\nfeel sorry for — thấy thương ai\nSau feel dùng tính từ, không dùng trạng từ: \"I feel bad\", không nói \"I feel badly\".\nKhông cần \"myself\": nói \"I feel tired\".",
-    "seeAlso": [],
+    "seeAlso": [
+      "feel free"
+    ],
     "captions": {
       "vocabulary/feel/51e4271cad6d.webp": "feeling tired after work"
     }
@@ -1743,7 +1762,8 @@
     "related": [],
     "note": "tell someone about — kể cho ai về điều gì\ntell someone to + V — bảo ai làm gì\ntell someone not to + V — bảo ai đừng làm gì\ntell a story — kể chuyện\ntell the truth — nói thật\ntell a lie — nói dối\ntell the time — xem giờ\nI told you so — tôi đã bảo mà\ntell them apart — phân biệt hai người, hai thứ\nSau tell là người nghe: nói \"tell me\", không nói \"tell to me\".\nSo sánh: \"She said that …\" và \"She told me that …\".",
     "seeAlso": [
-      "say"
+      "say",
+      "tell apart"
     ],
     "captions": {
       "vocabulary/tell/d0245bc43e15.webp": "telling a story at bedtime"
@@ -1798,7 +1818,8 @@
     "related": [],
     "note": "give someone something — cho ai cái gì\ngive something to someone — đưa cái gì cho ai\ngive me a minute — đợi tôi một chút\ngive someone a call — gọi cho ai\ngive someone a hand — giúp ai một tay\ngive someone a ride — cho ai đi nhờ xe\ngive up — bỏ cuộc, từ bỏ\ngive back — trả lại\ngive in — nhượng bộ\ngiven that — xét rằng, vì\nKhi vật là it hoặc them, nói \"give it to me\".",
     "seeAlso": [
-      "take"
+      "take",
+      "give in"
     ],
     "captions": {
       "vocabulary/give/ba3984d8d9dd.webp": "giving flowers to her mother"
@@ -1918,7 +1939,11 @@
     },
     "related": [],
     "note": "keep + V-ing — cứ, liên tục làm gì\nkeep on + V-ing — tiếp tục làm gì\nkeep someone + tính từ — giữ cho ai thế nào\nkeep in mind — ghi nhớ, lưu ý\nkeep in touch — giữ liên lạc\nkeep a promise — giữ lời\nkeep a secret — giữ bí mật\nkeep calm — giữ bình tĩnh\nkeep up with — theo kịp\nkeep away from — tránh xa\nSau keep dùng V-ing, không dùng to V: nói \"keep trying\", không nói \"keep to try\".",
-    "seeAlso": [],
+    "seeAlso": [
+      "keep up with",
+      "keep in mind",
+      "keep in touch"
+    ],
     "captions": {
       "vocabulary/keep/9c06829d1c7b.webp": "keep quiet in the library"
     }
@@ -2039,7 +2064,9 @@
     },
     "related": [],
     "note": "eat out — đi ăn ngoài\neat breakfast / eat lunch — ăn sáng / trưa (cũng nói have breakfast)\neat up — ăn hết\nsomething to eat — cái gì để ăn\nHave you eaten yet? — bạn ăn chưa (câu hỏi thăm thường gặp)\nVới món trong bữa ăn, người bản xứ hay dùng have: \"I'll have the soup\".",
-    "seeAlso": []
+    "seeAlso": [
+      "eat out"
+    ]
   },
   {
     "id": "a8376ce9-0e3c-417b-b046-ad6f212ca650",
@@ -2130,7 +2157,9 @@
     },
     "related": [],
     "note": "go to sleep — đi ngủ, thiếp đi\nget some sleep — ngủ một chút\nsleep in — ngủ nướng\nsleep on it — để qua đêm rồi quyết định\nSleep well — chúc ngủ ngon\ngo to bed là lên giường; fall asleep là ngủ thiếp đi.",
-    "seeAlso": []
+    "seeAlso": [
+      "sleep in"
+    ]
   },
   {
     "id": "eae64f3a-9a33-4652-942c-8fdde7b7fade",
@@ -2203,7 +2232,9 @@
     },
     "related": [],
     "note": "pay for — trả tiền cho món gì\npay by card / pay in cash — trả bằng thẻ / tiền mặt\npay the bill — thanh toán hóa đơn\npay back — trả lại tiền\npay attention to — chú ý đến\npay a visit — ghé thăm\nNói \"pay for the ticket\", không nói \"pay the ticket\".",
-    "seeAlso": []
+    "seeAlso": [
+      "pay attention to"
+    ]
   },
   {
     "id": "0afe8307-5d06-4a33-8b45-9d722f826d7d",
@@ -2243,7 +2274,8 @@
     ],
     "note": "sell something to someone — bán cái gì cho ai\nsell well — bán chạy\nbe sold out — đã bán hết\nĐang rao bán thì nói \"for sale\" (dùng danh từ sale).\nNói \"The tickets are sold out\" khi hết vé.",
     "seeAlso": [
-      "buy"
+      "buy",
+      "sell out"
     ]
   },
   {
@@ -2392,7 +2424,8 @@
     "related": [],
     "note": "start + V-ing — bắt đầu làm gì\nstart to + V — bắt đầu làm gì (hai cách dùng gần như nhau)\nstart over — làm lại từ đầu\nstart with — bắt đầu bằng\nto start with — trước hết\nget started — bắt tay vào làm",
     "seeAlso": [
-      "finish"
+      "finish",
+      "start over"
     ]
   },
   {
@@ -2485,7 +2518,9 @@
     },
     "related": [],
     "note": "wait for — đợi ai, cái gì\nwait to + V — đợi để làm gì\nwait a minute — đợi chút\ncan't wait to + V — nóng lòng muốn làm gì\nwait and see — chờ xem\nI can't wait! — mong quá đi mất (khi háo hức)\nNói \"wait for me\", không nói \"wait me\".",
-    "seeAlso": []
+    "seeAlso": [
+      "can't wait"
+    ]
   },
   {
     "id": "9c36f884-a734-43fa-9700-79abef2ae644",
@@ -2632,7 +2667,8 @@
     ],
     "note": "speak to — nói chuyện với ai (trang trọng hơn talk to)\nspeak up — nói to lên\nspeak English — nói tiếng Anh\nspeaking of — nhân nói về\nSpeaking. — tôi đây (khi người gọi hỏi đúng tên mình)\nNói ngôn ngữ dùng speak: \"speak Vietnamese\", không nói \"talk Vietnamese\".",
     "seeAlso": [
-      "talk"
+      "talk",
+      "speak up"
     ]
   },
   {
@@ -2673,7 +2709,8 @@
     "related": [],
     "note": "ask for — xin, yêu cầu thứ gì\nask someone to + V — nhờ ai làm gì\nask about — hỏi về\nask someone out — rủ ai đi chơi, hẹn hò\nask a question — đặt câu hỏi (không nói \"make a question\")\nif you ask me — theo ý tôi thì\nNói \"ask him\", không nói \"ask to him\".",
     "seeAlso": [
-      "answer"
+      "answer",
+      "ask out"
     ]
   },
   {
@@ -2809,7 +2846,8 @@
     "related": [],
     "note": "watch TV — xem ti vi\nwatch out — coi chừng\nwatch your step — đi cẩn thận\nwatch someone + V-ing — nhìn ai đang làm gì\nwatch là theo dõi thứ đang chuyển động; see là nhìn thấy; look at là chủ động nhìn.",
     "seeAlso": [
-      "see"
+      "see",
+      "watch out"
     ]
   },
   {
@@ -2944,7 +2982,11 @@
     },
     "related": [],
     "note": "call back — gọi lại\ncall off — hủy bỏ\ncall for — đòi hỏi, cần đến\ncall it a day — nghỉ, kết thúc công việc hôm nay\ngive someone a call — gọi cho ai\nbe called — được gọi là, tên là\nNói \"call me\", không nói \"call to me\".",
-    "seeAlso": []
+    "seeAlso": [
+      "call off",
+      "call for",
+      "call it a day"
+    ]
   },
   {
     "id": "675f4058-eac9-4153-80f9-dee141668088",
@@ -3115,7 +3157,9 @@
     },
     "related": [],
     "note": "try to + V — cố gắng làm gì\ntry + V-ing — thử làm gì xem sao\ntry on — mặc thử\ntry out — dùng thử\ngive something a try — thử cái gì\n\"I tried to open it\" là cố mở; \"I tried opening it\" là thử mở xem có được việc không.",
-    "seeAlso": []
+    "seeAlso": [
+      "try on"
+    ]
   },
   {
     "id": "91b39ef4-e024-40e6-a446-35d2e3301290",
@@ -3164,7 +3208,9 @@
       }
     ],
     "note": "use something to + V — dùng cái gì để làm gì\nuse up — dùng hết\nused to + V — từng hay làm gì (nay không còn)\nbe used to + V-ing — đã quen làm gì\nin use — đang được dùng\nIt's no use + V-ing — làm gì cũng vô ích (\"It's no use crying.\")\nPhát âm: động từ use đọc /juːz/, danh từ use đọc /juːs/.\nĐừng nhầm used to (từng) với be used to (quen).",
-    "seeAlso": []
+    "seeAlso": [
+      "used to"
+    ]
   },
   {
     "id": "b88259d8-a577-4613-8646-278ee62370b0",
@@ -3231,7 +3277,10 @@
     "related": [],
     "note": "put away — cất đi\nput off — hoãn lại\nput down — đặt xuống\nput up with — chịu đựng\nput together — lắp ráp, ghép lại\nput it this way — nói thế này cho dễ\nput on — mặc, đeo vào; tăng cân\nput ba dạng giống nhau: put, put, put.",
     "seeAlso": [
-      "put on"
+      "put on",
+      "put off",
+      "put away",
+      "put up with"
     ]
   },
   {
@@ -3265,7 +3314,9 @@
     "related": [],
     "note": "bring back — mang về; gợi nhớ lại\nbring up — nêu ra (vấn đề); nuôi dạy\nbring about — gây ra, dẫn đến\nbring someone something — mang cho ai cái gì\nbring là mang đến chỗ người nói hoặc người nghe; take là mang đi chỗ khác.",
     "seeAlso": [
-      "take"
+      "take",
+      "bring up",
+      "bring about"
     ]
   },
   {
@@ -3312,7 +3363,9 @@
     },
     "related": [],
     "note": "leave for — lên đường đi đâu\nleave a message — để lại lời nhắn\nleave me alone — để tôi yên\nleave out — bỏ sót\nbe left — còn lại (\"There is one ticket left.\")\non leave — đang nghỉ phép\n\"I left Hanoi\" là rời Hà Nội; \"I left for Hanoi\" là lên đường đi Hà Nội.",
-    "seeAlso": []
+    "seeAlso": [
+      "leave out"
+    ]
   },
   {
     "id": "050098ef-a826-48b0-81f2-fdac426bc9ac",
@@ -3409,7 +3462,8 @@
     "related": [],
     "note": "stay at — ở tại (khách sạn, nhà ai)\nstay with — ở cùng ai\nstay up — thức khuya\nstay in touch — giữ liên lạc\nstay away from — tránh xa\nstay + tính từ — vẫn giữ trạng thái (stay healthy)\nstay là ở tạm; live là sống lâu dài.",
     "seeAlso": [
-      "live"
+      "live",
+      "stay up"
     ]
   },
   {
@@ -3524,7 +3578,9 @@
       }
     ],
     "note": "work for — làm cho ai, công ty nào\nwork as — làm nghề gì\nwork on — đang làm, đang xử lý việc gì\nwork out — tập thể dục; tìm ra cách giải quyết\nat work — đang ở chỗ làm\ngo to work — đi làm\nIt works! — được rồi, chạy rồi\nwork (công việc) không đếm được: nói \"a job\", không nói \"a work\".",
-    "seeAlso": []
+    "seeAlso": [
+      "work out"
+    ]
   },
   {
     "id": "eebb2cf7-8ca5-4c06-abfe-2be71fdea81e",
@@ -3626,7 +3682,8 @@
     "related": [],
     "note": "learn to + V — học cách làm gì\nlearn how to + V — học cách làm gì\nlearn about — tìm hiểu về\nlearn from — học từ\nlearn by heart — học thuộc lòng\nlearn là người học tiếp thu; study là bỏ công ngồi học; teach là người dạy.\nAnh-Anh còn dùng learnt.",
     "seeAlso": [
-      "teach"
+      "teach",
+      "learn by heart"
     ]
   },
   {
@@ -4079,7 +4136,8 @@
     "related": [],
     "note": "hear from — nhận được tin của ai\nhear about — nghe nói về\nhear of — biết đến, từng nghe tên\nI've heard so much about you — nghe tiếng bạn đã lâu (I have heard)\nYou heard me — bạn nghe rõ tôi nói rồi đấy (You heard)\nhear là tự nghe thấy; listen là chủ động lắng nghe.",
     "seeAlso": [
-      "listen"
+      "listen",
+      "hear from"
     ]
   },
   {
@@ -4142,7 +4200,9 @@
       }
     ],
     "note": "move to — chuyển đến\nmove in / move out — dọn vào / dọn đi\nmove on — chuyển sang việc khác, bước tiếp\nmove over — nhích sang một bên\nGet a move on — nhanh lên nào (move)\nChuyển nhà chỉ cần nói \"I'm moving\".",
-    "seeAlso": []
+    "seeAlso": [
+      "move on"
+    ]
   },
   {
     "id": "ecb745d3-6a25-496a-a754-a883ef6eea44",
@@ -4275,7 +4335,9 @@
       }
     ],
     "note": "grow up — lớn lên, trưởng thành\ngrow into — lớn lên thành\ngrow out of — lớn quá không mặc vừa; bỏ được thói quen khi lớn\ngrow old — già đi\nCon người lớn lên dùng grow up; trồng cây, nuôi tóc dùng grow (\"grow your hair\").",
-    "seeAlso": []
+    "seeAlso": [
+      "grow up"
+    ]
   },
   {
     "id": "ee9f7abc-1d97-451b-9bbd-c40a8f1eb21c",
@@ -4468,7 +4530,10 @@
     "related": [],
     "note": "stand up — đứng dậy\ncan't stand — không chịu nổi\nstand for — là viết tắt của; đại diện cho\nstand by — ủng hộ, đứng về phía\nstand out — nổi bật\nstand in line — xếp hàng\n\"I can't stand him\" là tôi không chịu nổi anh ta.",
     "seeAlso": [
-      "sit"
+      "sit",
+      "can't stand",
+      "stand for",
+      "stand out"
     ]
   },
   {
@@ -4503,7 +4568,9 @@
     "note": "carry on — tiếp tục\ncarry out — thực hiện, tiến hành\ncarry-on bag — hành lý xách tay (carry)\ncarry là mang trên người khi di chuyển; wear là mặc, đeo.",
     "seeAlso": [
       "hold",
-      "bring"
+      "bring",
+      "carry on",
+      "carry out"
     ]
   },
   {
@@ -4551,7 +4618,8 @@
     "note": "hold on — đợi một chút (hay dùng khi nghe điện thoại)\nhold the line — giữ máy\nhold up — làm chậm trễ\nhold back — kìm lại\nhold a meeting — tổ chức họp\nget hold of — liên lạc được với, kiếm được\n\"Hold on\" thân mật hơn \"Please wait\".",
     "seeAlso": [
       "keep",
-      "carry"
+      "carry",
+      "hold on"
     ]
   },
   {
@@ -4632,7 +4700,8 @@
     "related": [],
     "note": "pull out — lôi ra; rút lui\npull over — tấp xe vào lề\npull up — dừng xe lại\npull yourself together — bình tĩnh lại\npull someone's leg — trêu chọc ai\nCửa ghi PULL là kéo, đừng nhầm với push.",
     "seeAlso": [
-      "push"
+      "push",
+      "pull over"
     ]
   },
   {
@@ -4667,7 +4736,9 @@
     "related": [],
     "note": "throw away — vứt đi\nthrow out — vứt bỏ; đuổi ra\nthrow up — nôn\nthrow a party — tổ chức tiệc\nthrow to + người — ném cho ai bắt\nthrow at + người — ném vào ai\n\"Throw it to me\" là ném cho tôi bắt; \"throw it at me\" là ném vào tôi.",
     "seeAlso": [
-      "catch"
+      "catch",
+      "throw away",
+      "throw up"
     ]
   },
   {
@@ -4720,7 +4791,9 @@
     "related": [],
     "note": "fall down — ngã xuống\nfall off — rơi khỏi\nfall asleep — ngủ thiếp đi\nfall in love — phải lòng\nfall behind — tụt lại phía sau\nfall apart — rã ra, sụp đổ\nfall (rơi) khác feel (cảm thấy): fell là quá khứ của fall, felt là quá khứ của feel.",
     "seeAlso": [
-      "jump"
+      "jump",
+      "fall asleep",
+      "fall in love"
     ]
   },
   {
@@ -4918,7 +4991,9 @@
     "related": [],
     "note": "pass by — đi ngang qua\npass away — qua đời (cách nói nhẹ nhàng)\npass out — ngất\npass on — chuyển lại, truyền lại\npass an exam — thi đậu\n\"take an exam\" là dự thi; \"pass an exam\" mới là thi đậu.",
     "seeAlso": [
-      "fail"
+      "fail",
+      "pass away",
+      "pass out"
     ]
   },
   {
@@ -5063,7 +5138,9 @@
     },
     "related": [],
     "note": "cut off — cắt đứt, ngắt\ncut down on — bớt, giảm (đường, thuốc lá)\ncut out — cắt ra; bỏ hẳn\ncut in — chen ngang\nĐi cắt tóc thì nói \"get a haircut\".\ncut ba dạng giống nhau: cut, cut, cut. Nói \"I had my hair cut\" khi nhờ thợ cắt.",
-    "seeAlso": []
+    "seeAlso": [
+      "cut down on"
+    ]
   },
   {
     "id": "000705d3-2f95-4b44-b8b3-a05e2249dedb",
@@ -5103,7 +5180,8 @@
     "related": [],
     "note": "fill with — đổ đầy bằng\nfill in — điền vào (biểu mẫu); làm thay ai\nfill out — điền đầy đủ (Mỹ)\nfill up — đổ đầy (bình xăng)\nbe filled with — tràn đầy\nSau fill là vật chứa, rồi mới đến with: \"fill the glass with milk\".",
     "seeAlso": [
-      "empty"
+      "empty",
+      "fill in"
     ]
   },
   {
@@ -5764,7 +5842,11 @@
     "seeAlso": [
       "look for",
       "see",
-      "look forward to"
+      "look forward to",
+      "look after",
+      "look up",
+      "look into",
+      "look out"
     ]
   },
   {
@@ -6719,7 +6801,9 @@
     "related": [],
     "note": "show someone how to + V — chỉ cho ai cách làm gì\nshow up — xuất hiện, đến\nshow off — khoe khoang\nshow around — dẫn đi tham quan\non show — đang trưng bày\nPhân từ thường dùng là shown: \"I have shown him\".",
     "seeAlso": [
-      "explain"
+      "explain",
+      "show up",
+      "show off"
     ]
   },
   {
@@ -7210,7 +7294,8 @@
     ],
     "note": "save up for — để dành tiền mua gì\nsave time — tiết kiệm thời gian\nsave money on — tiết kiệm được tiền ở khoản nào\nsave something as — lưu thành (tên, định dạng)\nsave someone from — cứu ai khỏi",
     "seeAlso": [
-      "keep"
+      "keep",
+      "save up"
     ]
   },
   {
@@ -7317,7 +7402,8 @@
     "note": "run a test — chạy kiểm thử\nrun into — tình cờ gặp; đụng phải\nrun out of — hết sạch\nrun late — bị trễ\nrun a business — điều hành công việc kinh doanh\nin the long run — về lâu dài\nQuá khứ là ran, phân từ giống từ gốc: \"I have run\".",
     "seeAlso": [
       "run out of",
-      "walk"
+      "walk",
+      "run into"
     ]
   },
   {
@@ -7361,7 +7447,8 @@
     "related": [],
     "note": "stop + V-ing — ngừng làm việc đang làm\nstop to + V — dừng lại để làm việc khác\nstop by — ghé qua\nstop someone from + V-ing — ngăn ai làm gì\nStop it! — thôi đi\n\"I stopped smoking\" là bỏ thuốc; \"I stopped to smoke\" là dừng lại để hút.",
     "seeAlso": [
-      "start"
+      "start",
+      "stop by"
     ]
   },
   {
@@ -7465,7 +7552,11 @@
     },
     "related": [],
     "note": "break down — hỏng máy; suy sụp; chia nhỏ ra\nbreak up — chia tay\nbreak into — đột nhập\nbreak the rules — phạm luật\nbreak the news — báo tin (thường là tin xấu)\nTrong IT, \"it breaks the build\" là làm hỏng bản đóng gói.",
-    "seeAlso": []
+    "seeAlso": [
+      "break down",
+      "break up",
+      "break into"
+    ]
   },
   {
     "id": "f668eaef-e18c-4892-aa1c-fc9032398aee",
@@ -8193,7 +8284,10 @@
     },
     "related": [],
     "note": "order something online — đặt mua trên mạng\nplace an order — đặt hàng\nin order to + V — để làm gì\nout of order — bị hỏng (máy móc công cộng)\nMay I take your order? — anh chị gọi món gì ạ",
-    "seeAlso": []
+    "seeAlso": [
+      "in order to",
+      "out of order"
+    ]
   },
   {
     "id": "f3bb4642-e719-4266-94d6-3d0ab54f12a9",
@@ -8336,7 +8430,8 @@
     "related": [],
     "note": "I miss you — mình nhớ bạn\nmiss out — bỏ lỡ cơ hội\nmiss a chance — bỏ lỡ dịp\nbe missing — bị thiếu, mất tích\nmiss + V-ing — nhớ lúc được làm gì\n\"I miss you\" là nhớ; \"remember\" là còn nhớ trong đầu.",
     "seeAlso": [
-      "catch"
+      "catch",
+      "miss out"
     ]
   },
   {
@@ -8393,7 +8488,8 @@
     "note": "catch up — đuổi kịp; hàn huyên cập nhật\ncatch up with — theo kịp ai\ncatch a cold — bị cảm\ncatch someone + V-ing — bắt gặp ai đang làm gì\nI didn't catch that — tôi nghe không kịp (catch)",
     "seeAlso": [
       "miss",
-      "throw"
+      "throw",
+      "catch up"
     ]
   },
   {
@@ -8538,7 +8634,9 @@
     "note": "turn left / turn right — rẽ trái / phải\nturn around — quay lại\nturn into — biến thành\nturn down — từ chối; vặn nhỏ\nturn out — hóa ra\ntake turns — thay phiên (turns)\nturn on — bật đèn, máy\nturn off — tắt đèn, máy",
     "seeAlso": [
       "turn on",
-      "turn off"
+      "turn off",
+      "turn down",
+      "turn out"
     ]
   },
   {
@@ -8640,7 +8738,9 @@
       }
     ],
     "note": "follow up — theo dõi tiếp, hỏi lại\nfollow the rules — làm theo quy định\nas follows — như sau\nfollow someone on — theo dõi ai trên mạng\nDo you follow me? — bạn hiểu ý tôi không",
-    "seeAlso": []
+    "seeAlso": [
+      "follow up"
+    ]
   },
   {
     "id": "ea375dad-4736-423c-b77f-ccab89a669a9",
@@ -9800,6 +9900,2847 @@
     "seeAlso": [
       "give",
       "stop"
+    ]
+  },
+  {
+    "id": "b22f6571-51bf-4086-8f7b-c954345ad15a",
+    "word": "look after",
+    "pronunciation": "/lʊk ˈæftər/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to take care of someone or something.",
+        "examples": [
+          "She looks after her little brother.",
+          "Can you look after my dog this weekend?",
+          "He was looked after by his aunt."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "looks after",
+        "looked after",
+        "looking after"
+      ]
+    },
+    "verbParts": {
+      "past": "looked after",
+      "participle": "looked after"
+    },
+    "related": [],
+    "note": "look after — chăm sóc, trông nom\nlook after yourself — nhớ giữ gìn sức khỏe",
+    "seeAlso": [
+      "look",
+      "take care of"
+    ]
+  },
+  {
+    "id": "ee4584fa-1d09-48a6-9431-50555ab13fbc",
+    "word": "look up",
+    "pronunciation": "/lʊk ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to search for information in a book, list or website.",
+        "examples": [
+          "Look up the word in a dictionary.",
+          "I looked it up online.",
+          "She is looking up the train times."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "looks up",
+        "looked up",
+        "looking up"
+      ]
+    },
+    "verbParts": {
+      "past": "looked up",
+      "participle": "looked up"
+    },
+    "related": [],
+    "note": "look up — tra cứu\nlook it up — tra nó đi (đại từ đứng giữa)",
+    "seeAlso": [
+      "look",
+      "find out"
+    ]
+  },
+  {
+    "id": "8775a10d-789a-491d-bdba-01853add8c04",
+    "word": "look into",
+    "pronunciation": "/lʊk ˈɪntuː/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to examine a problem or situation to find out more.",
+        "examples": [
+          "We will look into the problem.",
+          "The police are looking into the case.",
+          "I looked into cheaper options."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "looks into",
+        "looked into",
+        "looking into"
+      ]
+    },
+    "verbParts": {
+      "past": "looked into",
+      "participle": "looked into"
+    },
+    "related": [],
+    "note": "look into — xem xét, tìm hiểu kỹ\nI'll look into it — để tôi xem lại chuyện đó",
+    "seeAlso": [
+      "look"
+    ]
+  },
+  {
+    "id": "7442bbc2-f50f-44ab-b849-e4268623e1d2",
+    "word": "look out",
+    "pronunciation": "/lʊk aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "used to warn someone of danger.",
+        "examples": [
+          "Look out! There is a car coming.",
+          "Look out for broken glass.",
+          "You should look out for pickpockets."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "looks out",
+        "looked out",
+        "looking out"
+      ]
+    },
+    "verbParts": {
+      "past": "looked out",
+      "participle": "looked out"
+    },
+    "related": [],
+    "note": "look out — coi chừng\nlook out for — để ý đề phòng",
+    "seeAlso": [
+      "look",
+      "watch out"
+    ]
+  },
+  {
+    "id": "88e7e483-b6b5-42b7-ac38-768546a2a2ad",
+    "word": "give in",
+    "pronunciation": "/ɡɪv ɪn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to finally agree to something you did not want to do.",
+        "examples": [
+          "His mother finally gave in and bought the toy.",
+          "Do not give in to pressure.",
+          "She never gives in easily."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "gives in",
+        "gave in",
+        "given in",
+        "giving in"
+      ]
+    },
+    "verbParts": {
+      "past": "gave in",
+      "participle": "given in"
+    },
+    "related": [],
+    "note": "give in — nhượng bộ, chịu thua\ngive in to — đầu hàng trước cái gì",
+    "seeAlso": [
+      "give",
+      "give up"
+    ]
+  },
+  {
+    "id": "ed6eb3a8-eb27-4f41-a12d-75718317570b",
+    "word": "take part in",
+    "pronunciation": "/teɪk pɑːrt ɪn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to join in an activity with other people.",
+        "examples": [
+          "Many students take part in the contest.",
+          "She took part in a charity run.",
+          "Are you taking part in the meeting?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "takes part in",
+        "took part in",
+        "taken part in",
+        "taking part in"
+      ]
+    },
+    "verbParts": {
+      "past": "took part in",
+      "participle": "taken part in"
+    },
+    "related": [],
+    "note": "take part in — tham gia",
+    "seeAlso": [
+      "take",
+      "join"
+    ]
+  },
+  {
+    "id": "03557581-21b4-4280-82de-160b3ab7b90a",
+    "word": "take turns",
+    "pronunciation": "/teɪk tɝːnz/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to do something one after another.",
+        "examples": [
+          "We take turns cooking dinner.",
+          "The children took turns on the swing.",
+          "They are taking turns driving."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "takes turns",
+        "took turns",
+        "taken turns",
+        "taking turns"
+      ]
+    },
+    "verbParts": {
+      "past": "took turns",
+      "participle": "taken turns"
+    },
+    "related": [],
+    "note": "take turns — thay phiên nhau\ntake turns + V-ing — thay nhau làm gì",
+    "seeAlso": [
+      "take",
+      "turn"
+    ]
+  },
+  {
+    "id": "1bceb0ca-c87f-41e5-b1e1-a613432ca5d4",
+    "word": "get on",
+    "pronunciation": "/ɡet ɑːn/",
+    "topic": "travel",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to go onto a bus, train or plane.",
+        "examples": [
+          "We get on the bus at seven.",
+          "She got on the wrong train.",
+          "Passengers are getting on the plane."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "gets on",
+        "got on",
+        "gotten on",
+        "getting on"
+      ]
+    },
+    "verbParts": {
+      "past": "got on",
+      "participle": "gotten on"
+    },
+    "related": [],
+    "note": "get on — lên (xe buýt, tàu, máy bay)\nLên ô tô con thì dùng get in.",
+    "seeAlso": [
+      "get"
+    ]
+  },
+  {
+    "id": "5b92c9ab-c586-4af3-9dc0-10a05bbee60c",
+    "word": "get off",
+    "pronunciation": "/ɡet ɔːf/",
+    "topic": "travel",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to leave a bus, train or plane.",
+        "examples": [
+          "Get off at the next stop.",
+          "He got off the train in Hue.",
+          "We are getting off here."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "gets off",
+        "got off",
+        "gotten off",
+        "getting off"
+      ]
+    },
+    "verbParts": {
+      "past": "got off",
+      "participle": "gotten off"
+    },
+    "related": [],
+    "note": "get off — xuống (xe buýt, tàu, máy bay)\nget off work — tan làm",
+    "seeAlso": [
+      "get"
+    ]
+  },
+  {
+    "id": "d589c112-98b7-4c58-b841-05c363e7b0dc",
+    "word": "get along with",
+    "pronunciation": "/ɡet əˈlɔːŋ wɪð/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to have a friendly relationship with someone.",
+        "examples": [
+          "I get along with my coworkers.",
+          "She got along with everyone at school.",
+          "Do you get along with your neighbors?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "gets along with",
+        "got along with",
+        "gotten along with",
+        "getting along with"
+      ]
+    },
+    "verbParts": {
+      "past": "got along with",
+      "participle": "gotten along with"
+    },
+    "related": [],
+    "note": "get along with — hòa thuận, hợp với ai",
+    "seeAlso": [
+      "get"
+    ]
+  },
+  {
+    "id": "61bf4eb4-2656-4e54-9c68-f8e6c2373512",
+    "word": "get lost",
+    "pronunciation": "/ɡet lɔːst/",
+    "topic": "travel",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to not know where you are or how to reach a place.",
+        "examples": [
+          "It is easy to get lost in the old town.",
+          "We got lost on the way here.",
+          "He often gets lost without a map."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "gets lost",
+        "got lost",
+        "gotten lost",
+        "getting lost"
+      ]
+    },
+    "verbParts": {
+      "past": "got lost",
+      "participle": "gotten lost"
+    },
+    "related": [],
+    "note": "get lost — bị lạc đường\n\"Get lost!\" nói thẳng với người khác là đuổi đi, rất bất lịch sự.",
+    "seeAlso": [
+      "get",
+      "lose"
+    ]
+  },
+  {
+    "id": "384a44c0-fac4-49b6-8d1b-ae5649152ca3",
+    "word": "be about to",
+    "pronunciation": "/bi əˈbaʊt tuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be going to do something very soon.",
+        "examples": [
+          "The movie is about to start.",
+          "I was about to call you.",
+          "They are about to leave."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "am about to",
+        "is about to",
+        "are about to",
+        "was about to",
+        "were about to",
+        "been about to"
+      ]
+    },
+    "verbParts": {
+      "past": "was about to / were about to",
+      "participle": "been about to"
+    },
+    "related": [],
+    "note": "be about to + V — sắp sửa làm gì",
+    "seeAlso": [
+      "be",
+      "be going to"
+    ]
+  },
+  {
+    "id": "e6fc59ca-4261-4fc9-9201-b68a939292f6",
+    "word": "be going to",
+    "pronunciation": "/bi ˈɡoʊɪŋ tuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "used to talk about plans and things that will happen.",
+        "examples": [
+          "I am going to visit my parents.",
+          "It is going to rain.",
+          "We were going to tell you."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "am going to",
+        "is going to",
+        "are going to",
+        "was going to",
+        "were going to",
+        "been going to"
+      ]
+    },
+    "verbParts": {
+      "past": "was going to / were going to",
+      "participle": "been going to"
+    },
+    "related": [],
+    "note": "be going to + V — sắp, sẽ, định làm gì\nKhi nói nhanh thường thành \"gonna\".",
+    "seeAlso": [
+      "be",
+      "go"
+    ]
+  },
+  {
+    "id": "c8f77be7-eb72-46ab-be5a-d4f4704fcce6",
+    "word": "be used to",
+    "pronunciation": "/bi ˈjuːst tuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be familiar with something so it no longer feels strange.",
+        "examples": [
+          "I am used to the heat.",
+          "She is used to getting up early.",
+          "They were used to the noise."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "am used to",
+        "is used to",
+        "are used to",
+        "was used to",
+        "were used to",
+        "been used to",
+        "being used to"
+      ]
+    },
+    "verbParts": {
+      "past": "was used to / were used to",
+      "participle": "been used to"
+    },
+    "related": [],
+    "note": "be used to + V-ing — đã quen làm gì\nKhác với used to + V là \"đã từng\".",
+    "seeAlso": [
+      "be",
+      "get used to",
+      "used to"
+    ]
+  },
+  {
+    "id": "27e724d5-e9f7-4847-8c0d-8c7648d5d60e",
+    "word": "used to",
+    "pronunciation": "/ˈjuːst tuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "used to talk about something that was true or happened often in the past.",
+        "examples": [
+          "I used to live in Da Nang.",
+          "He used to smoke.",
+          "There used to be a market here."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "used to + V — đã từng, hồi trước hay làm gì\nPhủ định và câu hỏi: didn't use to, did you use to.",
+    "seeAlso": [
+      "use",
+      "be used to"
+    ]
+  },
+  {
+    "id": "999eef39-d1de-4c97-91ca-bbe7c14bd111",
+    "word": "have to",
+    "pronunciation": "/ˈhæf tuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "used to say that something is necessary.",
+        "examples": [
+          "I have to work on Saturday.",
+          "She has to take the bus.",
+          "We had to wait an hour."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "has to",
+        "had to",
+        "having to"
+      ]
+    },
+    "verbParts": {
+      "past": "had to",
+      "participle": "had to"
+    },
+    "related": [],
+    "note": "have to + V — phải làm gì\ndon't have to — không cần, không bắt buộc (khác mustn't là cấm)",
+    "seeAlso": [
+      "have",
+      "need"
+    ]
+  },
+  {
+    "id": "05d519c1-117d-43c6-b23f-6ff3ba2786f4",
+    "word": "had better",
+    "pronunciation": "/hæd ˈbetər/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "used to say what someone should do to avoid a problem.",
+        "examples": [
+          "You had better leave now.",
+          "We had better not be late.",
+          "I had better check the oven."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "had better + V — nên làm gì (không thì có chuyện)\nNói tắt: you'd better. Sau had better dùng V nguyên mẫu, không có to.",
+    "seeAlso": [
+      "have"
+    ]
+  },
+  {
+    "id": "cf2f13b2-feb1-4d8d-aa33-cdd37ba1c2b2",
+    "word": "come over",
+    "pronunciation": "/kʌm ˈoʊvər/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to visit someone at their home.",
+        "examples": [
+          "Come over for dinner tonight.",
+          "My friend came over yesterday.",
+          "Is your uncle coming over?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "comes over",
+        "came over",
+        "come over",
+        "coming over"
+      ]
+    },
+    "verbParts": {
+      "past": "came over",
+      "participle": "come over"
+    },
+    "related": [],
+    "note": "come over — ghé qua nhà chơi",
+    "seeAlso": [
+      "come",
+      "visit"
+    ]
+  },
+  {
+    "id": "d1d22e1f-211a-48f4-8c74-8f12dfccbb8c",
+    "word": "go on",
+    "pronunciation": "/ɡoʊ ɑːn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to continue.",
+        "examples": [
+          "Please go on with your story.",
+          "The meeting went on for two hours."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to happen.",
+        "examples": [
+          "What is going on here?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "goes on",
+        "went on",
+        "gone on",
+        "going on"
+      ]
+    },
+    "verbParts": {
+      "past": "went on",
+      "participle": "gone on"
+    },
+    "related": [],
+    "note": "go on — tiếp tục; diễn ra\nWhat's going on? — có chuyện gì vậy",
+    "seeAlso": [
+      "go",
+      "continue"
+    ]
+  },
+  {
+    "id": "c865de15-3340-4cff-a18c-1120b8fc51d7",
+    "word": "keep up with",
+    "pronunciation": "/kiːp ʌp wɪð/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to move or progress as fast as someone or something.",
+        "examples": [
+          "Slow down, I cannot keep up with you.",
+          "It is hard to keep up with the news.",
+          "She keeps up with the rest of the class."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "keeps up with",
+        "kept up with",
+        "keeping up with"
+      ]
+    },
+    "verbParts": {
+      "past": "kept up with",
+      "participle": "kept up with"
+    },
+    "related": [],
+    "note": "keep up with — theo kịp, bắt kịp",
+    "seeAlso": [
+      "keep"
+    ]
+  },
+  {
+    "id": "ef94f252-5e8d-4d8b-ade7-5f96481216a8",
+    "word": "keep in mind",
+    "pronunciation": "/kiːp ɪn maɪnd/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to remember something important when you make a decision.",
+        "examples": [
+          "Keep in mind that the shop closes early.",
+          "I will keep that in mind.",
+          "She kept his advice in mind."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "keeps in mind",
+        "kept in mind",
+        "keeping in mind"
+      ]
+    },
+    "verbParts": {
+      "past": "kept in mind",
+      "participle": "kept in mind"
+    },
+    "related": [],
+    "note": "keep in mind — ghi nhớ, lưu ý",
+    "seeAlso": [
+      "keep",
+      "remember"
+    ]
+  },
+  {
+    "id": "72333c87-defc-401e-9369-d82d8cc55487",
+    "word": "keep in touch",
+    "pronunciation": "/kiːp ɪn tʌtʃ/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to continue to talk or write to someone.",
+        "examples": [
+          "Let us keep in touch.",
+          "We kept in touch after school.",
+          "He keeps in touch with his old teacher."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "keeps in touch",
+        "kept in touch",
+        "keeping in touch"
+      ]
+    },
+    "verbParts": {
+      "past": "kept in touch",
+      "participle": "kept in touch"
+    },
+    "related": [],
+    "note": "keep in touch — giữ liên lạc\nGần nghĩa: \"get in touch\" là liên lạc được, \"lose touch\" là mất liên lạc.",
+    "seeAlso": [
+      "keep",
+      "touch"
+    ]
+  },
+  {
+    "id": "82585af9-cf30-4c22-ad91-c5e0879046d4",
+    "word": "eat out",
+    "pronunciation": "/iːt aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to have a meal in a restaurant instead of at home.",
+        "examples": [
+          "We eat out on Sundays.",
+          "They ate out last night.",
+          "Eating out is expensive here."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "eats out",
+        "ate out",
+        "eaten out",
+        "eating out"
+      ]
+    },
+    "verbParts": {
+      "past": "ate out",
+      "participle": "eaten out"
+    },
+    "related": [],
+    "note": "eat out — đi ăn ngoài, ăn tiệm",
+    "seeAlso": [
+      "eat"
+    ]
+  },
+  {
+    "id": "bb34ca46-250c-4a05-bf3a-2490766d290f",
+    "word": "sleep in",
+    "pronunciation": "/sliːp ɪn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to sleep later than usual in the morning.",
+        "examples": [
+          "I like to sleep in on weekends.",
+          "She slept in and missed breakfast.",
+          "He is sleeping in today."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "sleeps in",
+        "slept in",
+        "sleeping in"
+      ]
+    },
+    "verbParts": {
+      "past": "slept in",
+      "participle": "slept in"
+    },
+    "related": [],
+    "note": "sleep in — ngủ nướng\nKhác với oversleep là ngủ quên ngoài ý muốn.",
+    "seeAlso": [
+      "sleep"
+    ]
+  },
+  {
+    "id": "59ce4a20-7716-4275-87e4-20cba8092e98",
+    "word": "pay attention to",
+    "pronunciation": "/peɪ əˈtenʃn tuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to watch or listen carefully.",
+        "examples": [
+          "Please pay attention to the teacher.",
+          "He paid attention to every detail.",
+          "Nobody is paying attention to me."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "pays attention to",
+        "paid attention to",
+        "paying attention to"
+      ]
+    },
+    "verbParts": {
+      "past": "paid attention to",
+      "participle": "paid attention to"
+    },
+    "related": [],
+    "note": "pay attention to — chú ý, để tâm đến",
+    "seeAlso": [
+      "pay"
+    ]
+  },
+  {
+    "id": "72d63937-2a41-457a-a0b0-d4e8f7c8b55c",
+    "word": "sell out",
+    "pronunciation": "/sel aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to have no more of something left to sell.",
+        "examples": [
+          "The tickets sold out in an hour.",
+          "The bakery often sells out by noon.",
+          "These shoes are sold out."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "sells out",
+        "sold out",
+        "selling out"
+      ]
+    },
+    "verbParts": {
+      "past": "sold out",
+      "participle": "sold out"
+    },
+    "related": [],
+    "note": "be sold out — đã bán hết",
+    "seeAlso": [
+      "sell"
+    ]
+  },
+  {
+    "id": "00843ea5-a17a-48d1-a231-66aa519c21de",
+    "word": "start over",
+    "pronunciation": "/stɑːrt ˈoʊvər/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to begin something again from the beginning.",
+        "examples": [
+          "I made a mistake, so I have to start over.",
+          "She moved to a new city and started over.",
+          "Can we start over?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "starts over",
+        "started over",
+        "starting over"
+      ]
+    },
+    "verbParts": {
+      "past": "started over",
+      "participle": "started over"
+    },
+    "related": [],
+    "note": "start over — làm lại từ đầu",
+    "seeAlso": [
+      "start"
+    ]
+  },
+  {
+    "id": "e230db11-0539-4c22-8683-2f58caf57cd4",
+    "word": "speak up",
+    "pronunciation": "/spiːk ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to talk more loudly.",
+        "examples": [
+          "Can you speak up? I cannot hear you.",
+          "He spoke up so everyone could hear."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to say what you think, especially to defend someone.",
+        "examples": [
+          "Someone needs to speak up about this."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "speaks up",
+        "spoke up",
+        "spoken up",
+        "speaking up"
+      ]
+    },
+    "verbParts": {
+      "past": "spoke up",
+      "participle": "spoken up"
+    },
+    "related": [],
+    "note": "speak up — nói to lên; lên tiếng",
+    "seeAlso": [
+      "speak"
+    ]
+  },
+  {
+    "id": "5b8ce37f-3efc-4547-8518-a88de13005fa",
+    "word": "ask out",
+    "pronunciation": "/æsk aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to invite someone to go on a date.",
+        "examples": [
+          "He asked her out last week.",
+          "I want to ask him out.",
+          "She was asked out by a classmate."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "asks out",
+        "asked out",
+        "asking out"
+      ]
+    },
+    "verbParts": {
+      "past": "asked out",
+      "participle": "asked out"
+    },
+    "related": [],
+    "note": "ask someone out — rủ ai đi chơi, hẹn hò",
+    "seeAlso": [
+      "ask",
+      "invite"
+    ]
+  },
+  {
+    "id": "8896007b-55a3-43dd-b28e-1ca7f228972a",
+    "word": "watch out",
+    "pronunciation": "/wɑːtʃ aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be careful because of possible danger.",
+        "examples": [
+          "Watch out! The floor is wet.",
+          "Watch out for motorbikes.",
+          "He did not watch out and fell."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "watches out",
+        "watched out",
+        "watching out"
+      ]
+    },
+    "verbParts": {
+      "past": "watched out",
+      "participle": "watched out"
+    },
+    "related": [],
+    "note": "watch out — coi chừng, cẩn thận\nwatch out for — đề phòng cái gì",
+    "seeAlso": [
+      "watch",
+      "look out"
+    ]
+  },
+  {
+    "id": "5e2a28ba-8ce7-4fb6-8259-42150f1b7339",
+    "word": "call off",
+    "pronunciation": "/kɔːl ɔːf/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to cancel a planned event.",
+        "examples": [
+          "They called off the match because of rain.",
+          "We may have to call off the trip.",
+          "The wedding was called off."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "calls off",
+        "called off",
+        "calling off"
+      ]
+    },
+    "verbParts": {
+      "past": "called off",
+      "participle": "called off"
+    },
+    "related": [],
+    "note": "call off — hủy (cuộc hẹn, sự kiện đã định)",
+    "seeAlso": [
+      "call",
+      "cancel"
+    ]
+  },
+  {
+    "id": "bb2bb844-a7f9-47c1-896a-53262cd3c9ed",
+    "word": "call for",
+    "pronunciation": "/kɔːl fɔːr/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to need or require something.",
+        "examples": [
+          "Good news calls for a celebration.",
+          "This job calls for patience."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to publicly ask for something to happen.",
+        "examples": [
+          "People are calling for safer roads."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "calls for",
+        "called for",
+        "calling for"
+      ]
+    },
+    "verbParts": {
+      "past": "called for",
+      "participle": "called for"
+    },
+    "related": [],
+    "note": "call for — đòi hỏi; kêu gọi\nThis calls for a celebration — chuyện này phải ăn mừng",
+    "seeAlso": [
+      "call"
+    ]
+  },
+  {
+    "id": "c2a20f9a-f458-4a6f-8772-9433e796c261",
+    "word": "call it a day",
+    "pronunciation": "/kɔːl ɪt ə deɪ/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to stop working for the rest of the day.",
+        "examples": [
+          "It is late, so let us call it a day.",
+          "We called it a day at six.",
+          "He is tired and calling it a day."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "calls it a day",
+        "called it a day",
+        "calling it a day"
+      ]
+    },
+    "verbParts": {
+      "past": "called it a day",
+      "participle": "called it a day"
+    },
+    "related": [],
+    "note": "call it a day — nghỉ tay, làm đến đây thôi",
+    "seeAlso": [
+      "call"
+    ]
+  },
+  {
+    "id": "e74f1602-9ca2-489c-8514-0f90b403d4a2",
+    "word": "try on",
+    "pronunciation": "/traɪ ɑːn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to put on clothes to see if they fit.",
+        "examples": [
+          "Can I try on this shirt?",
+          "She tried on three dresses.",
+          "Try it on before you buy it."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "tries on",
+        "tried on",
+        "trying on"
+      ]
+    },
+    "verbParts": {
+      "past": "tried on",
+      "participle": "tried on"
+    },
+    "related": [],
+    "note": "try on — mặc thử, đi thử",
+    "seeAlso": [
+      "try",
+      "put on"
+    ]
+  },
+  {
+    "id": "38679da4-ce57-4f33-9d3e-0086945be23f",
+    "word": "put off",
+    "pronunciation": "/pʊt ɔːf/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to delay something until later.",
+        "examples": [
+          "Do not put off your homework.",
+          "They put off the meeting until Friday.",
+          "He keeps putting off the dentist."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "puts off",
+        "put off",
+        "putting off"
+      ]
+    },
+    "verbParts": {
+      "past": "put off",
+      "participle": "put off"
+    },
+    "related": [],
+    "note": "put off — hoãn, lần lữa\nput off + V-ing — chần chừ chưa làm gì",
+    "seeAlso": [
+      "put",
+      "call off"
+    ]
+  },
+  {
+    "id": "b754ae54-797c-4564-a0ee-f91f52d01663",
+    "word": "put away",
+    "pronunciation": "/pʊt əˈweɪ/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to put something back in the place where it is kept.",
+        "examples": [
+          "Put away your toys.",
+          "She put the dishes away.",
+          "He is putting away his clothes."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "puts away",
+        "put away",
+        "putting away"
+      ]
+    },
+    "verbParts": {
+      "past": "put away",
+      "participle": "put away"
+    },
+    "related": [],
+    "note": "put away — cất đi, dọn vào chỗ",
+    "seeAlso": [
+      "put"
+    ]
+  },
+  {
+    "id": "e838af51-87d8-4596-9392-db40d390234a",
+    "word": "put up with",
+    "pronunciation": "/pʊt ʌp wɪð/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to accept something unpleasant without complaining.",
+        "examples": [
+          "I cannot put up with this noise.",
+          "She puts up with a long commute.",
+          "We put up with the heat all summer."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "puts up with",
+        "put up with",
+        "putting up with"
+      ]
+    },
+    "verbParts": {
+      "past": "put up with",
+      "participle": "put up with"
+    },
+    "related": [],
+    "note": "put up with — chịu đựng",
+    "seeAlso": [
+      "put",
+      "can't stand"
+    ]
+  },
+  {
+    "id": "6c912005-f521-4ebb-a22f-edb087cb22e1",
+    "word": "bring up",
+    "pronunciation": "/brɪŋ ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to start talking about a subject.",
+        "examples": [
+          "Do not bring up money at dinner.",
+          "She brought up a good point."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to care for a child until they are an adult.",
+        "examples": [
+          "He was brought up by his grandparents."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "brings up",
+        "brought up",
+        "bringing up"
+      ]
+    },
+    "verbParts": {
+      "past": "brought up",
+      "participle": "brought up"
+    },
+    "related": [],
+    "note": "bring up — nhắc đến; nuôi dạy",
+    "seeAlso": [
+      "bring"
+    ]
+  },
+  {
+    "id": "75c43a21-bc04-4943-8ab3-7c7152bdeade",
+    "word": "bring about",
+    "pronunciation": "/brɪŋ əˈbaʊt/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to make something happen.",
+        "examples": [
+          "The internet brought about big changes.",
+          "Hard work can bring about success.",
+          "What brought about this decision?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "brings about",
+        "brought about",
+        "bringing about"
+      ]
+    },
+    "verbParts": {
+      "past": "brought about",
+      "participle": "brought about"
+    },
+    "related": [],
+    "note": "bring about — gây ra, mang lại (thay đổi)",
+    "seeAlso": [
+      "bring"
+    ]
+  },
+  {
+    "id": "df91a77d-7f7c-4082-91eb-3594bfa22888",
+    "word": "leave out",
+    "pronunciation": "/liːv aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to not include someone or something.",
+        "examples": [
+          "You left out your phone number.",
+          "Do not leave anything out.",
+          "He felt left out at the party."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "leaves out",
+        "left out",
+        "leaving out"
+      ]
+    },
+    "verbParts": {
+      "past": "left out",
+      "participle": "left out"
+    },
+    "related": [],
+    "note": "leave out — bỏ sót, bỏ qua\nfeel left out — thấy bị bỏ rơi, lạc lõng",
+    "seeAlso": [
+      "leave"
+    ]
+  },
+  {
+    "id": "9eff9391-7c34-43a9-b83d-6a886ddb1ae7",
+    "word": "stay up",
+    "pronunciation": "/steɪ ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to not go to bed until later than usual.",
+        "examples": [
+          "I stayed up late to finish it.",
+          "The kids want to stay up.",
+          "She often stays up past midnight."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "stays up",
+        "stayed up",
+        "staying up"
+      ]
+    },
+    "verbParts": {
+      "past": "stayed up",
+      "participle": "stayed up"
+    },
+    "related": [],
+    "note": "stay up — thức khuya\nstay up late — thức đến khuya",
+    "seeAlso": [
+      "stay",
+      "sleep"
+    ]
+  },
+  {
+    "id": "6a20b92c-146e-49dc-a38d-a9dd9595620a",
+    "word": "work out",
+    "pronunciation": "/wɝːk aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to exercise to keep fit.",
+        "examples": [
+          "I work out three times a week."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to end well.",
+        "examples": [
+          "I hope everything works out."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to find the answer to something.",
+        "examples": [
+          "We worked out the total cost."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "works out",
+        "worked out",
+        "working out"
+      ]
+    },
+    "verbParts": {
+      "past": "worked out",
+      "participle": "worked out"
+    },
+    "related": [],
+    "note": "work out — tập thể dục; ổn thỏa; tính ra",
+    "seeAlso": [
+      "work",
+      "figure out"
+    ]
+  },
+  {
+    "id": "e744189b-40e8-4127-b515-67de6f46f589",
+    "word": "learn by heart",
+    "pronunciation": "/lɝːn baɪ hɑːrt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to memorize something so that you can say it without looking.",
+        "examples": [
+          "We had to learn the poem by heart.",
+          "She learns new words by heart.",
+          "He learned the song by heart."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "learns by heart",
+        "learned by heart",
+        "learning by heart"
+      ]
+    },
+    "verbParts": {
+      "past": "learned by heart",
+      "participle": "learned by heart"
+    },
+    "related": [],
+    "note": "learn by heart — học thuộc lòng",
+    "seeAlso": [
+      "learn",
+      "remember"
+    ]
+  },
+  {
+    "id": "1981ca88-4c03-49e3-abd9-1c2ee5f2a4fc",
+    "word": "show up",
+    "pronunciation": "/ʃoʊ ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to arrive at a place.",
+        "examples": [
+          "He showed up late.",
+          "Only five people showed up.",
+          "She never shows up on time."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "shows up",
+        "showed up",
+        "shown up",
+        "showing up"
+      ]
+    },
+    "verbParts": {
+      "past": "showed up",
+      "participle": "shown up"
+    },
+    "related": [],
+    "note": "show up — đến, có mặt\nHay dùng khi người ta đến muộn hoặc không chắc có đến.",
+    "seeAlso": [
+      "show",
+      "arrive"
+    ]
+  },
+  {
+    "id": "f193d5bd-7057-4744-b213-0d3a11210b66",
+    "word": "show off",
+    "pronunciation": "/ʃoʊ ɔːf/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to try to make people notice and admire you.",
+        "examples": [
+          "Stop showing off.",
+          "He likes to show off his new car.",
+          "She showed off her dance moves."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "shows off",
+        "showed off",
+        "shown off",
+        "showing off"
+      ]
+    },
+    "verbParts": {
+      "past": "showed off",
+      "participle": "shown off"
+    },
+    "related": [],
+    "note": "show off — khoe khoang, thể hiện",
+    "seeAlso": [
+      "show"
+    ]
+  },
+  {
+    "id": "e04a5f0f-7363-44a2-9119-03a23ebf709c",
+    "word": "move on",
+    "pronunciation": "/muːv ɑːn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to stop thinking about something bad in the past.",
+        "examples": [
+          "It is time to move on.",
+          "She has moved on after the breakup."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to start talking about or doing something else.",
+        "examples": [
+          "Let us move on to the next question."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "moves on",
+        "moved on",
+        "moving on"
+      ]
+    },
+    "verbParts": {
+      "past": "moved on",
+      "participle": "moved on"
+    },
+    "related": [],
+    "note": "move on — bỏ qua chuyện cũ; chuyển sang việc khác",
+    "seeAlso": [
+      "move"
+    ]
+  },
+  {
+    "id": "e8254ec5-b629-4a3d-9ea8-3da3600beb7e",
+    "word": "grow up",
+    "pronunciation": "/ɡroʊ ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to change from a child into an adult.",
+        "examples": [
+          "I grew up in a small village.",
+          "What do you want to be when you grow up?",
+          "Children grow up fast."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "grows up",
+        "grew up",
+        "grown up",
+        "growing up"
+      ]
+    },
+    "verbParts": {
+      "past": "grew up",
+      "participle": "grown up"
+    },
+    "related": [],
+    "note": "grow up — lớn lên, trưởng thành\nPhân biệt: nuôi con là raise hoặc bring up.",
+    "seeAlso": [
+      "grow",
+      "bring up"
+    ]
+  },
+  {
+    "id": "76ade86b-8e98-4ace-8eb5-dba60f9c0f0e",
+    "word": "fall asleep",
+    "pronunciation": "/fɔːl əˈsliːp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to start sleeping.",
+        "examples": [
+          "I fell asleep on the sofa.",
+          "The baby is falling asleep.",
+          "He cannot fall asleep at night."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "falls asleep",
+        "fell asleep",
+        "fallen asleep",
+        "falling asleep"
+      ]
+    },
+    "verbParts": {
+      "past": "fell asleep",
+      "participle": "fallen asleep"
+    },
+    "related": [],
+    "note": "fall asleep — ngủ thiếp đi",
+    "seeAlso": [
+      "fall",
+      "sleep"
+    ]
+  },
+  {
+    "id": "d0a7b37d-e257-49ca-bfc6-243288f3cb52",
+    "word": "fall in love",
+    "pronunciation": "/fɔːl ɪn lʌv/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to start loving someone.",
+        "examples": [
+          "They fell in love at university.",
+          "It is easy to fall in love with this city.",
+          "She has fallen in love."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "falls in love",
+        "fell in love",
+        "fallen in love",
+        "falling in love"
+      ]
+    },
+    "verbParts": {
+      "past": "fell in love",
+      "participle": "fallen in love"
+    },
+    "related": [],
+    "note": "fall in love with — phải lòng, yêu",
+    "seeAlso": [
+      "fall",
+      "love"
+    ]
+  },
+  {
+    "id": "89002533-3bd1-4dd1-860d-65a256d66267",
+    "word": "can't stand",
+    "pronunciation": "/kænt stænd/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to strongly dislike someone or something.",
+        "examples": [
+          "I can't stand the noise.",
+          "She can't stand waiting.",
+          "He can't stand cold coffee."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "can't stand — không chịu nổi\ncan't stand + V-ing — ghét cay ghét đắng việc gì",
+    "seeAlso": [
+      "stand",
+      "put up with"
+    ]
+  },
+  {
+    "id": "4f38398f-802f-4e2b-8030-54784b2b19b0",
+    "word": "stand for",
+    "pronunciation": "/stænd fɔːr/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be a short form of a longer name.",
+        "examples": [
+          "What does UK stand for?",
+          "VN stands for Vietnam.",
+          "The letters AI stand for artificial intelligence."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "stands for",
+        "stood for",
+        "standing for"
+      ]
+    },
+    "verbParts": {
+      "past": "stood for",
+      "participle": "stood for"
+    },
+    "related": [],
+    "note": "stand for — viết tắt của, tượng trưng cho",
+    "seeAlso": [
+      "stand"
+    ]
+  },
+  {
+    "id": "b620703d-3a57-4d52-84ca-e2b19c87f6b1",
+    "word": "stand out",
+    "pronunciation": "/stænd aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be easy to notice or much better than others.",
+        "examples": [
+          "Her red dress stands out.",
+          "One answer stood out from the rest.",
+          "He wants to stand out at work."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "stands out",
+        "stood out",
+        "standing out"
+      ]
+    },
+    "verbParts": {
+      "past": "stood out",
+      "participle": "stood out"
+    },
+    "related": [],
+    "note": "stand out — nổi bật",
+    "seeAlso": [
+      "stand"
+    ]
+  },
+  {
+    "id": "6f719044-f15a-44e3-8472-2fd49ce955b7",
+    "word": "carry on",
+    "pronunciation": "/ˈkæri ɑːn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to continue doing something.",
+        "examples": [
+          "Carry on with your work.",
+          "She carried on talking.",
+          "We will carry on tomorrow."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "carries on",
+        "carried on",
+        "carrying on"
+      ]
+    },
+    "verbParts": {
+      "past": "carried on",
+      "participle": "carried on"
+    },
+    "related": [],
+    "note": "carry on — tiếp tục\ncarry on + V-ing — cứ tiếp tục làm gì",
+    "seeAlso": [
+      "carry",
+      "go on"
+    ]
+  },
+  {
+    "id": "2ed1487f-7e05-485f-aaa3-cbc131c76964",
+    "word": "carry out",
+    "pronunciation": "/ˈkæri aʊt/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to do a task, plan or study.",
+        "examples": [
+          "They carried out a survey.",
+          "The team will carry out the plan.",
+          "He is carrying out his duties."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "carries out",
+        "carried out",
+        "carrying out"
+      ]
+    },
+    "verbParts": {
+      "past": "carried out",
+      "participle": "carried out"
+    },
+    "related": [],
+    "note": "carry out — thực hiện, tiến hành",
+    "seeAlso": [
+      "carry"
+    ]
+  },
+  {
+    "id": "9e8f16c1-cb58-4f6c-9ff3-5b8de70d5cb0",
+    "word": "hold on",
+    "pronunciation": "/hoʊld ɑːn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to wait for a short time.",
+        "examples": [
+          "Hold on a second.",
+          "Please hold on while I check."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to keep holding something tightly.",
+        "examples": [
+          "Hold on to the rail."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "holds on",
+        "held on",
+        "holding on"
+      ]
+    },
+    "verbParts": {
+      "past": "held on",
+      "participle": "held on"
+    },
+    "related": [],
+    "note": "hold on — chờ chút; giữ chặt\nhold on to — bám chặt vào, giữ lại",
+    "seeAlso": [
+      "hold",
+      "wait"
+    ]
+  },
+  {
+    "id": "4d5c67a5-4f0e-4ffa-bd08-54daa4cf7ac0",
+    "word": "pull over",
+    "pronunciation": "/pʊl ˈoʊvər/",
+    "topic": "travel",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to drive to the side of the road and stop.",
+        "examples": [
+          "Pull over here, please.",
+          "The driver pulled over to check the map.",
+          "The police pulled him over."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "pulls over",
+        "pulled over",
+        "pulling over"
+      ]
+    },
+    "verbParts": {
+      "past": "pulled over",
+      "participle": "pulled over"
+    },
+    "related": [],
+    "note": "pull over — tấp xe vào lề",
+    "seeAlso": [
+      "pull"
+    ]
+  },
+  {
+    "id": "5b77860c-e361-45fd-aa28-f2ed12f1fcf6",
+    "word": "throw away",
+    "pronunciation": "/θroʊ əˈweɪ/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to get rid of something you do not want.",
+        "examples": [
+          "Throw away the old food.",
+          "I threw the box away.",
+          "Do not throw away this chance."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "throws away",
+        "threw away",
+        "thrown away",
+        "throwing away"
+      ]
+    },
+    "verbParts": {
+      "past": "threw away",
+      "participle": "thrown away"
+    },
+    "related": [],
+    "note": "throw away — vứt đi; bỏ phí",
+    "seeAlso": [
+      "throw"
+    ]
+  },
+  {
+    "id": "47d8ba95-805e-4cea-8abd-f1101eb9cf37",
+    "word": "throw up",
+    "pronunciation": "/θroʊ ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to vomit.",
+        "examples": [
+          "The baby threw up on my shirt.",
+          "I feel like I am going to throw up.",
+          "He threw up after the boat trip."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "throws up",
+        "threw up",
+        "thrown up",
+        "throwing up"
+      ]
+    },
+    "verbParts": {
+      "past": "threw up",
+      "participle": "thrown up"
+    },
+    "related": [],
+    "note": "throw up — nôn, ói",
+    "seeAlso": [
+      "throw"
+    ]
+  },
+  {
+    "id": "5f74a68b-d2fb-4ae1-ac2b-f8ab57619845",
+    "word": "pass away",
+    "pronunciation": "/pæs əˈweɪ/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to die.",
+        "examples": [
+          "His grandfather passed away last year.",
+          "She passed away in her sleep.",
+          "I am sorry your dog passed away."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "passes away",
+        "passed away",
+        "passing away"
+      ]
+    },
+    "verbParts": {
+      "past": "passed away",
+      "participle": "passed away"
+    },
+    "related": [],
+    "note": "pass away — qua đời\nĐây là cách nói nhẹ nhàng, lịch sự hơn die.",
+    "seeAlso": [
+      "pass"
+    ]
+  },
+  {
+    "id": "5e59affa-bc77-4063-a84b-ebd3bd62c31c",
+    "word": "pass out",
+    "pronunciation": "/pæs aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to suddenly lose consciousness.",
+        "examples": [
+          "He passed out from the heat.",
+          "I almost passed out.",
+          "She passes out at the sight of blood."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "passes out",
+        "passed out",
+        "passing out"
+      ]
+    },
+    "verbParts": {
+      "past": "passed out",
+      "participle": "passed out"
+    },
+    "related": [],
+    "note": "pass out — ngất xỉu",
+    "seeAlso": [
+      "pass"
+    ]
+  },
+  {
+    "id": "30523c3d-dac0-47fa-b6a1-92811dba2c9b",
+    "word": "cut down on",
+    "pronunciation": "/kʌt daʊn ɑːn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to use, eat or do less of something.",
+        "examples": [
+          "You should cut down on sugar.",
+          "He cut down on coffee.",
+          "We are cutting down on expenses."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "cuts down on",
+        "cut down on",
+        "cutting down on"
+      ]
+    },
+    "verbParts": {
+      "past": "cut down on",
+      "participle": "cut down on"
+    },
+    "related": [],
+    "note": "cut down on — cắt giảm, bớt lại",
+    "seeAlso": [
+      "cut"
+    ]
+  },
+  {
+    "id": "fedef9de-9a22-4fe3-a11e-e9923107778d",
+    "word": "fill in",
+    "pronunciation": "/fɪl ɪn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to write information in the spaces on a form.",
+        "examples": [
+          "Please fill in this form.",
+          "I filled in my address.",
+          "Fill in the blanks."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "fills in",
+        "filled in",
+        "filling in"
+      ]
+    },
+    "verbParts": {
+      "past": "filled in",
+      "participle": "filled in"
+    },
+    "related": [],
+    "note": "fill in — điền (đơn, chỗ trống)\nNgười Mỹ cũng hay nói \"fill out\" khi điền đơn.",
+    "seeAlso": [
+      "fill"
+    ]
+  },
+  {
+    "id": "03d0f971-2264-4c9b-8b27-a1d2ea2f9b4a",
+    "word": "turn down",
+    "pronunciation": "/tɝːn daʊn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to refuse an offer or request.",
+        "examples": [
+          "She turned down the job offer."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to reduce the sound or heat.",
+        "examples": [
+          "Turn down the music, please.",
+          "Can you turn it down?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "turns down",
+        "turned down",
+        "turning down"
+      ]
+    },
+    "verbParts": {
+      "past": "turned down",
+      "participle": "turned down"
+    },
+    "related": [],
+    "note": "turn down — từ chối; vặn nhỏ",
+    "seeAlso": [
+      "turn",
+      "turn on"
+    ]
+  },
+  {
+    "id": "8c2e2243-7825-4b02-8543-27a8d00fdcc3",
+    "word": "turn out",
+    "pronunciation": "/tɝːn aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to happen in a particular way or be discovered in the end.",
+        "examples": [
+          "The party turned out well.",
+          "It turned out that he was right.",
+          "You never know how things will turn out."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "turns out",
+        "turned out",
+        "turning out"
+      ]
+    },
+    "verbParts": {
+      "past": "turned out",
+      "participle": "turned out"
+    },
+    "related": [],
+    "note": "turn out — hóa ra, kết quả là\nit turns out that … — hóa ra là",
+    "seeAlso": [
+      "turn"
+    ]
+  },
+  {
+    "id": "6d2bd2f0-e30a-4833-bc7c-fc0751bff4ea",
+    "word": "follow up",
+    "pronunciation": "/ˈfɑːloʊ ʌp/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to contact someone again or take further action.",
+        "examples": [
+          "I will follow up with an email.",
+          "She followed up on my request.",
+          "Please follow up with the client."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "follows up",
+        "followed up",
+        "following up"
+      ]
+    },
+    "verbParts": {
+      "past": "followed up",
+      "participle": "followed up"
+    },
+    "related": [],
+    "note": "follow up — liên hệ lại, theo dõi tiếp\nfollow up on — bám theo một việc đến cùng",
+    "seeAlso": [
+      "follow"
+    ]
+  },
+  {
+    "id": "74f95121-242c-48cb-a30e-4bbf6c7c0150",
+    "word": "catch up",
+    "pronunciation": "/kætʃ ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to reach the same level or place as someone ahead.",
+        "examples": [
+          "Go ahead, I will catch up.",
+          "He has to catch up with the class."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to talk with a friend about recent news.",
+        "examples": [
+          "Let us catch up over coffee."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "catches up",
+        "caught up",
+        "catching up"
+      ]
+    },
+    "verbParts": {
+      "past": "caught up",
+      "participle": "caught up"
+    },
+    "related": [],
+    "note": "catch up with — đuổi kịp\ncatch up — gặp nhau hàn huyên",
+    "seeAlso": [
+      "catch",
+      "keep up with"
+    ]
+  },
+  {
+    "id": "adb60427-d702-4ccb-8d95-3ffc1c9ccce6",
+    "word": "run into",
+    "pronunciation": "/rʌn ˈɪntuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to meet someone by chance.",
+        "examples": [
+          "I ran into an old friend.",
+          "You may run into him at the market."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to experience a problem.",
+        "examples": [
+          "We ran into some trouble."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "runs into",
+        "ran into",
+        "run into",
+        "running into"
+      ]
+    },
+    "verbParts": {
+      "past": "ran into",
+      "participle": "run into"
+    },
+    "related": [],
+    "note": "run into — tình cờ gặp; gặp phải",
+    "seeAlso": [
+      "run",
+      "meet"
+    ]
+  },
+  {
+    "id": "f5450b43-1192-4136-b3c8-d646e5691d36",
+    "word": "stop by",
+    "pronunciation": "/stɑːp baɪ/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to visit a place or person for a short time.",
+        "examples": [
+          "Stop by my office later.",
+          "She stopped by on her way home.",
+          "I am stopping by the shop."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "stops by",
+        "stopped by",
+        "stopping by"
+      ]
+    },
+    "verbParts": {
+      "past": "stopped by",
+      "participle": "stopped by"
+    },
+    "related": [],
+    "note": "stop by — ghé qua một lát",
+    "seeAlso": [
+      "stop",
+      "come over"
+    ]
+  },
+  {
+    "id": "e95718ed-f1dd-4060-abf6-ce10b115c962",
+    "word": "break down",
+    "pronunciation": "/breɪk daʊn/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to stop working.",
+        "examples": [
+          "Our car broke down on the highway.",
+          "The washing machine has broken down."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to start crying or lose control.",
+        "examples": [
+          "She broke down when she heard the news."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "breaks down",
+        "broke down",
+        "broken down",
+        "breaking down"
+      ]
+    },
+    "verbParts": {
+      "past": "broke down",
+      "participle": "broken down"
+    },
+    "related": [],
+    "note": "break down — hỏng (máy, xe); suy sụp",
+    "seeAlso": [
+      "break"
+    ]
+  },
+  {
+    "id": "aa8a8351-53e1-4f53-b158-a86b9390829c",
+    "word": "break up",
+    "pronunciation": "/breɪk ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to end a romantic relationship.",
+        "examples": [
+          "They broke up last month.",
+          "He broke up with his girlfriend.",
+          "Why did they break up?"
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "breaks up",
+        "broke up",
+        "broken up",
+        "breaking up"
+      ]
+    },
+    "verbParts": {
+      "past": "broke up",
+      "participle": "broken up"
+    },
+    "related": [],
+    "note": "break up with — chia tay với",
+    "seeAlso": [
+      "break"
+    ]
+  },
+  {
+    "id": "6243c48d-aa1b-4624-824f-b2467639cd82",
+    "word": "break into",
+    "pronunciation": "/breɪk ˈɪntuː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to enter a building or car by force.",
+        "examples": [
+          "Someone broke into our house.",
+          "The thieves tried to break into the car.",
+          "His shop was broken into."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "breaks into",
+        "broke into",
+        "broken into",
+        "breaking into"
+      ]
+    },
+    "verbParts": {
+      "past": "broke into",
+      "participle": "broken into"
+    },
+    "related": [],
+    "note": "break into — đột nhập",
+    "seeAlso": [
+      "break"
+    ]
+  },
+  {
+    "id": "743cf461-fc5c-4305-9abf-9e327d29dc98",
+    "word": "miss out",
+    "pronunciation": "/mɪs aʊt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to not get the chance to enjoy something.",
+        "examples": [
+          "Come with us or you will miss out.",
+          "I do not want to miss out on the fun.",
+          "She missed out on a great offer."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "misses out",
+        "missed out",
+        "missing out"
+      ]
+    },
+    "verbParts": {
+      "past": "missed out",
+      "participle": "missed out"
+    },
+    "related": [],
+    "note": "miss out on — bỏ lỡ",
+    "seeAlso": [
+      "miss"
+    ]
+  },
+  {
+    "id": "bd14271b-c2c0-4771-a56b-8ea4492c31bd",
+    "word": "save up",
+    "pronunciation": "/seɪv ʌp/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to keep money so that you can buy something later.",
+        "examples": [
+          "I am saving up for a laptop.",
+          "They saved up for years.",
+          "You should save up before the trip."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "saves up",
+        "saved up",
+        "saving up"
+      ]
+    },
+    "verbParts": {
+      "past": "saved up",
+      "participle": "saved up"
+    },
+    "related": [],
+    "note": "save up for — để dành tiền cho việc gì",
+    "seeAlso": [
+      "save",
+      "spend"
+    ]
+  },
+  {
+    "id": "e19dade7-5295-4853-8028-7b9b7f8012a7",
+    "word": "hear from",
+    "pronunciation": "/hɪr frɑːm/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to get a call, message or letter from someone.",
+        "examples": [
+          "I have not heard from him for weeks.",
+          "Did you hear from the company?",
+          "It was nice to hear from you."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "hears from",
+        "heard from",
+        "hearing from"
+      ]
+    },
+    "verbParts": {
+      "past": "heard from",
+      "participle": "heard from"
+    },
+    "related": [],
+    "note": "hear from — nhận được tin của ai\nKhác hear of là nghe nói đến.",
+    "seeAlso": [
+      "hear",
+      "keep in touch"
+    ]
+  },
+  {
+    "id": "02219917-5ad9-4f81-b1fe-60c1c7d62b01",
+    "word": "make sense",
+    "pronunciation": "/meɪk sens/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be clear, reasonable and easy to understand.",
+        "examples": [
+          "Your plan makes sense.",
+          "This sentence does not make sense.",
+          "It made sense at the time."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "makes sense",
+        "made sense",
+        "making sense"
+      ]
+    },
+    "verbParts": {
+      "past": "made sense",
+      "participle": "made sense"
+    },
+    "related": [],
+    "note": "make sense — hợp lý, dễ hiểu\nDoes that make sense? — bạn hiểu ý tôi chứ",
+    "seeAlso": [
+      "make",
+      "understand"
+    ]
+  },
+  {
+    "id": "cf6af89c-7bf2-414a-bef2-600862ec1d98",
+    "word": "make up your mind",
+    "pronunciation": "/meɪk ʌp jʊr maɪnd/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to decide.",
+        "examples": [
+          "Make up your mind.",
+          "Have you made up your mind?",
+          "Take your time before you make up your mind."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "makes up your mind",
+        "made up your mind",
+        "making up your mind"
+      ]
+    },
+    "verbParts": {
+      "past": "made up your mind",
+      "participle": "made up your mind"
+    },
+    "related": [],
+    "note": "make up your mind — quyết định đi\nĐổi your theo người nói đến: my, his, her, their.",
+    "seeAlso": [
+      "make",
+      "decide"
+    ]
+  },
+  {
+    "id": "4f0b7144-ca0d-4efe-bfbc-91b83785ad03",
+    "word": "feel free",
+    "pronunciation": "/fiːl friː/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "used to tell someone they are welcome to do something.",
+        "examples": [
+          "Feel free to ask questions.",
+          "Please feel free to contact me.",
+          "Feel free to take a seat."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "feels free",
+        "felt free",
+        "feeling free"
+      ]
+    },
+    "verbParts": {
+      "past": "felt free",
+      "participle": "felt free"
+    },
+    "related": [],
+    "note": "feel free to + V — cứ tự nhiên làm gì",
+    "seeAlso": [
+      "feel"
+    ]
+  },
+  {
+    "id": "2e37a5be-0590-4372-9d88-33f90a259b9a",
+    "word": "can't wait",
+    "pronunciation": "/kænt weɪt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to be very excited about something that is going to happen.",
+        "examples": [
+          "I can't wait to see you.",
+          "She can't wait for the holiday.",
+          "We can't wait!"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "can't wait to + V — mong quá, háo hức làm gì\ncan't wait for — mong chờ cái gì",
+    "seeAlso": [
+      "wait",
+      "look forward to"
+    ]
+  },
+  {
+    "id": "7f2a4a0e-f6f5-44bb-83c8-ea94ee8df351",
+    "word": "in order to",
+    "pronunciation": "/ɪn ˈɔːrdər tuː/",
+    "topic": "work",
+    "images": [],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "definition": "used to say the purpose of an action.",
+        "examples": [
+          "He left early in order to catch the bus.",
+          "In order to learn, you need practice.",
+          "We work in order to live."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "in order to + V — để, nhằm làm gì\nNói thường ngày chỉ cần to + V.",
+    "seeAlso": [
+      "order"
+    ]
+  },
+  {
+    "id": "83609974-e2c8-42b4-b35f-f427f4526710",
+    "word": "out of order",
+    "pronunciation": "/aʊt əv ˈɔːrdər/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not working.",
+        "examples": [
+          "The elevator is out of order.",
+          "This machine is out of order.",
+          "Sorry, the toilet is out of order."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "out of order — đang hỏng (thang máy, máy công cộng)",
+    "seeAlso": [
+      "order",
+      "break down"
+    ]
+  },
+  {
+    "id": "92ea5a59-d983-47ec-a2c2-ec4572bd0a8f",
+    "word": "tell apart",
+    "pronunciation": "/tel əˈpɑːrt/",
+    "topic": "daily",
+    "images": [],
+    "senses": [
+      {
+        "pos": "verb",
+        "definition": "to see the difference between two people or things.",
+        "examples": [
+          "I cannot tell the twins apart.",
+          "Can you tell them apart?",
+          "It is hard to tell these two apart."
+        ]
+      }
+    ],
+    "forms": {
+      "verb": [
+        "tells apart",
+        "told apart",
+        "telling apart"
+      ]
+    },
+    "verbParts": {
+      "past": "told apart",
+      "participle": "told apart"
+    },
+    "related": [],
+    "note": "tell them apart — phân biệt được chúng",
+    "seeAlso": [
+      "tell"
     ]
   }
 ]
