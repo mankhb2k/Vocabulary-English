@@ -1,0 +1,68 @@
+/* Placement and content styles only. Fields, buttons and cards come from ui/. */
+.form {
+  display: grid;
+  gap: var(--space-8);
+  max-width: 720px;
+  margin-top: var(--space-10);
+}
+.existing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin: 0;
+  color: var(--navy);
+  font-size: var(--font-size-md);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-6);
+}
+.error {
+  margin-right: auto;
+  color: var(--coral);
+  font-size: var(--font-size-sm);
+}
+.list {
+  max-width: 720px;
+  margin-top: var(--space-13);
+}
+.list ul {
+  display: grid;
+  gap: var(--space-6);
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.note {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.noteTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.noteTop h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: var(--font-size-card-title);
+}
+.note p {
+  margin: var(--space-3) 0 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.noteFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+  color: var(--muted);
+  font-size: var(--font-size-sm);
+}

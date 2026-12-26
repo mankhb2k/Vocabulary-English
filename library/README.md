@@ -23,6 +23,7 @@
 
 - Mỗi từ là một thư mục trên R2: `vocabulary/<từ>/`, ví dụ `vocabulary/empty/`. Cụm từ thì thay dấu cách bằng gạch nối.
 - Mỗi thẻ có tối đa 5 ảnh. Thêm ảnh khi một ảnh không diễn tả hết các nghĩa.
+- Ảnh tạo mới bằng AI: kích thước 1200×800 (tỉ lệ 3:2) để giảm chi phí. Đã thử `gpt-image-2.6-flare` chất lượng `low`: khoảng $0.017 một ảnh (12/2026). Ảnh lỗi thì tạo lại ở chất lượng cao hơn.
 - Tên file là mã tính từ nội dung ảnh. Không ghi đè một khóa bằng ảnh khác, vì trình duyệt cache ảnh 1 năm.
 - Thêm ảnh bằng script (tải lên R2 và ghi vào `cards.json`), rồi đồng bộ như bình thường:
 
@@ -79,6 +80,14 @@ Phân từ dùng như tính từ (`proposed`) nằm ở `forms`, trừ khi nghĩ
 
 - Lọc theo loại từ chỉ xét `senses`. Từ phái sinh không tính: `capable` không hiện khi lọc danh từ dù có `capability`.
 - Tìm kiếm phải ra thẻ khi gõ từ gốc, một dạng biến đổi hoặc một từ phái sinh.
+
+## Từ được đề nghị
+
+Người dùng ghi từ muốn học ở trang Word notes. Các ghi chú nằm trong bảng `word_notes` và không hiện trong Library. Xem danh sách trước khi soạn thẻ mới:
+
+```sh
+npx wrangler d1 execute english-cards-db --remote --command "SELECT word, sentence, created_at FROM word_notes ORDER BY created_at"
+```
 
 ## Quy trình
 

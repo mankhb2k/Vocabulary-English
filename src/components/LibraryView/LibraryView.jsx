@@ -24,7 +24,7 @@ function CardTile({ card, favorite, match, onOpen }) {
   </Card>;
 }
 
-export function LibraryView({ active, cardWord, refreshKey, onNavigate, onToast }) {
+export function LibraryView({ active, cardWord, onNavigate, onToast }) {
   const [cards, setCards] = useState([]);
   const [query, setQuery] = useState('');
   const [topic, setTopic] = useState('all');
@@ -40,7 +40,7 @@ export function LibraryView({ active, cardWord, refreshKey, onNavigate, onToast 
       if (!cancelled) setCards(uniqueCards((payload.items || []).map(cardFromDatabase)));
     }).catch(() => {});
     return () => { cancelled = true; };
-  }, [refreshKey]);
+  }, []);
 
   const filtered = useMemo(() => {
     let result = cards.filter((card) => (topic === 'all' || card.topic === topic) && (wordType === 'all' || card.partsOfSpeech.includes(wordType)) && matchesQuery(card, query));

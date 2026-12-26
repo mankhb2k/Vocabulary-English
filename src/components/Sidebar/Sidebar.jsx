@@ -1,11 +1,11 @@
 import styles from './Sidebar.module.css';
 import { Button } from '../ui/index.js';
 import { cx } from '../../lib/cx.js';
-import { BookOpenText, Languages, Brain, SquarePlus } from 'lucide-react';
+import { BookOpenText, Languages, Brain, NotebookPen } from 'lucide-react';
 const navItems = [
   ['library', 'Library', BookOpenText],
   ['translate', 'Translate', Languages],
-  ['add', 'Add word', SquarePlus],
+  ['notes', 'Word notes', NotebookPen],
   ['hardwords', 'Hard words', Brain],
 ];
 

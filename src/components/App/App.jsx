@@ -4,20 +4,20 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Sidebar } from '../Sidebar/Sidebar.jsx';
 import { LibraryView } from '../LibraryView/LibraryView.jsx';
 import { TranslationView } from '../TranslationView/TranslationView.jsx';
-import { AddView } from '../AddView/AddView.jsx';
+import { NotesView } from '../NotesView/NotesView.jsx';
 import { HardWordsView } from '../HardWordsView/HardWordsView.jsx';
 
 function readRoute() {
   const hash = decodeURIComponent(window.location.hash.slice(1));
   if (hash.startsWith('library/')) return { view: 'library', card: hash.slice('library/'.length) };
-  const view = hash === 'ask' ? 'hardwords' : hash;
-  return { view: ['library', 'translate', 'add', 'hardwords'].includes(view) ? view : 'library', card: '' };
+  // Old links keep working: #ask was renamed to #hardwords and #add to #notes.
+  const view = { ask: 'hardwords', add: 'notes' }[hash] || hash;
+  return { view: ['library', 'translate', 'notes', 'hardwords'].includes(view) ? view : 'library', card: '' };
 }
 
 export function App() {
   const [route, setRoute] = useState(readRoute);
   const [toast, setToast] = useState('');
-  const [refreshKey, setRefreshKey] = useState(0);
   const toastTimer = useRef(null);
 
   useEffect(() => {
@@ -44,9 +44,9 @@ export function App() {
 
   return <>
     <AppShell navigation={<Sidebar view={route.view} onNavigate={navigate}/>}>
-      <LibraryView active={route.view === 'library'} cardWord={route.card} refreshKey={refreshKey} onNavigate={navigate} onToast={notify}/>
+      <LibraryView active={route.view === 'library'} cardWord={route.card} onNavigate={navigate} onToast={notify}/>
       <TranslationView active={route.view === 'translate'} onToast={notify}/>
-      <AddView active={route.view === 'add'} onVocabularyChanged={() => setRefreshKey((value) => value + 1)} onSaved={() => { setRefreshKey((value) => value + 1); navigate('library'); }} onToast={notify}/>
+      <NotesView active={route.view === 'notes'} onOpenCard={(card) => navigate('library', card)} onToast={notify}/>
       <HardWordsView active={route.view === 'hardwords'}/>
     </AppShell>
     <Toast message={toast}/>

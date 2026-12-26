@@ -37,6 +37,15 @@ export function matchesQuery(card, query) {
   return [card.english, card.definition, ...otherWords(card)].some((value) => value.toLowerCase().includes(needle));
 }
 
+// The card that already covers a word: by its headword, a word form or a derived word.
+export function findCard(cards, word) {
+  const needle = word.trim().toLowerCase().replace(/\s+/g, ' ');
+  if (!needle) return null;
+  return cards.find((card) => card.english.toLowerCase() === needle)
+    || cards.find((card) => otherWords(card).some((other) => other.toLowerCase() === needle))
+    || null;
+}
+
 // The word form or derived word that made a card match, when its headword did not.
 export function matchedWord(card, query) {
   const needle = query.trim().toLowerCase();
