@@ -3718,14 +3718,7 @@
       "past": "used",
       "participle": "used"
     },
-    "related": [
-      {
-        "word": "useful",
-        "pos": "adjective",
-        "definition": "helpful for doing something.",
-        "example": "This map is very useful.;"
-      }
-    ],
+    "related": [],
     "note": "use something to + V — dùng cái gì để làm gì\nuse up — dùng hết\nused to + V — từng hay làm gì (nay không còn)\nbe used to + V-ing — đã quen làm gì\nin use — đang được dùng\nIt's no use + V-ing — làm gì cũng vô ích (\"It's no use crying.\")\nPhát âm: động từ use đọc /juːz/, danh từ use đọc /juːs/.\nĐừng nhầm used to (từng) với be used to (quen).",
     "seeAlso": [
       "used to"
@@ -28596,5 +28589,3218 @@
       "past": "made up",
       "participle": "made up"
     }
+  },
+  {
+    "id": "4a9ed5d8-9704-4c91-aaa9-2f2a3f269d28",
+    "word": "right",
+    "pronunciation": "/raɪt/",
+    "meaning": "đúng; bên phải",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "correct, true or fair.",
+        "examples": [
+          "You are right.",
+          "Is this the right bus?",
+          "That does not sound right."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "on or to the side opposite left.",
+        "examples": [
+          "Raise your right hand.",
+          "My right shoe is wet."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "You're right. — Bạn nói đúng\nall right — được rồi, ổn\nright now — ngay bây giờ\nturn right — rẽ phải",
+    "seeAlso": [],
+    "synonyms": [
+      "correct"
+    ],
+    "antonyms": [
+      "wrong",
+      "left"
+    ]
+  },
+  {
+    "id": "78cb70f3-4b2a-4c09-9984-5ea80f79d3d2",
+    "word": "wrong",
+    "pronunciation": "/rɔːŋ/",
+    "meaning": "sai",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not correct, or not as it should be.",
+        "examples": [
+          "That answer is wrong.",
+          "I took the wrong bus.",
+          "Something is wrong with my phone."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "What's wrong? — Có chuyện gì vậy?\nsomething is wrong — có gì đó không ổn\nget it wrong — làm sai",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "right",
+      "correct"
+    ]
+  },
+  {
+    "id": "c42eea53-b652-4c05-a573-7aff61c01d0d",
+    "word": "true",
+    "pronunciation": "/truː/",
+    "meaning": "thật, đúng sự thật",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "based on facts, not false.",
+        "examples": [
+          "Is it true that you moved?",
+          "That is not true.",
+          "Her dream finally came true."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "come true — trở thành sự thật\ntrue story — chuyện có thật\nIt's true. — Đúng vậy",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "false"
+    ]
+  },
+  {
+    "id": "bea817a2-edd3-43ba-8207-5fbbe4b278f0",
+    "word": "false",
+    "pronunciation": "/fɔːls/",
+    "meaning": "sai, giả",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not true, or not real.",
+        "examples": [
+          "The answer is false.",
+          "He gave a false name.",
+          "She wore false eyelashes."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "false alarm — báo động giả\nfalse name — tên giả",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "true"
+    ]
+  },
+  {
+    "id": "1a8bcf6c-48ab-47a3-bd49-492155767e86",
+    "word": "useful",
+    "pronunciation": "/ˈjuːsfəl/",
+    "meaning": "hữu ích",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "helpful for doing something.",
+        "examples": [
+          "This app is very useful.",
+          "Thanks, that was a useful tip.",
+          "A dictionary is useful for learning words."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "useful for + noun/V-ing — hữu ích cho việc gì\nuseful to + người — có ích cho ai\nuseful nói về đồ vật, thông tin; helpful nói về người hoặc việc giúp đỡ.",
+    "seeAlso": [
+      "useless",
+      "use"
+    ],
+    "synonyms": [
+      "helpful"
+    ],
+    "antonyms": [
+      "useless"
+    ]
+  },
+  {
+    "id": "8f5a4ed9-c383-4e16-a07f-90bb263c8339",
+    "word": "same",
+    "pronunciation": "/seɪm/",
+    "meaning": "giống nhau, cùng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "exactly like another, not different.",
+        "examples": [
+          "We work at the same company.",
+          "They wear the same shirt.",
+          "It is the same for everyone."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "the same as — giống như\nat the same time — cùng một lúc\nsame here — tôi cũng vậy\nLuôn có the đứng trước same.",
+    "seeAlso": [
+      "similar"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "different"
+    ]
+  },
+  {
+    "id": "71a6b022-a701-435b-8c77-5dfe9d60e060",
+    "word": "clear",
+    "pronunciation": "/klɪr/",
+    "meaning": "rõ ràng; trong",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "easy to see, hear or understand.",
+        "examples": [
+          "The instructions are clear.",
+          "Her voice was loud and clear."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "easy to see through, or with no clouds.",
+        "examples": [
+          "The water is clear.",
+          "It is a clear day."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "clearer",
+        "clearest"
+      ]
+    },
+    "related": [],
+    "note": "crystal clear — rất rõ ràng\nmake it clear — nói cho rõ\nclear to + người — rõ với ai",
+    "seeAlso": [
+      "clearly"
+    ],
+    "synonyms": [
+      "obvious"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "cbc96687-2fb2-4eba-af48-bc8532df1951",
+    "word": "free",
+    "pronunciation": "/friː/",
+    "meaning": "rảnh; miễn phí; tự do",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not busy, with time to do something.",
+        "examples": [
+          "Are you free tomorrow?",
+          "I have a free hour this afternoon."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "costing no money.",
+        "examples": [
+          "The coffee is free.",
+          "Entry is free for students."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "not controlled or kept in a place.",
+        "examples": [
+          "The bird is free now."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "free time — thời gian rảnh\nfor free — miễn phí\nfree of charge — miễn phí\nfeel free to + V — cứ thoải mái làm gì\nfree from + noun — không có, không bị",
+    "seeAlso": [
+      "feel free"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "busy"
+    ]
+  },
+  {
+    "id": "6ec1aa3a-962a-455d-9d9e-500698b73fe5",
+    "word": "busy",
+    "pronunciation": "/ˈbɪzi/",
+    "meaning": "bận",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "having a lot to do, or full of activity.",
+        "examples": [
+          "I am busy today.",
+          "The street is very busy at noon.",
+          "She is busy cooking dinner."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "busier",
+        "busiest"
+      ]
+    },
+    "related": [],
+    "note": "busy with + noun — bận việc gì\nbusy + V-ing — bận làm gì\nThe line is busy. — Máy bận",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "free"
+    ]
+  },
+  {
+    "id": "86413281-f79e-4ebc-aa89-3c653ad6af54",
+    "word": "fine",
+    "pronunciation": "/faɪn/",
+    "meaning": "ổn, tốt; tiền phạt",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "good enough, or in good health.",
+        "examples": [
+          "I am fine, thank you.",
+          "The weather is fine today.",
+          "Is it fine if I sit here?"
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "money you must pay as a punishment.",
+        "examples": [
+          "He paid a fine for parking.",
+          "The fine for speeding is high."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "finer",
+        "finest"
+      ],
+      "noun": [
+        "fines"
+      ]
+    },
+    "related": [],
+    "note": "I'm fine, thanks. — Tôi khỏe, cảm ơn\nfine with me — tôi thấy ổn\npay a fine — nộp phạt",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "4576b184-fa8a-430f-9ba7-85580752b10e",
+    "word": "new",
+    "pronunciation": "/nuː/",
+    "meaning": "mới",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "made, bought or started not long ago.",
+        "examples": [
+          "I bought a new phone.",
+          "She is new at this company.",
+          "Happy New Year!"
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "newer",
+        "newest"
+      ]
+    },
+    "related": [],
+    "note": "brand new — mới tinh\nnew to + noun — mới làm quen với\nWhat's new? — Có gì mới không?",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "old"
+    ]
+  },
+  {
+    "id": "2790353d-b782-4a12-ac5e-120ed29cec7d",
+    "word": "full",
+    "pronunciation": "/fʊl/",
+    "meaning": "đầy; no",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "holding as much as possible.",
+        "examples": [
+          "The bus is full.",
+          "My bag is full of books."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "not hungry any more after eating.",
+        "examples": [
+          "I am full, thank you."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "full of + noun — đầy cái gì\nfull up — đầy, hết chỗ\nin full — đầy đủ",
+    "seeAlso": [
+      "hungry"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "empty"
+    ]
+  },
+  {
+    "id": "d5eb727f-de55-4038-85d5-0c1f10dd7110",
+    "word": "heavy",
+    "pronunciation": "/ˈhevi/",
+    "meaning": "nặng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "weighing a lot, or very strong in amount.",
+        "examples": [
+          "This box is very heavy.",
+          "There is heavy traffic at six.",
+          "We had heavy rain all day."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "heavier",
+        "heaviest"
+      ]
+    },
+    "related": [],
+    "note": "heavy traffic — kẹt xe\nheavy rain — mưa to\nheavy bag — túi nặng",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "light"
+    ]
+  },
+  {
+    "id": "21b98e89-ecb4-4358-8ad4-97273d4f08a9",
+    "word": "light",
+    "pronunciation": "/laɪt/",
+    "meaning": "nhẹ; sáng; ánh sáng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not heavy.",
+        "examples": [
+          "My laptop is light.",
+          "She carries a light bag."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "pale in colour, or full of natural light.",
+        "examples": [
+          "I prefer light colours.",
+          "The room is light and warm."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "brightness from the sun or a lamp.",
+        "examples": [
+          "Turn on the light, please.",
+          "Wait for the green light."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "lighter",
+        "lightest"
+      ],
+      "noun": [
+        "lights"
+      ]
+    },
+    "related": [],
+    "note": "turn on the light — bật đèn\nlight bulb — bóng đèn\nlight rain — mưa nhỏ\ntraffic light — đèn giao thông",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "heavy",
+      "dark"
+    ]
+  },
+  {
+    "id": "caa4c95a-826f-45b9-9bf2-e2e925a6f1f2",
+    "word": "soft",
+    "pronunciation": "/sɔːft/",
+    "meaning": "mềm; nhẹ nhàng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not hard, or gentle to touch, hear or see.",
+        "examples": [
+          "The bed is very soft.",
+          "She spoke in a soft voice.",
+          "This towel feels soft."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "softer",
+        "softest"
+      ]
+    },
+    "related": [],
+    "note": "soft drink — nước ngọt\nsoft voice — giọng nhẹ nhàng\nsoft skin — da mềm mại",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "hard"
+    ]
+  },
+  {
+    "id": "fbb90fa0-38bb-4065-8922-237a409f53a0",
+    "word": "dirty",
+    "pronunciation": "/ˈdɜːrti/",
+    "meaning": "bẩn",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not clean.",
+        "examples": [
+          "My shoes are dirty.",
+          "Please put the dirty dishes in the sink.",
+          "The streets were dirty after the rain."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "dirtier",
+        "dirtiest"
+      ]
+    },
+    "related": [],
+    "note": "get dirty — bị bẩn\ndirty hands — tay bẩn\ndirty clothes — quần áo bẩn",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "clean"
+    ]
+  },
+  {
+    "id": "2b64efdd-183f-4cd2-9f4c-3c758bfb1d32",
+    "word": "safe",
+    "pronunciation": "/seɪf/",
+    "meaning": "an toàn",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not in danger, or not likely to cause harm.",
+        "examples": [
+          "This area is safe at night.",
+          "Is the water safe to drink?",
+          "Please stay safe."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "safer",
+        "safest"
+      ]
+    },
+    "related": [],
+    "note": "safe to + V — an toàn để làm gì\nstay safe — giữ an toàn\nplay it safe — chọn cách an toàn",
+    "seeAlso": [
+      "dangerous"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "dangerous"
+    ]
+  },
+  {
+    "id": "d664b03c-b67e-4380-aca0-0ac3aad67bdb",
+    "word": "dangerous",
+    "pronunciation": "/ˈdeɪndʒərəs/",
+    "meaning": "nguy hiểm",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "likely to cause harm.",
+        "examples": [
+          "The road is dangerous at night.",
+          "It is dangerous to swim here.",
+          "A dangerous dog lives next door."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "dangerous to + V — nguy hiểm khi làm gì\ndangerous for + người — nguy hiểm cho ai",
+    "seeAlso": [
+      "safe"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "safe"
+    ]
+  },
+  {
+    "id": "b578f488-fbe2-4d63-bcd8-738d7d94ae92",
+    "word": "local",
+    "pronunciation": "/ˈloʊkl/",
+    "meaning": "địa phương",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "from or in the area where you live or are visiting.",
+        "examples": [
+          "I like the local food.",
+          "She works for a local company."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "a person who lives in a particular place.",
+        "examples": [
+          "Ask a local for directions.",
+          "The locals know the best cafes."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "locals"
+      ]
+    },
+    "related": [],
+    "note": "local food — món ăn địa phương\nlocal time — giờ địa phương",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "6471b710-d660-4b27-8620-ce5a647f28eb",
+    "word": "hot",
+    "pronunciation": "/hɑːt/",
+    "meaning": "nóng; cay",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with a high temperature.",
+        "examples": [
+          "It is very hot today.",
+          "Be careful, the soup is hot."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "with a strong, spicy taste.",
+        "examples": [
+          "This sauce is too hot for me."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "hotter",
+        "hottest"
+      ]
+    },
+    "related": [],
+    "note": "hot weather — thời tiết nóng\nhot water — nước nóng\nhot dog — xúc xích kẹp bánh mì",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "cold"
+    ]
+  },
+  {
+    "id": "02f72f4f-7910-4856-9deb-5f6875d46336",
+    "word": "cold",
+    "pronunciation": "/koʊld/",
+    "meaning": "lạnh; cảm lạnh",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with a low temperature.",
+        "examples": [
+          "The water is very cold.",
+          "It gets cold at night."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "a mild illness with a runny nose and cough.",
+        "examples": [
+          "I have a cold.",
+          "She caught a cold last week."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "colder",
+        "coldest"
+      ],
+      "noun": [
+        "colds"
+      ]
+    },
+    "related": [],
+    "note": "cold water — nước lạnh\ncatch a cold — bị cảm\nI'm cold. — Tôi thấy lạnh",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "hot"
+    ]
+  },
+  {
+    "id": "20d04254-fc02-4d30-a525-7164eaa8bc64",
+    "word": "warm",
+    "pronunciation": "/wɔːrm/",
+    "meaning": "ấm",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "a little hot, in a pleasant way.",
+        "examples": [
+          "The room is warm.",
+          "Wear a warm jacket.",
+          "She gave me a warm welcome."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "warmer",
+        "warmest"
+      ]
+    },
+    "related": [],
+    "note": "warm up — khởi động; làm ấm\nwarm welcome — sự chào đón nồng nhiệt\nwarm water — nước ấm",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "cool",
+      "cold"
+    ]
+  },
+  {
+    "id": "d3b14c22-241c-423e-8bb0-e328a6c731ed",
+    "word": "cool",
+    "pronunciation": "/kuːl/",
+    "meaning": "mát; ngầu",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "a little cold, in a pleasant way.",
+        "examples": [
+          "The evening air is cool.",
+          "Keep the milk in a cool place."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "good or fashionable. This is informal.",
+        "examples": [
+          "This is a cool idea!",
+          "Your new bike looks cool."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "cooler",
+        "coolest"
+      ]
+    },
+    "related": [],
+    "note": "cool down — nguội đi; bình tĩnh lại\nStay cool. — Bình tĩnh nhé\nThat's cool! — Hay quá!",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "warm"
+    ]
+  },
+  {
+    "id": "ed4e4ae3-b860-4d15-ac2c-a0bfcdc0dc45",
+    "word": "loud",
+    "pronunciation": "/laʊd/",
+    "meaning": "to, ồn",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "making a lot of noise.",
+        "examples": [
+          "The music is too loud.",
+          "He has a loud voice.",
+          "Please do not be so loud."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "louder",
+        "loudest"
+      ]
+    },
+    "related": [],
+    "note": "loud noise — tiếng ồn lớn\nout loud — thành tiếng\nloud and clear — rõ ràng",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "quiet"
+    ]
+  },
+  {
+    "id": "b67b8e9f-5cf3-4383-8346-8b28a35bfe7c",
+    "word": "quiet",
+    "pronunciation": "/ˈkwaɪət/",
+    "meaning": "yên tĩnh; ít nói",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with little or no noise.",
+        "examples": [
+          "The street is quiet at night.",
+          "Please be quiet in the library."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "not talking much.",
+        "examples": [
+          "She is a quiet student."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "quieter",
+        "quietest"
+      ]
+    },
+    "related": [],
+    "note": "keep quiet — giữ im lặng\npeace and quiet — sự yên tĩnh\nquiet down — im bớt đi",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "loud",
+      "noisy"
+    ]
+  },
+  {
+    "id": "f06ca3bd-ba8c-43e6-9e6e-6048158b81a0",
+    "word": "beautiful",
+    "pronunciation": "/ˈbjuːtɪfəl/",
+    "meaning": "đẹp",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "very pleasant to look at or hear.",
+        "examples": [
+          "The view is beautiful.",
+          "She has a beautiful voice.",
+          "What a beautiful day!"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "beautiful view — cảnh đẹp\nbeautiful weather — thời tiết đẹp",
+    "seeAlso": [],
+    "synonyms": [
+      "lovely",
+      "pretty"
+    ],
+    "antonyms": [
+      "ugly"
+    ]
+  },
+  {
+    "id": "d64cc5fb-70d5-4c8b-953f-8e6f884b2f2d",
+    "word": "ugly",
+    "pronunciation": "/ˈʌɡli/",
+    "meaning": "xấu",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not pleasant to look at.",
+        "examples": [
+          "The building is ugly.",
+          "That is an ugly sweater.",
+          "I think the painting is ugly."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "uglier",
+        "ugliest"
+      ]
+    },
+    "related": [],
+    "note": "ugly duckling — vịt con xấu xí",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "beautiful"
+    ]
+  },
+  {
+    "id": "5a8f7aa5-2a2c-4037-9182-5edbebf131d4",
+    "word": "delicious",
+    "pronunciation": "/dɪˈlɪʃəs/",
+    "meaning": "ngon",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with a very good taste or smell.",
+        "examples": [
+          "This soup is delicious.",
+          "The cake looks delicious.",
+          "Thank you, the meal was delicious."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "taste delicious — có vị ngon\nlook delicious — trông ngon\ndelicious thường nói về món ăn; tasty cũng dùng được.",
+    "seeAlso": [],
+    "synonyms": [
+      "tasty"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "cfc65019-e284-417b-8771-42b8397d6f85",
+    "word": "bright",
+    "pronunciation": "/braɪt/",
+    "meaning": "sáng; thông minh",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "giving a lot of light, or strong in colour.",
+        "examples": [
+          "The room is bright.",
+          "She wore a bright red dress."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "clever.",
+        "examples": [
+          "He is a bright student."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "brighter",
+        "brightest"
+      ]
+    },
+    "related": [],
+    "note": "bright side — mặt tích cực\nbright idea — ý tưởng hay\nbright colours — màu tươi",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "dark"
+    ]
+  },
+  {
+    "id": "db190475-3fa7-42c9-ac68-02b9873ce47a",
+    "word": "dark",
+    "pronunciation": "/dɑːrk/",
+    "meaning": "tối",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with little or no light.",
+        "examples": [
+          "It is dark outside.",
+          "The room is too dark to read."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "close to black in colour.",
+        "examples": [
+          "He has dark hair."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "darker",
+        "darkest"
+      ]
+    },
+    "related": [],
+    "note": "dark hair — tóc đen\ndark blue — xanh đậm\nafter dark — sau khi trời tối",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "bright",
+      "light"
+    ]
+  },
+  {
+    "id": "238f35bf-9534-430d-bc6e-e4594ab88162",
+    "word": "wet",
+    "pronunciation": "/wet/",
+    "meaning": "ướt",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "covered with water or another liquid.",
+        "examples": [
+          "My shoes are wet.",
+          "The floor is wet.",
+          "Bring an umbrella, it is wet outside."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "wetter",
+        "wettest"
+      ]
+    },
+    "related": [],
+    "note": "get wet — bị ướt\nsoaking wet — ướt sũng\nwet weather — thời tiết mưa",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "dry"
+    ]
+  },
+  {
+    "id": "5dd4ebe7-409a-47ed-82ff-a3a96646b3bf",
+    "word": "dry",
+    "pronunciation": "/draɪ/",
+    "meaning": "khô; làm khô",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with no water or liquid on it or in it.",
+        "examples": [
+          "The towel is dry.",
+          "It is a dry season."
+        ]
+      },
+      {
+        "pos": "verb",
+        "definition": "to make something dry, or to become dry.",
+        "examples": [
+          "I dry my hair every morning.",
+          "She dried the dishes."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "drier",
+        "driest"
+      ],
+      "verb": [
+        "dries",
+        "dried",
+        "drying"
+      ]
+    },
+    "verbParts": {
+      "past": "dried",
+      "participle": "dried"
+    },
+    "related": [],
+    "note": "dry off — lau khô\ndry up — cạn, khô\ndry skin — da khô",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "wet"
+    ]
+  },
+  {
+    "id": "ec668346-e9cd-4655-8c25-56914eabf07f",
+    "word": "near",
+    "pronunciation": "/nɪr/",
+    "meaning": "gần",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "a short distance away.",
+        "examples": [
+          "The station is quite near.",
+          "In the near future, we will move."
+        ]
+      },
+      {
+        "pos": "preposition",
+        "definition": "a short distance from something.",
+        "examples": [
+          "She lives near the school.",
+          "Is there a bank near here?"
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "nearer",
+        "nearest"
+      ]
+    },
+    "related": [],
+    "note": "near here — gần đây\nnear the end — gần cuối\nnear khác nearby: nearby đứng một mình, không đi với danh từ.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "far"
+    ]
+  },
+  {
+    "id": "5a2ea313-d962-4706-a0b9-6da03a1f9d24",
+    "word": "far",
+    "pronunciation": "/fɑːr/",
+    "meaning": "xa",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "a long distance away.",
+        "examples": [
+          "How far is the airport?",
+          "It is not far from here.",
+          "He lives far away."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "at the greatest distance, or the other end.",
+        "examples": [
+          "She sits at the far end of the table."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "farther",
+        "farthest"
+      ],
+      "adverb": [
+        "farther",
+        "farthest"
+      ]
+    },
+    "related": [],
+    "note": "far away — ở xa\nfar from + noun — cách xa\nso far — cho đến giờ\nas far as I know — theo như tôi biết",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "near"
+    ]
+  },
+  {
+    "id": "65d63ae6-075a-4e61-9364-d1242ecb604a",
+    "word": "happy",
+    "pronunciation": "/ˈhæpi/",
+    "meaning": "vui, hạnh phúc",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling pleased and glad.",
+        "examples": [
+          "I am happy today.",
+          "She looks happy with her new job.",
+          "Happy birthday!"
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "happier",
+        "happiest"
+      ]
+    },
+    "related": [],
+    "note": "happy to + V — vui lòng làm gì\nhappy with + noun — hài lòng với\nHappy birthday! — Chúc mừng sinh nhật!",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "sad"
+    ]
+  },
+  {
+    "id": "9429a8da-7d49-4089-b1a9-85282de886f1",
+    "word": "sad",
+    "pronunciation": "/sæd/",
+    "meaning": "buồn",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "unhappy, or making you feel unhappy.",
+        "examples": [
+          "I feel sad today.",
+          "It is a sad story.",
+          "She was sad to leave."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "sadder",
+        "saddest"
+      ]
+    },
+    "related": [],
+    "note": "sad to + V — buồn khi làm gì\nsad about + noun — buồn về điều gì",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "happy"
+    ]
+  },
+  {
+    "id": "d5da5391-c1cd-4c1a-9d45-1b459b1f7eca",
+    "word": "tired",
+    "pronunciation": "/ˈtaɪərd/",
+    "meaning": "mệt",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "needing rest or sleep.",
+        "examples": [
+          "I am tired after work.",
+          "She looks tired today.",
+          "He felt too tired to cook."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "tired of + noun/V-ing — chán, ngán\ntoo tired to + V — quá mệt để làm gì\ntired khác tiring: tired là mình mệt, tiring là việc làm mình mệt.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "453d1c43-03cc-498e-b8ab-9ea700eb113b",
+    "word": "hungry",
+    "pronunciation": "/ˈhʌŋɡri/",
+    "meaning": "đói",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "wanting to eat.",
+        "examples": [
+          "I am hungry.",
+          "She gets hungry at night.",
+          "Are you hungry?"
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "hungrier",
+        "hungriest"
+      ]
+    },
+    "related": [],
+    "note": "feel hungry — thấy đói\ngo hungry — nhịn đói\nhungry for + noun — khao khát điều gì",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "full"
+    ]
+  },
+  {
+    "id": "66104161-c185-4caa-a96c-0c7f2f9fc55c",
+    "word": "sick",
+    "pronunciation": "/sɪk/",
+    "meaning": "ốm; buồn nôn",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not well, or ill.",
+        "examples": [
+          "She is sick and cannot come.",
+          "He called in sick yesterday."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "feeling that you may vomit.",
+        "examples": [
+          "I feel sick on the boat."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "sick of + noun/V-ing — chán ngấy\ncall in sick — gọi báo ốm\nfeel sick — thấy buồn nôn",
+    "seeAlso": [],
+    "synonyms": [
+      "ill"
+    ],
+    "antonyms": [
+      "healthy"
+    ]
+  },
+  {
+    "id": "b30a4236-4302-4b29-b792-f4fe6c417213",
+    "word": "healthy",
+    "pronunciation": "/ˈhelθi/",
+    "meaning": "khỏe mạnh; lành mạnh",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "strong and well, or good for your body.",
+        "examples": [
+          "He is a healthy child.",
+          "Fruit is a healthy snack.",
+          "She eats healthy food."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "healthier",
+        "healthiest"
+      ]
+    },
+    "related": [],
+    "note": "stay healthy — giữ sức khỏe\nhealthy food — đồ ăn lành mạnh\nhealthy lifestyle — lối sống lành mạnh",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "sick",
+      "unhealthy"
+    ]
+  },
+  {
+    "id": "e8679d2b-5044-4960-8437-fb931356bd44",
+    "word": "surprised",
+    "pronunciation": "/sərˈpraɪzd/",
+    "meaning": "ngạc nhiên",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling shocked because something was unexpected.",
+        "examples": [
+          "I was surprised to see him.",
+          "She looks surprised.",
+          "We were surprised by the news."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "surprised at/by + noun — ngạc nhiên vì\nsurprised to + V — ngạc nhiên khi làm gì\nsurprised khác surprising: surprised là người ngạc nhiên, surprising là điều gây ngạc nhiên.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "8cd881d2-bc22-44d2-93d1-f0db1a258ca3",
+    "word": "interested",
+    "pronunciation": "/ˈɪntrəstɪd/",
+    "meaning": "quan tâm, thấy hứng thú",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "wanting to know or learn more about something.",
+        "examples": [
+          "I am interested in music.",
+          "She looks interested.",
+          "Are you interested in joining us?"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "interested in + noun/V-ing — quan tâm đến\ninterested khác interesting: interested là người thấy hứng thú, interesting là điều gây hứng thú.",
+    "seeAlso": [
+      "interesting"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "bored"
+    ]
+  },
+  {
+    "id": "b0c6f58f-0e28-494d-951b-c46e7cead376",
+    "word": "bored",
+    "pronunciation": "/bɔːrd/",
+    "meaning": "chán",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling tired and unhappy because nothing is interesting.",
+        "examples": [
+          "I am bored.",
+          "The kids get bored easily.",
+          "He looked bored in class."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "bored with/of + noun — chán cái gì\nget bored — thấy chán\nbored khác boring: bored là người chán, boring là điều gây chán.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "interested"
+    ]
+  },
+  {
+    "id": "20be751f-8ee4-430d-9a7c-6b38032be962",
+    "word": "angry",
+    "pronunciation": "/ˈæŋɡri/",
+    "meaning": "tức giận",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling strong displeasure at someone or something.",
+        "examples": [
+          "He is angry with me.",
+          "She looks angry.",
+          "I am angry about the delay."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "angrier",
+        "angriest"
+      ]
+    },
+    "related": [],
+    "note": "angry with + người — giận ai\nangry about/at + việc — giận chuyện gì\nget angry — nổi giận",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "8d80dcbb-5cbd-493a-a2de-0d2c289e000e",
+    "word": "afraid",
+    "pronunciation": "/əˈfreɪd/",
+    "meaning": "sợ",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling fear.",
+        "examples": [
+          "I am afraid of spiders.",
+          "Do not be afraid.",
+          "She was afraid to ask."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "afraid of + noun/V-ing — sợ cái gì\nafraid to + V — ngại làm gì\nI'm afraid I can't help. — Tiếc là tôi không giúp được\nafraid chỉ đứng sau động từ be, không đứng trước danh từ.",
+    "seeAlso": [],
+    "synonyms": [
+      "scared"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "9e4937e7-a8e8-4bf4-b06a-a956e5d5e8a3",
+    "word": "kind",
+    "pronunciation": "/kaɪnd/",
+    "meaning": "tốt bụng; loại",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "friendly, generous and helpful.",
+        "examples": [
+          "She is kind to everyone.",
+          "It was kind of you to help.",
+          "A kind woman gave me her seat."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "a type of something.",
+        "examples": [
+          "What kind of music do you like?",
+          "This kind of food is spicy."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "kinder",
+        "kindest"
+      ],
+      "noun": [
+        "kinds"
+      ]
+    },
+    "related": [],
+    "note": "kind to + người — tốt với ai\nIt's kind of you. — Bạn thật tốt\nwhat kind of — loại nào\nall kinds of — đủ loại",
+    "seeAlso": [
+      "kind of"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "3d3a39ad-7f7c-47cf-9976-710a9dab9f6e",
+    "word": "friendly",
+    "pronunciation": "/ˈfrendli/",
+    "meaning": "thân thiện",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "behaving in a kind and pleasant way.",
+        "examples": [
+          "The staff are very friendly.",
+          "She has a friendly smile.",
+          "Our neighbours are friendly."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "friendlier",
+        "friendliest"
+      ]
+    },
+    "related": [],
+    "note": "friendly to/with + người — thân thiện với ai\nuser-friendly — dễ sử dụng",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "unfriendly"
+    ]
+  },
+  {
+    "id": "ea23c9fe-3076-4009-a402-2d1f2814479c",
+    "word": "funny",
+    "pronunciation": "/ˈfʌni/",
+    "meaning": "hài hước; buồn cười; lạ",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "making you laugh.",
+        "examples": [
+          "He is a funny man.",
+          "That joke is funny."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "strange or unusual.",
+        "examples": [
+          "It feels funny to be back here."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "funnier",
+        "funniest"
+      ]
+    },
+    "related": [],
+    "note": "funny story — chuyện buồn cười\nNot funny. — Không vui đâu nhé\nfunny smell — mùi lạ",
+    "seeAlso": [],
+    "synonyms": [
+      "amusing"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "518c3788-b1b8-4d4a-be20-63dcaaeb77c1",
+    "word": "smart",
+    "pronunciation": "/smɑːrt/",
+    "meaning": "thông minh",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "clever, or good at thinking.",
+        "examples": [
+          "She is a smart student.",
+          "That was a smart idea.",
+          "He is smart with money."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "smarter",
+        "smartest"
+      ]
+    },
+    "related": [],
+    "note": "smart move — nước đi khôn ngoan\nsmart casual — ăn mặc lịch sự nhưng thoải mái",
+    "seeAlso": [],
+    "synonyms": [
+      "clever",
+      "intelligent"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "db725ed0-181e-4c2d-97b2-0b3aa44de1af",
+    "word": "careful",
+    "pronunciation": "/ˈkerfəl/",
+    "meaning": "cẩn thận",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "thinking about what you do so that nothing bad happens.",
+        "examples": [
+          "Be careful on the stairs.",
+          "She is a careful driver.",
+          "He is careful with money."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "careful with + noun — cẩn thận với\ncareful about + noun/V-ing — cẩn thận về\nBe careful! — Cẩn thận!",
+    "seeAlso": [
+      "carefully"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "careless"
+    ]
+  },
+  {
+    "id": "08fa649d-a041-4488-ab84-ba93d14b1f5c",
+    "word": "lazy",
+    "pronunciation": "/ˈleɪzi/",
+    "meaning": "lười",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not wanting to work or make an effort.",
+        "examples": [
+          "I feel lazy today.",
+          "He is too lazy to cook.",
+          "Sunday is a lazy day."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "lazier",
+        "laziest"
+      ]
+    },
+    "related": [],
+    "note": "too lazy to + V — lười đến mức không làm gì\nlazy day — ngày thư thả",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "hard-working"
+    ]
+  },
+  {
+    "id": "c0c52879-9de5-4b3a-be21-e0147027d68a",
+    "word": "hard-working",
+    "pronunciation": "/ˌhɑːrd ˈwɜːrkɪŋ/",
+    "meaning": "chăm chỉ",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "putting a lot of effort into your work.",
+        "examples": [
+          "She is a hard-working nurse.",
+          "My parents are very hard-working.",
+          "He is hard-working and honest."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "hard-working student — học sinh chăm chỉ",
+    "seeAlso": [
+      "hard"
+    ],
+    "synonyms": [
+      "diligent"
+    ],
+    "antonyms": [
+      "lazy"
+    ]
+  },
+  {
+    "id": "319cd969-1ff3-4aa3-b0ed-390d320643bc",
+    "word": "polite",
+    "pronunciation": "/pəˈlaɪt/",
+    "meaning": "lịch sự",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "showing good manners and respect.",
+        "examples": [
+          "He is always polite.",
+          "It is polite to say thank you.",
+          "Be polite to the guests."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "polite to + người — lịch sự với ai\nIt's polite to + V — làm ... là lịch sự",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "rude"
+    ]
+  },
+  {
+    "id": "e5913b4b-f13b-4f80-b4af-804ff4f85908",
+    "word": "rude",
+    "pronunciation": "/ruːd/",
+    "meaning": "thô lỗ",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "not polite, or showing bad manners.",
+        "examples": [
+          "It is rude to talk with your mouth full.",
+          "He was rude to the waiter.",
+          "I do not want to be rude, but I have to go."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "ruder",
+        "rudest"
+      ]
+    },
+    "related": [],
+    "note": "rude to + người — thô lỗ với ai\nIt's rude to + V — làm ... là bất lịch sự",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "polite"
+    ]
+  },
+  {
+    "id": "3f9ccd58-705c-478c-90d9-4569b76102b5",
+    "word": "nice",
+    "pronunciation": "/naɪs/",
+    "meaning": "tốt, dễ chịu",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "pleasant, good or kind.",
+        "examples": [
+          "She is a nice person.",
+          "It is nice to meet you.",
+          "The weather is nice today."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "nicer",
+        "nicest"
+      ]
+    },
+    "related": [],
+    "note": "Nice to meet you. — Rất vui được gặp bạn\nnice to + V — thật dễ chịu khi làm gì\nhave a nice day — chúc một ngày tốt lành",
+    "seeAlso": [],
+    "synonyms": [
+      "pleasant"
+    ],
+    "antonyms": [
+      "nasty"
+    ]
+  },
+  {
+    "id": "a2a8597f-1d48-4fe9-ae54-a8dd517a9160",
+    "word": "great",
+    "pronunciation": "/ɡreɪt/",
+    "meaning": "tuyệt vời; lớn",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "very good, or much bigger than usual.",
+        "examples": [
+          "That is a great idea.",
+          "We had a great time.",
+          "She is a great teacher."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "greater",
+        "greatest"
+      ]
+    },
+    "related": [],
+    "note": "Great! — Tuyệt!\ngreat job — làm tốt lắm\na great deal of — rất nhiều",
+    "seeAlso": [],
+    "synonyms": [
+      "wonderful"
+    ],
+    "antonyms": [
+      "terrible"
+    ]
+  },
+  {
+    "id": "b46a81ed-816c-4152-a15b-c5b2ff14368c",
+    "word": "sorry",
+    "pronunciation": "/ˈsɑːri/",
+    "meaning": "xin lỗi; tiếc",
+    "topic": "greetings",
+    "group": "Conversation",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling sad about something you did or something that happened.",
+        "examples": [
+          "I am sorry I am late.",
+          "I am sorry to hear that."
+        ]
+      },
+      {
+        "pos": "interjection",
+        "definition": "used to say you made a mistake, or to ask someone to repeat.",
+        "examples": [
+          "Sorry, I did not hear you.",
+          "Sorry, what did you say?"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "sorry for + noun/V-ing — xin lỗi vì\nsorry about + noun — xin lỗi/tiếc về\nsorry to + V — tiếc phải làm gì\nfeel sorry for + người — thấy thương ai",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "f8637470-2ff9-498b-89ee-884c9d623f10",
+    "word": "real",
+    "pronunciation": "/ˈriːl/",
+    "meaning": "thật",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "existing, not imaginary or fake.",
+        "examples": [
+          "Is this a real diamond?",
+          "The movie is based on a real story.",
+          "Her fear is very real."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "real life — đời thật\nreal estate — bất động sản\nfor real — thật sự đấy",
+    "seeAlso": [
+      "really"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "fake"
+    ]
+  },
+  {
+    "id": "a9002867-7da8-4252-8a76-f19d73c416d3",
+    "word": "tall",
+    "pronunciation": "/tɔːl/",
+    "meaning": "cao",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "with a greater height than usual.",
+        "examples": [
+          "My brother is very tall.",
+          "A tall tree stands by the gate.",
+          "How tall are you?"
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "taller",
+        "tallest"
+      ]
+    },
+    "related": [],
+    "note": "How tall are you? — Bạn cao bao nhiêu?\ntall khác high: tall nói về người, cây, tòa nhà; high nói về độ cao so với mặt đất.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "short"
+    ]
+  },
+  {
+    "id": "bb90b592-9c33-4ab1-a75c-ea0ddda73a5a",
+    "word": "rich",
+    "pronunciation": "/rɪtʃ/",
+    "meaning": "giàu; đậm",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "having a lot of money.",
+        "examples": [
+          "He is a rich man.",
+          "Rich people can buy many things."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "containing a lot of something good, or strong in taste.",
+        "examples": [
+          "Oranges are rich in vitamin C.",
+          "The cake is rich and sweet."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "richer",
+        "richest"
+      ]
+    },
+    "related": [],
+    "note": "rich in + noun — giàu cái gì\nget rich — làm giàu",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "poor"
+    ]
+  },
+  {
+    "id": "cafee691-f014-4d39-ab61-bd1d4f8d6f61",
+    "word": "poor",
+    "pronunciation": "/pʊr/",
+    "meaning": "nghèo; kém",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "having very little money.",
+        "examples": [
+          "They were poor when they were young."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "not good.",
+        "examples": [
+          "He is in poor health.",
+          "The poor boy lost his bag."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "poorer",
+        "poorest"
+      ]
+    },
+    "related": [],
+    "note": "poor health — sức khỏe kém\npoor in + noun — nghèo, thiếu cái gì\nthe poor thing — tội nghiệp",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "rich"
+    ]
+  },
+  {
+    "id": "96949579-a3f5-4640-88c8-ee0f5f047721",
+    "word": "excited",
+    "pronunciation": "/ɪkˈsaɪtɪd/",
+    "meaning": "hào hứng",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling happy and full of energy about something.",
+        "examples": [
+          "I am excited about the trip.",
+          "The kids look excited.",
+          "She was excited to meet him."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "excited about + noun/V-ing — hào hứng về\nexcited to + V — háo hức làm gì\nexcited khác exciting: excited là người hào hứng, exciting là điều gây hào hứng.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "e25a1fe0-f792-4416-80a1-cc295e227edc",
+    "word": "nervous",
+    "pronunciation": "/ˈnɜːrvəs/",
+    "meaning": "lo lắng, hồi hộp",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "worried or afraid about something that will happen.",
+        "examples": [
+          "I feel nervous before the test.",
+          "She is nervous about the interview.",
+          "He looks nervous."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "nervous about + noun/V-ing — lo lắng về\nget nervous — thấy hồi hộp",
+    "seeAlso": [],
+    "synonyms": [
+      "anxious"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "2d7a31ed-0d88-4c84-b7b9-11877bdc0fd0",
+    "word": "lonely",
+    "pronunciation": "/ˈloʊnli/",
+    "meaning": "cô đơn",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "unhappy because you have no friends or people near you.",
+        "examples": [
+          "I feel lonely at night.",
+          "She is lonely in the new city.",
+          "He lived a lonely life."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "lonelier",
+        "loneliest"
+      ]
+    },
+    "related": [],
+    "note": "feel lonely — thấy cô đơn\nlonely khác alone: alone chỉ là ở một mình, lonely là thấy buồn vì cô đơn.",
+    "seeAlso": [
+      "alone"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "7499fa97-8543-4aad-a77d-ed48bdaa9c50",
+    "word": "sleepy",
+    "pronunciation": "/ˈsliːpi/",
+    "meaning": "buồn ngủ",
+    "topic": "daily",
+    "group": "Feelings and personality",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "feeling that you want to sleep.",
+        "examples": [
+          "I feel sleepy after lunch.",
+          "The baby looks sleepy.",
+          "Coffee makes me less sleepy."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "sleepier",
+        "sleepiest"
+      ]
+    },
+    "related": [],
+    "note": "feel sleepy — thấy buồn ngủ\nsleepy khác tired: sleepy là muốn ngủ, tired là mệt.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "4239c8eb-4d41-4ba4-90d9-0e4c9d6cc58e",
+    "word": "perfect",
+    "pronunciation": "/ˈpɜːrfɪkt/",
+    "meaning": "hoàn hảo",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "as good as possible, with nothing wrong.",
+        "examples": [
+          "The weather is perfect.",
+          "Her English is almost perfect.",
+          "That is the perfect gift."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "perfect for + noun — hoàn hảo cho\nperfect timing — đúng lúc\nnobody is perfect — không ai hoàn hảo",
+    "seeAlso": [],
+    "synonyms": [
+      "ideal"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "0edf4cea-8578-48da-8089-b95e0a726f56",
+    "word": "terrible",
+    "pronunciation": "/ˈterəbəl/",
+    "meaning": "tệ, kinh khủng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "very bad.",
+        "examples": [
+          "The traffic is terrible.",
+          "I have a terrible headache.",
+          "The food was terrible."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "feel terrible — thấy rất tệ\nterrible at + noun/V-ing — rất dở về\nterrible weather — thời tiết tệ",
+    "seeAlso": [],
+    "synonyms": [
+      "awful"
+    ],
+    "antonyms": [
+      "great"
+    ]
+  },
+  {
+    "id": "cf763792-8e6f-4487-a028-ef65e9e4827e",
+    "word": "wonderful",
+    "pronunciation": "/ˈwʌndərfəl/",
+    "meaning": "tuyệt vời",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "very good, and making you feel happy.",
+        "examples": [
+          "We had a wonderful day.",
+          "The food was wonderful.",
+          "It is wonderful to see you."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "wonderful to + V — thật tuyệt khi làm gì\nWonderful! — Tuyệt vời!",
+    "seeAlso": [],
+    "synonyms": [
+      "great"
+    ],
+    "antonyms": [
+      "terrible"
+    ]
+  },
+  {
+    "id": "e649975d-f543-46f5-b49a-1db5995f747a",
+    "word": "early",
+    "pronunciation": "/ˈɜːrli/",
+    "meaning": "sớm",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "near the beginning, or before the usual time.",
+        "examples": [
+          "She takes an early train.",
+          "It is too early to call."
+        ]
+      },
+      {
+        "pos": "adverb",
+        "definition": "before the usual or expected time.",
+        "examples": [
+          "I get up early.",
+          "We arrived early."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "earlier",
+        "earliest"
+      ]
+    },
+    "related": [],
+    "note": "early morning — sáng sớm\nearly on — từ sớm\nan early start — khởi đầu sớm",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "late"
+    ]
+  },
+  {
+    "id": "70e7c507-139d-4c9d-98ca-ad2869e5286a",
+    "word": "late",
+    "pronunciation": "/leɪt/",
+    "meaning": "muộn, trễ",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adjective",
+        "definition": "after the usual or expected time.",
+        "examples": [
+          "I am late for work.",
+          "The train is late.",
+          "It is late at night."
+        ]
+      },
+      {
+        "pos": "adverb",
+        "definition": "after the usual or expected time.",
+        "examples": [
+          "She came home late."
+        ]
+      }
+    ],
+    "forms": {
+      "adjective": [
+        "later",
+        "latest"
+      ]
+    },
+    "related": [],
+    "note": "be late for + noun — trễ cái gì\nlate at night — đêm muộn\nBetter late than never. — Thà muộn còn hơn không",
+    "seeAlso": [
+      "later"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "early"
+    ]
+  },
+  {
+    "id": "a69d44ee-fc54-403f-a9c3-378a909f3d1a",
+    "word": "too",
+    "pronunciation": "/tuː/",
+    "meaning": "quá; cũng",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "more than is good or needed.",
+        "examples": [
+          "It is too hot today.",
+          "This bag is too heavy.",
+          "You talk too much."
+        ]
+      },
+      {
+        "pos": "adverb",
+        "definition": "also.",
+        "examples": [
+          "I like tea too.",
+          "Can I come too?"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "too + tính từ — quá ...\ntoo + tính từ + to + V — quá ... để làm gì\ntoo much / too many — quá nhiều\nMe too. — Tôi cũng vậy\ntoo đứng cuối câu khi mang nghĩa \"cũng\".",
+    "seeAlso": [
+      "enough",
+      "also"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "a8ac8ac2-38dc-44c2-b734-4303d50638fe",
+    "word": "always",
+    "pronunciation": "/ˈɔːlweɪz/",
+    "meaning": "luôn luôn",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "every time, or at all times.",
+        "examples": [
+          "I always wake up early.",
+          "She is always on time.",
+          "He always drinks tea in the morning."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "always + V — luôn làm gì (đứng trước động từ thường)\nbe + always — luôn luôn (đứng sau be)\nnot always — không phải lúc nào cũng\nalways + V-ing — hay làm gì (phàn nàn)",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "never"
+    ]
+  },
+  {
+    "id": "24ffccbc-3ab2-4412-a4a0-fc093ded8740",
+    "word": "never",
+    "pronunciation": "/ˈnevər/",
+    "meaning": "không bao giờ",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "at no time, not ever.",
+        "examples": [
+          "I never drink coffee.",
+          "She has never been abroad.",
+          "Never give up!"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "never + V — không bao giờ làm gì\nhave never + V3 — chưa bao giờ\nnever mind — đừng bận tâm",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "always"
+    ]
+  },
+  {
+    "id": "86475789-3881-4e36-845c-79f8b832d375",
+    "word": "now",
+    "pronunciation": "/naʊ/",
+    "meaning": "bây giờ",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "at the present time.",
+        "examples": [
+          "I need it now.",
+          "Where do you live now?",
+          "Now we can start."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "right now — ngay bây giờ\nby now — đến giờ này\nfrom now on — từ giờ trở đi\nnow and then — thỉnh thoảng",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "e9d2b315-ba12-4f7c-98af-a64eede736a8",
+    "word": "today",
+    "pronunciation": "/təˈdeɪ/",
+    "meaning": "hôm nay",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "on this day.",
+        "examples": [
+          "I am busy today.",
+          "What are we eating today?"
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "this day.",
+        "examples": [
+          "Today is Monday.",
+          "Today's lesson is easy."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "later today — hôm nay lát nữa\ntoday's date — ngày hôm nay\nSee you today. — Hẹn gặp hôm nay",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "8d67d99d-6b20-47a3-9f71-aadd91f634c0",
+    "word": "tomorrow",
+    "pronunciation": "/təˈmɑːroʊ/",
+    "meaning": "ngày mai",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "on the day after today.",
+        "examples": [
+          "See you tomorrow.",
+          "I will call you tomorrow."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the day after today.",
+        "examples": [
+          "Tomorrow is Friday."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "tomorrow morning — sáng mai\nthe day after tomorrow — ngày kia\nSee you tomorrow. — Mai gặp lại",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "b5741259-02f9-434e-9af7-979f68ded2b9",
+    "word": "yesterday",
+    "pronunciation": "/ˈjestərdeɪ/",
+    "meaning": "hôm qua",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "on the day before today.",
+        "examples": [
+          "I worked yesterday.",
+          "It rained yesterday."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the day before today.",
+        "examples": [
+          "Yesterday was Sunday."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "yesterday morning — sáng hôm qua\nthe day before yesterday — hôm kia\nyesterday evening — tối hôm qua",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "1a6fa660-a90c-4885-8cc6-534f8a576d85",
+    "word": "later",
+    "pronunciation": "/ˈleɪtər/",
+    "meaning": "sau, lát nữa",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "after the present time, or after a time you mentioned.",
+        "examples": [
+          "I will check later.",
+          "See you later!",
+          "She called me later that day."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "see you later — hẹn gặp lại\nlater on — sau đó\nlater today — hôm nay lát nữa\nsooner or later — sớm hay muộn",
+    "seeAlso": [
+      "late"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "2c8978f6-d0d7-4c56-b4a8-56c15703a849",
+    "word": "again",
+    "pronunciation": "/əˈɡen/",
+    "meaning": "lại, lần nữa",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "one more time.",
+        "examples": [
+          "Please say it again.",
+          "I will try again tomorrow.",
+          "Never again!"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "again and again — lặp đi lặp lại\nonce again — một lần nữa\ntry again — thử lại\nSee you again. — Hẹn gặp lại",
+    "seeAlso": [
+      "once"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "91a4216c-fcea-4cde-9493-008f8d1e31db",
+    "word": "here",
+    "pronunciation": "/hɪr/",
+    "meaning": "ở đây",
+    "topic": "daily",
+    "group": "Prepositions",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "in or at this place.",
+        "examples": [
+          "Come here.",
+          "I live here.",
+          "Here is your coffee."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "here you are — đây ạ (khi đưa đồ)\nover here — ở đằng này\nright here — ngay tại đây\nnear here — gần đây",
+    "seeAlso": [
+      "there"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "1db0d000-8581-4dd4-adb8-44fcefb5452e",
+    "word": "there",
+    "pronunciation": "/ðer/",
+    "meaning": "ở đó",
+    "topic": "daily",
+    "group": "Prepositions",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "in or at that place.",
+        "examples": [
+          "Put it over there.",
+          "I have never been there.",
+          "Hello there!"
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "over there — ở đằng kia\nthere is/are + noun — có ...\nget there — đến đó\nthere is/are là cấu trúc \"có\"; there ở đây không chỉ nơi chốn.",
+    "seeAlso": [
+      "here"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "79741a86-8547-47fb-9901-524b14be8147",
+    "word": "back",
+    "pronunciation": "/bæk/",
+    "meaning": "quay lại; lưng",
+    "topic": "daily",
+    "group": "Prepositions",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "to or at the place where you were before.",
+        "examples": [
+          "I will be back soon.",
+          "Please give it back.",
+          "She walked back home."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the part of the body behind the chest.",
+        "examples": [
+          "My back hurts.",
+          "He carried a bag on his back."
+        ]
+      }
+    ],
+    "forms": {
+      "noun": [
+        "backs"
+      ]
+    },
+    "related": [],
+    "note": "come back — quay lại\ngo back — quay về\nback home — về nhà\ncall back — gọi lại\nback and forth — qua lại",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "4462abac-6391-4550-bced-287c617e2fd7",
+    "word": "away",
+    "pronunciation": "/əˈweɪ/",
+    "meaning": "xa, đi mất",
+    "topic": "daily",
+    "group": "Prepositions",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "to or at a distance from a place.",
+        "examples": [
+          "He is away today.",
+          "Go away!",
+          "The beach is ten minutes away."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "far away — ở xa\nrun away — chạy trốn\nright away — ngay lập tức\naway from + noun — cách xa",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "f71fee56-f387-4b46-886c-ee88f5380aa5",
+    "word": "inside",
+    "pronunciation": "/ˌɪnˈsaɪd/",
+    "meaning": "bên trong",
+    "topic": "daily",
+    "group": "Prepositions",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "in or into a building or place.",
+        "examples": [
+          "Let us go inside.",
+          "It is cold, so stay inside."
+        ]
+      },
+      {
+        "pos": "preposition",
+        "definition": "in or into something.",
+        "examples": [
+          "Put it inside the box.",
+          "Is anything inside the bag?"
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the inner part of something.",
+        "examples": [
+          "The inside of the car is clean."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "go inside — vào trong\ninside out — lộn trái",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "outside"
+    ]
+  },
+  {
+    "id": "49743768-099e-4a87-939c-3a21fd161f6f",
+    "word": "outside",
+    "pronunciation": "/ˌaʊtˈsaɪd/",
+    "meaning": "bên ngoài",
+    "topic": "daily",
+    "group": "Prepositions",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "out of a building or place.",
+        "examples": [
+          "Wait outside.",
+          "It is raining outside."
+        ]
+      },
+      {
+        "pos": "preposition",
+        "definition": "not in a place or building.",
+        "examples": [
+          "She lives outside the city.",
+          "Park outside the gate."
+        ]
+      },
+      {
+        "pos": "noun",
+        "definition": "the outer part of something.",
+        "examples": [
+          "The outside of the house is blue."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "go outside — ra ngoài\nplay outside — chơi ngoài trời\noutside of + noun — bên ngoài",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": [
+      "inside"
+    ]
+  },
+  {
+    "id": "3ca37535-3d45-492e-b8df-5b983ccf7d5c",
+    "word": "quickly",
+    "pronunciation": "/ˈkwɪkli/",
+    "meaning": "nhanh chóng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "in a short time, or at high speed.",
+        "examples": [
+          "Please come quickly.",
+          "He ate quickly.",
+          "Time passes quickly."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "quickly chỉ là trạng từ; fast vừa là tính từ vừa là trạng từ.",
+    "seeAlso": [
+      "fast",
+      "slowly"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "slowly"
+    ]
+  },
+  {
+    "id": "8c9249ab-429c-4a15-93b0-1ed29dcb5c4d",
+    "word": "slowly",
+    "pronunciation": "/ˈsloʊli/",
+    "meaning": "chậm rãi",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "at a low speed, not quickly.",
+        "examples": [
+          "Please speak slowly.",
+          "He walked slowly home.",
+          "Drive slowly in the rain."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "speak slowly — nói chậm\nslowly but surely — chậm mà chắc",
+    "seeAlso": [
+      "slow",
+      "quickly"
+    ],
+    "synonyms": [],
+    "antonyms": [
+      "quickly"
+    ]
+  },
+  {
+    "id": "c67cc46c-d6a1-451e-8116-7d7fbac2f728",
+    "word": "carefully",
+    "pronunciation": "/ˈkerfəli/",
+    "meaning": "cẩn thận",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "in a way that avoids mistakes or harm.",
+        "examples": [
+          "Drive carefully.",
+          "Please read the text carefully.",
+          "She carries the glass carefully."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "listen carefully — nghe cẩn thận\nread carefully — đọc kỹ",
+    "seeAlso": [
+      "careful"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "5d7ce314-560d-4d6a-99a1-270c7ae5e44d",
+    "word": "easily",
+    "pronunciation": "/ˈiːzəli/",
+    "meaning": "dễ dàng",
+    "topic": "daily",
+    "group": "Describing things",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "without difficulty.",
+        "examples": [
+          "I can do it easily.",
+          "She easily won the game.",
+          "He gets angry easily."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "get tired easily — dễ mệt\ncan easily + V — có thể dễ dàng làm gì",
+    "seeAlso": [
+      "easy"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "ae176ce0-c720-4954-841c-a20d27a15a82",
+    "word": "of course",
+    "pronunciation": "/əv kɔːrs/",
+    "meaning": "tất nhiên",
+    "topic": "greetings",
+    "group": "Conversation",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "used to say yes, or to show that something is clear.",
+        "examples": [
+          "Of course, I can help.",
+          "Can I sit here? Of course!",
+          "Of course, you are right."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "Of course! — Tất nhiên rồi!\nOf course not. — Tất nhiên là không\nof course nói giọng gắt có thể nghe thô lỗ.",
+    "seeAlso": [],
+    "synonyms": [
+      "certainly",
+      "sure"
+    ],
+    "antonyms": []
+  },
+  {
+    "id": "b7b12bed-bf94-4ef3-a41c-e0df87d82102",
+    "word": "at least",
+    "pronunciation": "/æt liːst/",
+    "meaning": "ít nhất",
+    "topic": "daily",
+    "group": "Time and degree",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "not less than, or used to say something good in a bad situation.",
+        "examples": [
+          "She walks at least an hour every day.",
+          "At least it works.",
+          "You should at least say sorry."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "at least + số — ít nhất bao nhiêu\nAt least cũng dùng để nói mặt tích cực: At least it is cheap.",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "446c127a-c7f4-4c37-8a9f-a0b86d6a5612",
+    "word": "not",
+    "pronunciation": "/nɑːt/",
+    "meaning": "không",
+    "topic": "daily",
+    "group": "Linking words",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "used to make a word or sentence negative.",
+        "examples": [
+          "I do not know.",
+          "It is not far.",
+          "Not now, please."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "do not + V — không làm gì\nnot yet — chưa\nnot only ... but also — không chỉ ... mà còn\nnot at all — không hề",
+    "seeAlso": [
+      "yet",
+      "also"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "596eaefc-cec7-4fd8-a83c-71943a38b486",
+    "word": "only",
+    "pronunciation": "/ˈoʊnli/",
+    "meaning": "chỉ; duy nhất",
+    "topic": "daily",
+    "group": "Linking words",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "and nothing more.",
+        "examples": [
+          "I only have one.",
+          "She only speaks English.",
+          "It costs only five dollars."
+        ]
+      },
+      {
+        "pos": "adjective",
+        "definition": "the one, with no others.",
+        "examples": [
+          "She is my only sister.",
+          "He is the only child."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "only + noun — chỉ ...\nthe only + noun — ... duy nhất\nnot only ... but also — không chỉ ... mà còn\nif only — giá mà",
+    "seeAlso": [],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "bc9e9af1-0f8c-4210-ad0b-786b544af21e",
+    "word": "also",
+    "pronunciation": "/ˈɔːlsoʊ/",
+    "meaning": "cũng",
+    "topic": "daily",
+    "group": "Linking words",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "in addition, too.",
+        "examples": [
+          "I also like tea.",
+          "She is also a teacher.",
+          "He also called me."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "not only ... but also — không chỉ ... mà còn\nalso đứng trước động từ thường, sau be.\nalso khác too: also ở giữa câu, too ở cuối câu.",
+    "seeAlso": [
+      "too"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "dee64a56-1946-452d-bcfa-6a6c0bff4163",
+    "word": "even",
+    "pronunciation": "/ˈiːvn/",
+    "meaning": "thậm chí",
+    "topic": "daily",
+    "group": "Linking words",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "used to show something is surprising.",
+        "examples": [
+          "Even I can do it.",
+          "He did not even say hello.",
+          "It is cold, even in summer."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "even if — dù cho (giả sử)\neven though — mặc dù (thực tế)\nnot even — thậm chí không\neven more — thậm chí còn hơn",
+    "seeAlso": [
+      "even if",
+      "even though"
+    ],
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "id": "8673e3ad-ec29-41f8-8f8c-b5148cb7cdf6",
+    "word": "perhaps",
+    "pronunciation": "/pərˈhæps/",
+    "meaning": "có lẽ",
+    "topic": "greetings",
+    "group": "Conversation",
+    "images": [],
+    "senses": [
+      {
+        "pos": "adverb",
+        "definition": "maybe, or possibly.",
+        "examples": [
+          "Perhaps we can meet tomorrow.",
+          "She is perhaps the best singer here.",
+          "Perhaps you are right."
+        ]
+      }
+    ],
+    "forms": {},
+    "related": [],
+    "note": "Perhaps so. — Có lẽ vậy\nPerhaps not. — Có lẽ không",
+    "seeAlso": [
+      "maybe",
+      "probably"
+    ],
+    "synonyms": [
+      "maybe"
+    ],
+    "antonyms": []
   }
 ]
